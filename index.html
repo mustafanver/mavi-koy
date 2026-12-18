@@ -25,7 +25,7 @@ input{font-family:inherit}
 .hidden{display:none!important}
 #app{position:fixed;inset:0;display:flex;flex-direction:column}
 /* üst çubuk */
-.top{display:flex;align-items:center;gap:5px;padding:calc(var(--safe-t) + 8px) 8px 6px;flex-shrink:0}
+.top{display:flex;align-items:center;gap:5px;padding:calc(var(--safe-t) + 6px) 8px 5px;flex-shrink:0}
 .lvl{width:36px;height:36px;border-radius:50%;flex-shrink:0;position:relative;display:grid;place-items:center;font-weight:900;font-size:15px;color:#fff;background:conic-gradient(var(--gold) var(--p,0%),rgba(255,255,255,.3) 0);box-shadow:0 2px 6px rgba(0,40,80,.3)}
 .lvl::before{content:"";position:absolute;inset:4px;border-radius:50%;background:linear-gradient(160deg,#3aa0e8,#1666a8)}
 .lvl span{position:relative}
@@ -40,9 +40,9 @@ input{font-family:inherit}
 .dot.on{display:block}
 /* ekranlar */
 .screens{flex:1;position:relative;min-height:0}
-.screen{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding:4px 12px calc(84px + var(--safe-b));display:none;-webkit-overflow-scrolling:touch}
+.screen{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding:4px 12px calc(78px + var(--safe-b));display:none;-webkit-overflow-scrolling:touch}
 .screen.on{display:block}
-#sc-board{overflow:hidden;padding:0 0 calc(70px + var(--safe-b));display:none;flex-direction:column;align-items:center}
+#sc-board{overflow:hidden;padding:0 0 calc(62px + var(--safe-b));display:none;flex-direction:column;align-items:center}
 #sc-board.on{display:flex}
 .title{font-size:24px;font-weight:900;text-align:center;margin:6px 0 10px;color:#fff;text-shadow:0 2px 0 rgba(0,50,90,.35)}
 .card{border-radius:20px;padding:14px;background:var(--card);margin-bottom:12px;box-shadow:0 4px 14px rgba(0,40,80,.18)}
@@ -62,26 +62,26 @@ input{font-family:inherit}
 .row{display:flex;gap:8px;align-items:center}
 .row>*{flex:1}
 /* alt menü */
-.nav{position:fixed;left:0;right:0;bottom:0;height:calc(64px + var(--safe-b));padding-bottom:var(--safe-b);display:flex;justify-content:space-around;align-items:center;background:rgba(255,255,255,.96);border-top:1px solid rgba(20,58,92,.1);z-index:10;box-shadow:0 -4px 14px rgba(0,40,80,.14)}
+.nav{position:fixed;left:0;right:0;bottom:0;height:calc(58px + var(--safe-b));padding-bottom:var(--safe-b);display:flex;justify-content:space-around;align-items:center;background:rgba(255,255,255,.96);border-top:1px solid rgba(20,58,92,.1);z-index:10;box-shadow:0 -4px 14px rgba(0,40,80,.14)}
 .nav button{flex:1;text-align:center;font-size:10px;font-weight:800;color:var(--dim);position:relative;padding:4px 0}
-.nav button b{display:block;font-size:23px;margin-bottom:1px;filter:grayscale(.7);opacity:.75;transition:transform .15s}
+.nav button b{display:block;font-size:21px;margin-bottom:1px;filter:grayscale(.7);opacity:.75;transition:transform .15s}
 .nav button.on{color:var(--blue)}
 .nav button.on b{filter:none;opacity:1;transform:translateY(-2px) scale(1.1)}
 .nav .dot{top:0;right:calc(50% - 20px)}
 /* siparişler */
-.orders{display:flex;gap:7px;overflow-x:auto;width:100%;padding:2px 10px 8px;flex-shrink:0;scrollbar-width:none}
+.orders{display:flex;gap:7px;overflow-x:auto;width:100%;padding:2px 10px 6px;flex-shrink:0;scrollbar-width:none;min-height:64px}
 .orders::-webkit-scrollbar{display:none}
-.ord{flex:0 0 auto;height:62px;background:#fff;border-radius:16px;padding:5px 7px;box-shadow:0 3px 10px rgba(0,40,80,.2);position:relative;display:flex;align-items:center;gap:6px;border:2.5px solid transparent}
+.ord{flex:0 0 auto;height:56px;background:#fff;border-radius:16px;padding:5px 7px;box-shadow:0 3px 10px rgba(0,40,80,.2);position:relative;display:flex;align-items:center;gap:6px;border:2.5px solid transparent}
 .ord.ready{border-color:var(--green);box-shadow:0 0 0 3px rgba(47,191,91,.25),0 3px 10px rgba(0,40,80,.2)}
 .ord .who{display:flex;flex-direction:column;align-items:center;width:44px;font-size:9px;font-weight:800;color:var(--ink2);line-height:1.1;text-align:center}
-.ord .who b{font-size:24px;line-height:1.05}
+.ord .who b{font-size:22px;line-height:1.05}
 .ord .who small{max-width:46px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9px}
 .ord .need{display:flex;gap:4px}
-.ord .need span{width:38px;height:38px;border-radius:11px;background:#f1f5f9;display:grid;place-items:center;font-size:25px;position:relative}
+.ord .need span{width:36px;height:36px;border-radius:11px;background:#f1f5f9;display:grid;place-items:center;font-size:24px;position:relative}
 .ord .need span.ok{background:#e3f9ea}
 .ord .need span.ok::after{content:"✓";position:absolute;right:-3px;bottom:-3px;width:15px;height:15px;border-radius:50%;background:var(--green);color:#fff;font-size:10px;font-weight:900;display:grid;place-items:center}
 .ord .rw{display:flex;flex-direction:column;font-size:10.5px;font-weight:800;color:var(--ink2);line-height:1.35;white-space:nowrap}
-.ord .go{height:44px;width:auto;padding:0 9px;border-radius:12px;font-size:12px;flex-direction:column;gap:0;line-height:1.1}
+.ord .go{height:42px;width:auto;padding:0 9px;border-radius:12px;font-size:12px;flex-direction:column;gap:0;line-height:1.1}
 .ord .go b{font-size:17px}
 .ord.leave{animation:ordOut .45s forwards}
 @keyframes ordOut{to{transform:translateY(-30px) scale(.8);opacity:0}}
@@ -89,8 +89,8 @@ input{font-family:inherit}
 @keyframes ordIn{from{transform:translateX(40px);opacity:0}}
 /* tahta */
 .board-wrap{position:relative;flex-shrink:0;margin:auto 0}
-.board{display:grid;grid-template-columns:repeat(7,var(--cell));grid-template-rows:repeat(9,var(--cell));gap:var(--gap);padding:6px;border-radius:20px;background:var(--sand);box-shadow:0 0 0 3px #fff,0 8px 20px rgba(0,40,80,.3);touch-action:none}
-.cell{border-radius:calc(var(--cell)*.22);background:var(--tile1);position:relative;display:grid;place-items:center}
+.board{display:grid;grid-template-columns:repeat(var(--cols,6),var(--cell));grid-template-rows:repeat(var(--rows,8),var(--cell));-webkit-touch-callout:none;gap:var(--gap);padding:6px;border-radius:20px;background:var(--sand);box-shadow:0 0 0 3px #fff,0 8px 20px rgba(0,40,80,.3);touch-action:none}
+.cell{border-radius:calc(var(--cell)*.22);background:var(--tile1);position:relative;display:grid;place-items:center;transition:transform .1s}
 .cell:nth-child(odd){background:var(--tile2)}
 .it{position:absolute;inset:0;display:grid;place-items:center;font-size:calc(var(--cell)*.66);line-height:1;pointer-events:none;transition:transform .12s}
 .it .lv{position:absolute;right:2px;bottom:1px;font-size:calc(var(--cell)*.2);font-weight:900;color:#fff;background:rgba(20,58,92,.55);border-radius:6px;padding:0 3px;line-height:1.35;font-family:Rubik,sans-serif}
@@ -108,26 +108,28 @@ input{font-family:inherit}
 .cell.match{animation:glow 1s ease-in-out infinite}
 @keyframes glow{50%{box-shadow:inset 0 0 0 3px #ffd24d,0 0 10px 2px rgba(255,210,77,.7)}}
 .cell.need .it::before{content:"";position:absolute;right:1px;top:1px;width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 0 2px #fff}
-.cell.drop{box-shadow:inset 0 0 0 3px var(--green)}
+.cell.drop{box-shadow:inset 0 0 0 3px var(--green);background:#e6f9ec}
+.cell.dmerge{box-shadow:inset 0 0 0 3px #ffb800,0 0 14px 2px rgba(255,196,0,.85);background:#fff6cf;transform:scale(1.07);z-index:3}
+.cell.press .it{transform:scale(.88)}
 .cell.lift .it{opacity:.25}
 .pop{animation:pop .3s cubic-bezier(.2,1.6,.5,1)}
 @keyframes pop{0%{transform:scale(.4)}100%{transform:scale(1)}}
 .shake{animation:shake .3s}
 @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
-#drag{position:fixed;left:0;top:0;z-index:30;pointer-events:none;display:none;font-size:calc(var(--cell)*.8);line-height:1;filter:drop-shadow(0 8px 8px rgba(0,0,0,.3))}
-#drag.on{display:block}
+#drag{position:fixed;left:0;top:0;z-index:30;pointer-events:none;display:none;width:calc(var(--cell)*1.2);height:calc(var(--cell)*1.2);place-items:center;font-size:calc(var(--cell)*.9);line-height:1;filter:drop-shadow(0 10px 8px rgba(0,0,0,.32));will-change:transform}
+#drag.on{display:grid}
 .fly{position:fixed;z-index:25;pointer-events:none;font-size:calc(var(--cell)*.66);line-height:1;transition:transform .32s cubic-bezier(.3,.8,.4,1),opacity .32s;will-change:transform}
 .spark{position:fixed;z-index:26;pointer-events:none;width:8px;height:8px;border-radius:50%;transition:transform .55s ease-out,opacity .55s ease-in}
 .float{position:fixed;z-index:27;pointer-events:none;font-weight:900;font-size:16px;color:#fff;text-shadow:0 2px 2px rgba(0,0,0,.45);animation:floatUp .9s ease-out forwards;transform:translateX(-50%);white-space:nowrap}
 @keyframes floatUp{0%{opacity:0;margin-top:4px}20%{opacity:1}100%{opacity:0;margin-top:-40px}}
 /* bilgi çubuğu */
-.info{width:100%;max-width:440px;display:flex;align-items:center;gap:8px;padding:8px 10px 0;flex-shrink:0;min-height:52px}
-.info .box{flex:1;min-width:0;background:rgba(255,255,255,.95);border-radius:14px;padding:6px 10px;display:flex;align-items:center;gap:8px;box-shadow:0 3px 10px rgba(0,40,80,.2);min-height:46px}
+.info{width:100%;max-width:440px;display:flex;align-items:center;gap:8px;padding:6px 10px 0;flex-shrink:0;min-height:50px}
+.info .box{flex:1;min-width:0;background:rgba(255,255,255,.95);border-radius:14px;padding:6px 10px;display:flex;align-items:center;gap:8px;box-shadow:0 3px 10px rgba(0,40,80,.2);min-height:44px}
 .info .ie{font-size:28px;line-height:1}
 .info .it2{flex:1;min-width:0}
 .info .nm{font-weight:900;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .info .ds{font-size:11px;color:var(--ink2);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.info .sidebtn{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:19px;line-height:1;box-shadow:0 3px 10px rgba(0,40,80,.2);position:relative;flex-shrink:0}
+.info .sidebtn{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:19px;line-height:1;box-shadow:0 3px 10px rgba(0,40,80,.2);position:relative;flex-shrink:0}
 .info .sidebtn small{font-size:9.5px;font-weight:900;color:var(--ink2);margin-top:2px}
 .badge{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;border-radius:10px;padding:0 5px;background:var(--coral);color:#fff;font-size:11px;font-weight:900;display:grid;place-items:center;border:2px solid #fff}
 .hintbar{position:absolute;left:50%;transform:translateX(-50%);z-index:12;background:#fff;color:var(--ink);font-weight:800;font-size:13.5px;padding:9px 14px;border-radius:14px;box-shadow:0 6px 18px rgba(0,40,80,.3);max-width:92%;text-align:center;pointer-events:none;border:2.5px solid var(--gold)}
@@ -235,6 +237,27 @@ input{font-family:inherit}
 .sto button.empty{font-size:12px;color:var(--dim);font-weight:800}
 .sto button.lock{background:#e8eef4;font-size:16px}
 
+/* kısa ekranlar (iPhone SE vb.): tahtaya daha çok yer */
+body.short .top{padding:calc(var(--safe-t) + 3px) 8px 3px}
+body.short .lvl{width:32px;height:32px;font-size:14px}
+body.short .tbtn{width:30px;height:30px}
+body.short .orders{min-height:56px;padding:1px 10px 4px}
+body.short .ord{height:50px;padding:4px 6px;border-radius:14px}
+body.short .ord .who{width:38px}
+body.short .ord .who b{font-size:19px}
+body.short .ord .need span{width:32px;height:32px;font-size:21px;border-radius:10px}
+body.short .ord .go{height:38px}
+body.short .info{padding-top:4px;min-height:44px}
+body.short .info .box{min-height:40px;padding:4px 9px}
+body.short .info .sidebtn{width:40px;height:40px}
+body.short .info .ie{font-size:24px}
+body.short .nav{height:calc(50px + var(--safe-b))}
+body.short .nav button{padding:2px 0}
+body.short .nav button b{font-size:19px;margin-bottom:0}
+body.short .nav button{font-size:9px}
+body.short #sc-board{padding-bottom:calc(52px + var(--safe-b))}
+body.short .board{padding:5px}
+
 </style>
 </head>
 <body>
@@ -325,7 +348,8 @@ input{font-family:inherit}
    Sunucu her hamleyi bu kurallarla tekrar uygular; telefon sadece gösterir.
    Rastgelelik: sunucunun gizli anahtarıyla üretilen sayılar (S.rc sayacı).
    ===================================================================== */
-const W = 7, H = 9, CELLS = W * H;
+const W = 6, H = 8, CELLS = W * H, MID = Math.floor(H / 2) * W + Math.floor(W / 2);
+const OLD_W = 7, OLD_H = 9;  // sürüm 1 tahtası (eski kayıtları taşımak için)
 
 /* Eşya zincirleri: harf + seviye. "*" = paketli (üstüne aynısını bırakınca açılır), "~" = baloncuk */
 const CHAINS = {
@@ -411,19 +435,18 @@ function rnd(S, ctx) {
 
 /* ---------------- başlangıç ---------------- */
 const START_BOARD = [
-  "b2*", "s1*", "f2*", null, "b3*", "s2*", "f1*",
-  "s2*", null, null, null, null, null, "b2*",
-  "f3*", null, "B1", null, "S1", null, "s3*",
-  "b1*", null, null, null, null, null, "f2*",
-  null, null, "b1", null, "b1", null, null,
-  "s1*", null, null, "F1", null, null, "b2*",
-  "f1*", null, null, null, null, null, "s2*",
-  "b3*", "s3*", null, "C1", null, "f3*", "b4*",
-  "s4*", "f2*", "b2*", "D1*", "s2*", "f4*", "s1*",
+  "b2*", "s1*", "f2*", "b3*", "s2*", "f1*",
+  "s2*", null, null, null, null, null,
+  null, "B1", null, null, "S1", "s3*",
+  "f3*", null, "b1", "b1", null, null,
+  null, null, "F1", null, null, "f2*",
+  "b1*", null, null, "C1", null, null,
+  null, null, null, null, null, "s2*",
+  "s4*", "b3*", "f2*", "D1*", "f4*", "b4*",
 ];
 function newState(now) {
   return {
-    v: 1, b: START_BOARD.slice(), bub: {}, sto: [], stMax: ECON.ST_START, inbox: [],
+    v: 2, b: START_BOARD.slice(), bub: {}, sto: [], stMax: ECON.ST_START, inbox: [],
     en: ECON.EN_MAX, enAt: now, coins: ECON.START_COINS, gems: ECON.START_GEMS, br: 0, xp: 0, level: 1, xpIn: 0,
     rc: 0, oid: 3,
     ord: [{ id: 1, who: "nine", req: ["b2"], co: 8, br: 1, xp: 2 }, { id: 2, who: "hasan", req: ["s2"], co: 8, br: 1, xp: 2 }],
@@ -442,13 +465,30 @@ function newState(now) {
 function normalize(S, now) {
   const D = newState(now);
   for (const k in D) if (S[k] === undefined) S[k] = D[k];
+  if (Array.isArray(S.b) && S.b.length === OLD_W * OLD_H) migrateBoard(S);
   if (!Array.isArray(S.b) || S.b.length !== CELLS) S.b = D.b;
+  if (!Array.isArray(S.inbox)) S.inbox = [];
   for (const k of Object.keys(D.stat)) if (typeof S.stat[k] !== "number") S.stat[k] = 0;
   regen(S, now);
   expireBubbles(S, now);
   const wk = weekKey(now);
   if (S.weekId !== wk) { if (S.weekId === wk - 1) { S.prevWeekId = S.weekId; S.prevWeekScore = S.weekScore; } S.weekId = wk; S.weekScore = 0; }
   return S;
+}
+/* Sürüm 1'deki 7x9 tahtayı 6x8'e taşır: yerinde kalabilenler aynı yerde kalır,
+   taşanlar boş hücrelere, yer yoksa hediye kutusuna gider. Paketli (kilitli) taşanlar
+   ve kısa ömürlü baloncuklar bırakılır. Sunucu ve telefon aynı sonucu üretir. */
+function migrateBoard(S) {
+  const old = S.b, nb = new Array(CELLS).fill(null), extra = [];
+  for (let i = 0; i < old.length; i++) {
+    const c = old[i]; if (!c || typeof c !== "string" || /~$/.test(c)) continue;
+    const x = i % OLD_W, y = Math.floor(i / OLD_W);
+    if (x < W && y < H) nb[y * W + x] = c; else if (!/\*$/.test(c)) extra.push(c);
+  }
+  S.b = nb; S.bub = {};
+  if (!Array.isArray(S.inbox)) S.inbox = [];
+  for (const c of extra) { const k = nearestEmpty(S, MID); if (k >= 0) S.b[k] = c; else S.inbox.push(c); }
+  S.v = 2;
 }
 function regen(S, now) {
   const mx = enMax(S, now), ms = regenMs(S, now);
@@ -672,12 +712,12 @@ function runAction(S, a, now, ctx) {
     }
     case "unstore": {                                                 // depodan tahtaya
       const k = a.k; if (!Number.isInteger(k) || k < 0 || k >= S.sto.length) return fail("bad");
-      let to = okCell(a.to) && !S.b[a.to] ? a.to : nearestEmpty(S, 31); if (to < 0) return fail("full");
+      let to = okCell(a.to) && !S.b[a.to] ? a.to : nearestEmpty(S, MID); if (to < 0) return fail("full");
       S.b[to] = S.sto[k]; S.sto.splice(k, 1); out.to = to; break;
     }
     case "claim": {                                                   // hediye kutusundan (gelen kutusu) tahtaya
       if (!S.inbox.length) return fail("bad");
-      const to = nearestEmpty(S, 31); if (to < 0) return fail("full");
+      const to = nearestEmpty(S, MID); if (to < 0) return fail("full");
       S.b[to] = S.inbox.shift(); out.to = to; out.item = S.b[to]; break;
     }
     case "deliver": {
@@ -749,7 +789,7 @@ const canDaily = (S, now) => S.streakDay !== trDay(now);
    MAVİ KOY — oyun ekranı (Telegram Mini App)
    Bütün hesaplar sunucuda tekrar yapılır; burası gösterir ve hamleleri gönderir.
    ===================================================================== */
-const CLIENT_VERSION = "1";
+const CLIENT_VERSION = "2";
 const CONFIG = {
   API_URL: "https://mavi-koy.mustafaaunver.workers.dev",   // Cloudflare Worker adresin
   BOT_USERNAME: "", CHANNEL_URL: "",                       // sunucudan otomatik gelir
@@ -829,6 +869,7 @@ tr: {
   teamInvite: "📤 Takıma davet et", teamInviteText: "Mavi Koy'da takımıma katıl! 🛡 Takım: {name} · Kod: {code}", teamWeek: "Bu hafta {s} XP", teamMembers: "ÜYELER · {n}/{m}", joinTeamQ: "{code} kodlu takıma katılmak ister misin?",
   setTitle: "Ayarlar", sound: "🔊 Ses efektleri", haptic: "📳 Titreşim", lang: "🌐 Dil", howTo: "❓ Nasıl oynanır?", channel: "📢 Duyuru kanalı", version: "Sürüm {v}", offlineNote: "⚠️ Sunucuya bağlanılamıyor, internetini kontrol et.",
   howT: "Nasıl oynanır?", howP: "• ⚡ işaretli üreteçlere dokun: eşya çıkar (1 enerji).\n• Aynı iki eşyayı üst üste sürükle: bir üst seviyesi olur.\n• Yukarıdaki siparişleri hazırla ve teslim et: 🪙 altın, 🧱 tuğla ve XP kazan.\n• Tuğlalarla koyu yenile: kafe, iskele, fırın, bahçe, barınak, fener.\n• Çizgili (paketli) eşyaların üstüne aynısını bırakırsan açılır.\n• Yer kalmazsa eşya sat ya da 📦 depoya koy.\n• Enerji zamanla dolar; dolunca bot haber verir.", ok: "Tamam",
+  updT: "Güncelleme", updClient: "Oyunun yeni sürümü çıktı. Yüklemek için dokun.", updServer: "Oyun şu an güncelleniyor. Birkaç dakika sonra tekrar aç.", updBtn: "Yenile",
   tut0: "İki buğdayı birleştir: birini diğerinin üstüne sürükle 👆", tut1: "Nine'nin siparişi hazır! Teslim et 👆", tut2: "Oltaya 🎣 dokun, deniz ürünü çıkar",
   tut3: "Aynı eşyaları birleştir ve Balıkçı Hasan'ın siparişini hazırla", tut4: "Tuğlaların var! KOY'a git ve kafeyi tamir et", tut5: "Görevi yapmak için Yap'a bas",
   tutDoneT: "Harika gidiyorsun! 🎉", tutDoneP: "Siparişleri hazırla, tuğla topla ve Mavi Koy'u baştan kur.\n\n🎁 Çizgili paketli eşyaların üstüne aynısını bırakırsan açılır.\n⚡ Enerjin bitince biraz dinlen; dolunca bot sana haber verir.",
@@ -896,6 +937,7 @@ en: {
   teamInvite: "📤 Invite to team", teamInviteText: "Join my team in Blue Cove! 🛡 Team: {name} · Code: {code}", teamWeek: "{s} XP this week", teamMembers: "MEMBERS · {n}/{m}", joinTeamQ: "Join the team with code {code}?",
   setTitle: "Settings", sound: "🔊 Sound effects", haptic: "📳 Vibration", lang: "🌐 Language", howTo: "❓ How to play", channel: "📢 News channel", version: "Version {v}", offlineNote: "⚠️ Can't reach the server, check your connection.",
   howT: "How to play", howP: "• Tap ⚡ producers to make items (1 energy).\n• Drag two identical items together to get the next level.\n• Prepare the orders on top and deliver them: earn 🪙 gold, 🧱 bricks and XP.\n• Use bricks to rebuild the cove: café, pier, bakery, garden, harbor, lighthouse.\n• Drop a matching item on a striped (wrapped) item to unwrap it.\n• Out of space? Sell items or use 📦 storage.\n• Energy refills over time; the bot tells you when it's full.", ok: "OK",
+  updT: "Update", updClient: "A new version of the game is out. Tap to load it.", updServer: "The game is being updated. Please open it again in a few minutes.", updBtn: "Reload",
   tut0: "Merge the two wheats: drag one onto the other 👆", tut1: "Granny's order is ready! Deliver it 👆", tut2: "Tap the fishing rod 🎣 to get seafood",
   tut3: "Merge identical items and prepare Fisher Hasan's order", tut4: "You have bricks! Go to the COVE and fix the café", tut5: "Tap Do it to complete the task",
   tutDoneT: "You're doing great! 🎉", tutDoneP: "Fill orders, collect bricks and rebuild Blue Cove from scratch.\n\n🎁 Drop a matching item on striped wrapped items to unwrap them.\n⚡ When energy runs out, take a break; the bot tells you when it's full.",
@@ -1031,10 +1073,34 @@ const LOCAL_R = [];
 const ctx = { R: i => SERVER ? (i >= POOL.from && i < POOL.from + POOL.v.length ? POOL.v[i - POOL.from] : undefined) : (LOCAL_R[i] !== undefined ? LOCAL_R[i] : (LOCAL_R[i] = Math.random())) };
 function saveLocal() { if (S && !SERVER) LS.set(KEY, S); }
 async function api(path, body) {
-  const r = await fetch(CONFIG.API_URL.replace(/\/$/, "") + path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(Object.assign({ initData: tg.initData }, body || {})) });
+  const r = await fetch(CONFIG.API_URL.replace(/\/$/, "") + path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(Object.assign({ initData: tg.initData, cv: +CLIENT_VERSION }, body || {})) });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) { const e = new Error(j.error || "HTTP " + r.status); e.status = r.status; throw e; }
+  if (!r.ok) { const e = new Error(j.error || "HTTP " + r.status); e.status = r.status; if (r.status === 426) needUpdate("client"); throw e; }
+  if ((path === "/api/state" || path === "/api/sync") && (j.sv | 0) < 2) { needUpdate("server"); const e = new Error("oldServer"); e.status = 503; throw e; }
   return j;
+}
+/* Sürüm kontrolü: GitHub'daki oyun ekranı daha yeniyse bir kez yenilenir (Telegram bilgisi adreste kalır) */
+let updBlocked = false;
+async function checkUpdate() {
+  try {
+    const base = new URL(CONFIG.WEBAPP_URL); if (location.host !== base.host) return false;
+    const r = await fetch(base.href + "index.html?cb=" + Date.now(), { cache: "no-store" });
+    const m = (await r.text()).match(/CLIENT_VERSION = "(\d+)"/);
+    if (m && +m[1] > +CLIENT_VERSION) {
+      const k = "mk_reload_" + m[1]; let done = false; try { done = !!sessionStorage.getItem(k); sessionStorage.setItem(k, "1"); } catch (e) {}
+      if (done) return false;
+      const u = new URL(location.href); u.searchParams.set("v", m[1]); location.replace(u.toString()); return true;
+    }
+  } catch (e) {}
+  return false;
+}
+let lastUpdCheck = 0;
+function maybeCheckUpdate() { if (Date.now() - lastUpdCheck > 10 * 60000) { lastUpdCheck = Date.now(); checkUpdate(); } }
+async function needUpdate(kind) {
+  if (updBlocked) return; updBlocked = true;
+  if (kind === "client" && await checkUpdate()) return;
+  modal(`<div class="big">🛠️</div><h2>${t("updT")}</h2><p>${t(kind === "client" ? "updClient" : "updServer")}</p><button class="btn btn-green" id="updGo">${t("updBtn")}</button>`);
+  const b = $("updGo"); if (b) b.onclick = () => { const u = new URL(location.href); u.searchParams.set("v", Date.now() % 100000); location.replace(u.toString()); };
 }
 function setStatus(s) { serverStatus = s; $("offDot").classList.toggle("on", s === "offline" || s === "auth"); }
 function netErr(e) { if (e && e.status === 401) { setStatus("auth"); toast(t("sessionExpired")); } else { setStatus("offline"); toast(t("err_net")); } }
@@ -1144,17 +1210,28 @@ let CELL = 50, GAP = 4, sel = -1, hintItem = null;
 for (let i = 0; i < CELLS; i++) { const c = document.createElement("div"); c.className = "cell"; c.dataset.i = i; boardEl.appendChild(c); }
 const cellEls = [...boardEl.children];
 function layout() {
-  const cs = getComputedStyle(document.documentElement), v = k => parseFloat(cs.getPropertyValue(k)) || 0;
-  const safe = v("--tg-safe-area-inset-top") + v("--tg-content-safe-area-inset-top") + v("--tg-safe-area-inset-bottom");
+  const cs = getComputedStyle(document.documentElement), v = k => parseFloat(cs.getPropertyValue(k)) || 0, root = document.documentElement.style;
   const vw = Math.min(window.innerWidth, 500), vh = window.innerHeight;
-  GAP = vw < 360 ? 3 : 4;
-  const byW = Math.floor((vw - 20 - 12 - 6 * GAP) / 7);
-  const byH = Math.floor((vh - safe - 50 - 74 - 58 - 64 - 14 - 12 - 8 * GAP) / 9);
-  CELL = Math.max(34, Math.min(64, byW, byH));
-  document.documentElement.style.setProperty("--cell", CELL + "px");
-  document.documentElement.style.setProperty("--gap", GAP + "px");
+  const short = vh < 720; document.body.classList.toggle("short", short);   // kısa ekranlarda çubuklar incelir, tahta büyür
+  GAP = vw < 360 || short ? 3 : 4;
+  root.setProperty("--cols", W); root.setProperty("--rows", H); root.setProperty("--gap", GAP + "px");
+  const byW = Math.floor((vw - 20 - 12 - (W - 1) * GAP) / W);
+  /* tahtaya kalan yükseklik: ekran açıksa gerçek ölçüden, değilse tahminle */
+  const scr = $("sc-board"), info = scr && scr.querySelector(".info");
+  let availH;
+  if (scr && scr.classList.contains("on") && scr.clientHeight > 100) {
+    const ps = getComputedStyle(scr);
+    availH = scr.clientHeight - parseFloat(ps.paddingTop) - parseFloat(ps.paddingBottom) - $("orders").offsetHeight - (info ? info.offsetHeight : 50) - 14;
+  } else {
+    const safe = v("--tg-safe-area-inset-top") + v("--tg-content-safe-area-inset-top") + v("--tg-safe-area-inset-bottom");
+    availH = vh - safe - 45 - 66 - 50 - 60 - 14;
+  }
+  const byH = Math.floor((availH - 12 - (H - 1) * GAP) / H);
+  CELL = Math.max(34, Math.min(70, byW, byH));
+  root.setProperty("--cell", CELL + "px");
 }
 window.addEventListener("resize", () => { layout(); renderTut(); });
+if (inTelegram && tg.onEvent) ["safeAreaChanged", "contentSafeAreaChanged", "fullscreenChanged", "viewportChanged"].forEach(ev => { try { tg.onEvent(ev, () => setTimeout(() => { layout(); renderTut(); }, 60)); } catch (e) {} });
 /* sipariş için gereken ve tahtada olan hücreler */
 function neededCells() {
   const set = new Set(), used = new Set();
@@ -1319,41 +1396,81 @@ function doDeliver(id) {
 }
 function renderAll(enterId) { renderBoard(); renderOrders(enterId); renderInfo(); renderTop(); if (current === "cove") renderCove(); renderTut(); }
 
-/* ---------- dokunma ve sürükleme ---------- */
-const DR = { on: false, from: -1, pid: null, sx: 0, sy: 0, moving: false };
+/* ---------- dokunma ve sürükleme ----------
+   - bırakılan yer parmağın altındaki karedir (kareler arası boşluk en yakın kareye sayılır)
+   - sınıra yakın bırakılırsa birleşebilen komşu kareye çekilir
+   - üretece dokunurken parmak biraz kaysa da dokunma sayılır */
+const DR = { on: false, from: -1, pid: null, sx: 0, sy: 0, moving: false, far: 0, touch: true };
+let dropI = -1;
+function cellAtPoint(x, y, slack) {
+  const r = boardEl.getBoundingClientRect(), pad = (r.width - (W * CELL + (W - 1) * GAP)) / 2, step = CELL + GAP;
+  const fx = (x - r.left - pad + GAP / 2) / step, fy = (y - r.top - pad + GAP / 2) / step;
+  if (fx < -slack || fy < -slack || fx >= W + slack || fy >= H + slack) return null;
+  const cx = Math.min(W - 1, Math.max(0, Math.floor(fx))), cy = Math.min(H - 1, Math.max(0, Math.floor(fy)));
+  return { i: cy * W + cx, fx, fy };
+}
+function canMerge(a, b) {
+  if (!a || !b || !isPlain(a) || /~$/.test(b)) return false;
+  const pa = parse(a), pb = parse(b);
+  return pa.ch === pb.ch && pa.lv === pb.lv && pa.lv < CHAINS[pa.ch].max;
+}
+const liftOf = () => (DR.touch ? CELL * 0.2 : 0);
+function dropTarget(x, y) {
+  const h = cellAtPoint(x, y - liftOf(), 0.5); if (!h) return -1;
+  const code = S.b[DR.from];
+  if (h.i !== DR.from && canMerge(code, S.b[h.i])) return h.i;
+  const cx = h.i % W, cy = Math.floor(h.i / W); let best = -1, bd = 0.72;
+  for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+    const nx = cx + dx, ny = cy + dy; if ((!dx && !dy) || nx < 0 || ny < 0 || nx >= W || ny >= H) continue;
+    const j = ny * W + nx; if (j === DR.from || !canMerge(code, S.b[j])) continue;
+    const d = Math.hypot(h.fx - (nx + 0.5), h.fy - (ny + 0.5)); if (d < bd) { bd = d; best = j; }
+  }
+  return best >= 0 ? best : h.i;
+}
+function clearDrop() { if (dropI >= 0) cellEls[dropI].classList.remove("drop", "dmerge"); dropI = -1; }
 boardEl.addEventListener("pointerdown", e => {
-  const c = e.target.closest(".cell"); if (!c || !S) return;
-  const i = +c.dataset.i; Object.assign(DR, { on: true, from: i, pid: e.pointerId, sx: e.clientX, sy: e.clientY, moving: false });
+  if (!S || DR.on || (e.pointerType === "mouse" && e.button !== 0)) return;
+  const h = cellAtPoint(e.clientX, e.clientY, 0); if (!h) return;
+  Object.assign(DR, { on: true, from: h.i, pid: e.pointerId, sx: e.clientX, sy: e.clientY, moving: false, far: 0, touch: e.pointerType !== "mouse" });
   try { boardEl.setPointerCapture(e.pointerId); } catch (er) {}
+  if (S.b[h.i]) cellEls[h.i].classList.add("press");
 });
-let dropEl = null;
 boardEl.addEventListener("pointermove", e => {
   if (!DR.on || e.pointerId !== DR.pid) return;
+  const dist = Math.hypot(e.clientX - DR.sx, e.clientY - DR.sy); if (dist > DR.far) DR.far = dist;
   if (!DR.moving) {
-    if (Math.hypot(e.clientX - DR.sx, e.clientY - DR.sy) < 8) return;
-    const code = S.b[DR.from]; if (!code || !isPlain(code)) { DR.on = false; return; }
-    DR.moving = true; sel = DR.from; hintItem = null; renderBoard(); renderInfo();
+    if (dist < (DR.touch ? 10 : 6)) return;
+    const code = S.b[DR.from]; if (!code || !isPlain(code)) return;
+    DR.moving = true; sel = DR.from; hintItem = null; cellEls[DR.from].classList.remove("press"); renderBoard(); renderInfo();
     $("drag").textContent = emo(code); $("drag").classList.add("on"); cellEls[DR.from].classList.add("lift"); haptic("select");
   }
-  const lift = e.pointerType === "mouse" ? 0 : CELL * 0.55;
-  $("drag").style.transform = `translate(${e.clientX - CELL * 0.4}px,${e.clientY - CELL * 0.4 - lift}px)`;
-  const el = document.elementFromPoint(e.clientX, e.clientY - lift), c = el && el.closest && el.closest(".cell");
-  if (dropEl && dropEl !== c) dropEl.classList.remove("drop");
-  dropEl = c && +c.dataset.i !== DR.from ? c : null; if (dropEl) dropEl.classList.add("drop");
+  const g = CELL * 1.2;
+  $("drag").style.transform = `translate(${e.clientX - g / 2}px,${e.clientY - liftOf() - g * 0.62}px)`;
+  const tg2 = dropTarget(e.clientX, e.clientY), ti = tg2 === DR.from ? -1 : tg2;
+  if (ti !== dropI) {
+    clearDrop(); dropI = ti;
+    if (ti >= 0) { const m = canMerge(S.b[DR.from], S.b[ti]); cellEls[ti].classList.add(m ? "dmerge" : "drop"); if (m) haptic("select"); }
+  }
 });
 function endPointer(e, cancel) {
   if (!DR.on || e.pointerId !== DR.pid) return;
   DR.on = false; const from = DR.from;
+  cellEls[from].classList.remove("press");
+  try { boardEl.releasePointerCapture(e.pointerId); } catch (er) {}
   if (DR.moving) {
     $("drag").classList.remove("on"); cellEls[from].classList.remove("lift");
-    const target = dropEl ? +dropEl.dataset.i : -1; if (dropEl) dropEl.classList.remove("drop"); dropEl = null;
-    if (!cancel && target >= 0) doMove(from, target); else renderBoard();
+    const target = dropI; clearDrop();
+    if (cancel) { renderBoard(); return; }
+    if (target >= 0) { doMove(from, target); return; }
+    renderBoard();
+    if (DR.far < CELL * 0.6) onTap(from);     // yerinde azıcık kaydıysa dokunma say
     return;
   }
-  if (!cancel) onTap(from);
+  if (!cancel && DR.far < CELL * 0.6) onTap(from);
 }
 boardEl.addEventListener("pointerup", e => endPointer(e, false));
 boardEl.addEventListener("pointercancel", e => endPointer(e, true));
+boardEl.addEventListener("contextmenu", e => e.preventDefault());
 function onTap(i) {
   const code = S.b[i]; hintItem = null;
   if (!code) { sel = -1; renderBoard(); renderInfo(); return; }
@@ -1690,7 +1807,7 @@ setInterval(() => {
   renderTop();
   if (current === "shop") { const c = $("bazaarCd"); if (c) c.textContent = t("bazaarReset", { t: hms(nextDayIn()) }); }
 }, 1000);
-document.addEventListener("visibilitychange", () => { if (AU.ctx) { if (document.hidden) AU.ctx.suspend(); else AU.ctx.resume(); } if (document.hidden) { saveLocal(); sync(true); } else if (SERVER) fetchState().then(render); });
+document.addEventListener("visibilitychange", () => { if (AU.ctx) { if (document.hidden) AU.ctx.suspend(); else AU.ctx.resume(); } if (document.hidden) { saveLocal(); sync(true); } else { if (SERVER) fetchState().then(render); maybeCheckUpdate(); } });
 setInterval(() => { if (SERVER && !document.hidden && !queue.length) sync(true); }, 60000);
 
 /* ---------------- başlangıç ---------------- */
@@ -1698,9 +1815,10 @@ async function boot() {
   applyI18n(); layout();
   const local = LS.get(KEY, null);
   S = normalize(SERVER ? newState(Date.now()) : (local || newState(Date.now())), Date.now());
-  if (SERVER) { const ok = await fetchState(); if (!ok) toast(t("err_net")); }
-  applyI18n(); go("board");
+  if (SERVER) { const ok = await fetchState(); if (!ok && !updBlocked) toast(t("err_net")); }
+  applyI18n(); go("board"); layout(); renderAll();
   $("loading").classList.add("off");
+  setTimeout(maybeCheckUpdate, 2500);
   if (!SERVER && !local) setTimeout(showHow, 300);
   const sp = String(startParam || "");
   if (sp.startsWith("team_")) setTimeout(() => askJoinTeam(sp.slice(5)), 600);
