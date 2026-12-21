@@ -258,6 +258,101 @@ body.short .nav button{font-size:9px}
 body.short #sc-board{padding-bottom:calc(52px + var(--safe-b))}
 body.short .board{padding:5px}
 
+/* ---------- KOY HARİTASI ---------- */
+#sc-cove{padding:0;overflow:hidden}
+.map-scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:#1f9be0}
+.map{position:relative;width:100%;max-width:500px;margin:0 auto;aspect-ratio:400/1000}
+.map-foot{height:calc(150px + var(--safe-b));background:#8fd16a;max-width:500px;margin:0 auto}
+#mapSvg,#mapSvg svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#mapUi{position:absolute;inset:0;pointer-events:none}
+#mapUi > *{pointer-events:auto}
+.map-hud{position:absolute;top:8px;right:10px;display:flex;gap:6px;z-index:4;pointer-events:none}
+.map-hud .pill{background:rgba(255,255,255,.94);border-radius:14px;padding:5px 10px;font-weight:900;font-size:14px;box-shadow:0 3px 10px rgba(0,40,80,.2)}
+.plate{position:absolute;transform:translate(-50%,0);white-space:nowrap;background:#fff;border-radius:12px;padding:4px 9px 4px 7px;font-weight:900;font-size:11.5px;color:var(--ink);box-shadow:0 3px 8px rgba(0,40,80,.25);display:flex;align-items:center;gap:5px;line-height:1.1}
+.plate .ok{width:16px;height:16px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:10px}
+.plate.cur{background:linear-gradient(180deg,#fff7d6,#ffe9a3);box-shadow:0 0 0 2px #ffc83d,0 4px 12px rgba(0,40,80,.3);padding:5px 10px 6px;flex-direction:column;align-items:stretch;gap:3px;font-size:12.5px}
+.plate.cur .pb{height:6px;border-radius:4px;background:rgba(0,0,0,.12);overflow:hidden}
+.plate.cur .pb i{display:block;height:100%;background:linear-gradient(90deg,#2fbf5b,#7be08f);border-radius:4px}
+.plate.cur small{font-size:10px;color:var(--ink2);text-align:center}
+.lockb{position:absolute;transform:translate(-50%,-50%);text-align:center;color:#5b7a93;font-weight:900;font-size:11px;white-space:nowrap}
+.lockb b{display:grid;place-items:center;width:38px;height:38px;margin:0 auto 3px;border-radius:50%;background:#fff;box-shadow:0 3px 10px rgba(0,40,80,.22);font-size:19px}
+.lockb span{background:rgba(255,255,255,.9);border-radius:9px;padding:2px 7px}
+.mpin{position:absolute;transform:translate(-50%,-100%);font-size:26px;animation:pinB 1.1s ease-in-out infinite;filter:drop-shadow(0 4px 4px rgba(0,0,0,.3));pointer-events:none}
+@keyframes pinB{50%{transform:translate(-50%,calc(-100% - 7px))}}
+.map-card{position:absolute;left:10px;right:10px;bottom:calc(64px + var(--safe-b));max-width:480px;margin:0 auto;background:#fff;border-radius:20px;padding:9px 10px;display:flex;align-items:center;gap:10px;box-shadow:0 8px 24px rgba(0,30,60,.35);z-index:5}
+body.short .map-card{bottom:calc(56px + var(--safe-b))}
+.map-card .th{width:62px;height:54px;flex-shrink:0;border-radius:14px;background:linear-gradient(180deg,#bfe9ff,#e7f7ff 60%,#f6dfa6 60%);display:grid;place-items:center;overflow:hidden}
+.map-card .th svg{width:58px;height:50px}
+.map-card .mid{flex:1;min-width:0}
+.map-card .nm{font-weight:900;font-size:15px;display:flex;justify-content:space-between;gap:6px}
+.map-card .nm span{color:var(--ink2);font-size:12.5px}
+.map-card .pb{height:7px;border-radius:5px;background:#e8eef4;overflow:hidden;margin:4px 0}
+.map-card .pb i{display:block;height:100%;background:linear-gradient(90deg,#2fbf5b,#7be08f);border-radius:5px;transition:width .5s}
+.map-card .nx{font-size:11.5px;font-weight:700;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.map-card .go{flex:0 0 auto;width:auto;padding:7px 12px;border-radius:14px;font-size:15px;line-height:1.1;min-height:48px}
+.map-card .go small{display:block;font-size:11px;font-weight:800;opacity:.95}
+.map-card.all{justify-content:center;text-align:center;font-weight:800;font-size:13px;color:var(--ink2)}
+/* bölge sayfası */
+.modal.sheet{align-items:flex-end;padding:0}
+.modal.sheet .mbox{max-width:500px;border-radius:26px 26px 0 0;padding:0 0 calc(14px + var(--safe-b));animation:shIn .28s cubic-bezier(.2,1,.4,1);max-height:88vh;text-align:left}
+@keyframes shIn{from{transform:translateY(100%)}}
+.sh-art{position:relative;display:flex;gap:8px;padding:14px 14px 10px;background:linear-gradient(180deg,#9fe3ff,#d9f4ff 58%,#f6dfa6 58%,#fbe9bf);border-radius:26px 26px 0 0}
+.sh-art > div{flex:1;text-align:center;background:rgba(255,255,255,.35);border-radius:16px;padding:6px 4px 4px}
+.sh-art svg{width:100%;height:96px}
+.sh-art small{display:inline-block;font-size:10.5px;font-weight:900;background:#fff;border-radius:8px;padding:2px 8px;color:var(--ink2)}
+.sh-art .arr{flex:0 0 18px;background:none;align-self:center;font-size:20px;font-weight:900;color:#fff;text-shadow:0 2px 4px rgba(0,40,80,.35)}
+.sh-x{position:absolute;right:12px;top:10px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.92);font-size:16px;font-weight:900;box-shadow:0 2px 8px rgba(0,40,80,.2)}
+.sh-body{padding:12px 14px 0}
+.sh-body h2{font-size:20px;font-weight:900;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.sh-body h2 span{font-size:13px;color:var(--ink2)}
+.sh-body .story{font-size:13px;font-weight:600;color:var(--ink2);line-height:1.4;background:#f3f7fb;border-radius:12px;padding:8px 10px;margin:6px 0 10px}
+.sh-body .pb{height:8px;border-radius:5px;background:#e8eef4;overflow:hidden;margin-bottom:10px}
+.sh-body .pb i{display:block;height:100%;background:linear-gradient(90deg,#2fbf5b,#7be08f)}
+.sh-rw{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-weight:900;font-size:12.5px;color:var(--ink2);margin-top:8px}
+.sh-rw .chip{font-size:13px}
+/* harita canlandırmaları */
+.map-svg .bob{animation:bob 3.4s ease-in-out infinite}
+.map-svg .bob2{animation-duration:4.1s;animation-delay:-1.3s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(2.5px) rotate(2deg)}}
+.map-svg .gull{animation:gull 8s ease-in-out infinite}
+@keyframes gull{0%,100%{transform:translate(0,0)}50%{transform:translate(16px,-7px)}}
+.map-svg .wv{animation:wv 4.5s ease-in-out infinite}
+@keyframes wv{0%,100%{opacity:.15}50%{opacity:1}}
+.map-svg .foam{animation:foam 5s ease-in-out infinite}
+@keyframes foam{0%,100%{opacity:.5}50%{opacity:.95}}
+.map-svg .spin{animation:spin 7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.map-svg .beam{animation:beam 4s linear infinite}
+@keyframes beam{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}100%{transform:scaleX(1)}}
+.map-svg .smoke{animation:smoke 3s ease-out infinite}
+@keyframes smoke{0%{transform:translateY(5px);opacity:.1}40%{opacity:1}100%{transform:translateY(-8px);opacity:0}}
+.map-svg .drops{animation:drops 1.2s ease-in-out infinite}
+@keyframes drops{50%{transform:translateY(-2px)}}
+.map-svg .glow{animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{50%{opacity:.45}}
+.map-svg .ring{animation:ring 1.6s linear infinite}
+@keyframes ring{to{stroke-dashoffset:-24}}
+.map-svg .area{cursor:pointer}
+.map-svg .ab.pop{animation:apop .7s cubic-bezier(.3,1.6,.5,1)}
+@keyframes apop{0%{transform:scale(1)}35%{transform:scale(1.14)}100%{transform:scale(1)}}
+.map-svg .fog.clear{transition:opacity 1.1s ease,transform 1.1s ease;opacity:0;transform:scale(1.35)}
+@media (prefers-reduced-motion:reduce){.map-svg *{animation:none!important}}
+.sh-done{margin:-6px -6px 4px;border-radius:18px;background:linear-gradient(180deg,#9fe3ff,#d9f4ff 62%,#f6dfa6 62%);padding:8px 0 4px}
+.sh-done svg{width:100%;height:130px}
+.map-tabs{position:absolute;top:8px;left:10px;display:flex;gap:4px;z-index:4;background:rgba(255,255,255,.9);border-radius:14px;padding:3px;box-shadow:0 3px 10px rgba(0,40,80,.2)}
+.map-tabs button{border-radius:11px;padding:5px 9px;font-weight:900;font-size:12px;color:var(--ink2);white-space:nowrap}
+.map-tabs button.on{background:var(--blue);color:#fff}
+.map-card.all{flex-direction:column;gap:8px}
+.map-card.all .go{width:100%}
+.map-svg .dolph{animation:dolph 6s ease-in-out infinite}
+@keyframes dolph{0%,55%,100%{transform:translate(0,6px) rotate(0);opacity:0}62%{opacity:1}70%{transform:translate(-6px,-6px) rotate(-18deg);opacity:1}80%{transform:translate(-14px,0) rotate(-35deg);opacity:1}86%{opacity:0}}
+.map-svg .swim{animation:swim 5s ease-in-out infinite}
+@keyframes swim{50%{transform:translate(-5px,3px)}}
+.map-svg .flag{animation:flag 1.6s ease-in-out infinite;transform-origin:0 -23px}
+@keyframes flag{50%{transform:skewY(-4deg) scaleX(.94)}}
+.map-svg .fw{animation:fw 2.2s ease-out infinite}
+@keyframes fw{0%{transform:scale(.2);opacity:0}20%{opacity:1}70%{transform:scale(1.15);opacity:.9}100%{transform:scale(1.3);opacity:0}}
+
 </style>
 </head>
 <body>
@@ -287,10 +382,9 @@ body.short .board{padding:5px}
 
     <!-- KOY -->
     <section class="screen" id="sc-cove">
-      <div class="title" data-i18n="coveTitle"></div>
-      <div class="cove" id="cove"></div>
-      <div class="bricks"><span>🧱 <b id="brV">0</b></span><span>🪙 <b id="coV2">0</b></span></div>
-      <div class="card" id="areaCard"></div>
+      <div class="map-scroll" id="mapScroll"><div class="map" id="coveMap"><div id="mapSvg"></div><div id="mapUi"></div></div><div class="map-foot"></div></div>
+      <div class="map-tabs hidden" id="mapTabs"></div><div class="map-hud"><span class="pill">🧱 <b id="brV">0</b></span></div>
+      <div class="map-card" id="areaCard"></div>
     </section>
 
     <!-- MAĞAZA -->
@@ -382,7 +476,7 @@ const ECON = {
   PASS_DAILY_GEM: 6,
   DQ_EN: 15, DQ_BONUS_GEM: 5,
   REF_NEW_GEM: 15, REF_INV_GEM: 25, REF_INV_EN: 50, REF_LEVEL: 5,
-  TEAM_COST: 500, TASK_COIN: [0, 20, 30, 35, 40, 45],          // bölgeye göre tuğla başına altın (kafe bedava)
+  TEAM_COST: 500, TASK_COIN: [0, 20, 30, 35, 40, 45, 30, 31, 32, 33, 34, 36],          // bölgeye göre tuğla başına altın (kafe bedava)
   WEEK_PRIZES: [80, 50, 30], TEAM_PRIZES: [25, 15, 10],
   MAX_LEVEL: 60,
 };
@@ -402,7 +496,15 @@ const AREAS = [
   { id: "garden", tasks: [12, 13, 15, 16, 18, 20, 22], gem: 10, items: ["X2"] },
   { id: "harbor", tasks: [15, 17, 19, 21, 23, 25, 28], gem: 12, items: ["X2"] },
   { id: "light", tasks: [20, 22, 25, 27, 30, 33, 40], gem: 15, items: ["X2", "X2"] },
+  /* 2. harita: Martı Adası */
+  { id: "beach", tasks: [18, 19, 21, 22, 24, 26, 28], gem: 16, items: ["X2"] },
+  { id: "turtle", tasks: [19, 21, 23, 25, 27, 30, 33], gem: 18, items: ["X2"] },
+  { id: "olive", tasks: [21, 23, 26, 28, 30, 33, 36], gem: 20, items: ["X2", "X1"] },
+  { id: "square", tasks: [23, 26, 28, 31, 34, 37, 41], gem: 22, items: ["X2", "X2"] },
+  { id: "mills", tasks: [26, 28, 31, 34, 37, 41, 45], gem: 24, items: ["X2", "X2"] },
+  { id: "castle", tasks: [28, 31, 34, 38, 42, 46, 52], gem: 35, items: ["X2", "X2", "X2"] },
 ];
+const CHAPTERS = [0, 6];   // her haritanın ilk bölgesi
 const WHO = ["nine", "kaptan", "hasan", "elif", "can", "deniz", "mehmet", "zehra", "selin", "ali"];
 
 /* ---------------- yardımcılar ---------------- */
@@ -786,10 +888,430 @@ const streakNext = (S, now) => (S.streakDay === trDay(now) - 1 ? (S.streak % 7) 
 const canDaily = (S, now) => S.streakDay !== trDay(now);
 
 /* =====================================================================
+   KOY HARİTASI — elle çizilmiş SVG harita
+   Her bölgenin binası görev görev değişir: n = o bölgede biten görev sayısı.
+   ===================================================================== */
+const MAP_W = 400, MAP_H = 1000;
+const MAP_POS = { cafe: [146, 922], pier: [160, 792], bakery: [294, 772], garden: [290, 600], harbor: [200, 476], light: [240, 200] };
+const MAP_SC = { cafe: 1.4, pier: 1.3, bakery: 1.4, garden: 1.3, harbor: 1.35, light: 1.4 };
+const MAP_FOG = { cafe: [150, 880, 95], pier: [92, 790, 92], bakery: [300, 712, 100], garden: [290, 580, 108], harbor: [188, 452, 116], light: [240, 130, 118] };
+const MAP_RING = { pier: [78, -50] };
+const MAP_SCAF = { cafe: [22, 0, 18, 44], bakery: [22, 0, 18, 44], harbor: [22, 0, 18, 44], light: [14, 0, 18, 60] };
+/* küçük resim için binaların çerçevesi (yerel koordinat) */
+const MAP_BOX = { cafe: "-58 -76 136 90", pier: "-130 -50 144 86", bakery: "-68 -108 132 120", garden: "-72 -50 144 76", harbor: "-88 -56 166 106", light: "-46 -120 92 136" };
+
+/* noktalardan yumuşak eğri (Catmull-Rom → Bezier) */
+function smoothPath(pts) {
+  let d = `M${pts[0][0]},${pts[0][1]}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6], c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+    d += ` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0]},${p2[1]}`;
+  }
+  return d;
+}
+const LAND = smoothPath([[430, 1030], [-30, 1030], [-30, 990], [40, 975], [96, 940], [117, 880], [122, 835], [140, 790], [154, 740], [168, 698],
+  [214, 660], [226, 615], [214, 562], [200, 530], [200, 492], [207, 445], [186, 398], [178, 352], [202, 300], [196, 250], [196, 212], [222, 168],
+  [262, 160], [290, 190], [312, 238], [350, 266], [400, 276], [430, 300]]) + "Z";
+const TRAIL = smoothPath([[150, 925], [176, 872], [168, 818], [176, 790], [236, 784], [292, 778], [318, 714], [300, 648], [292, 606], [258, 548],
+  [224, 512], [214, 488], [226, 430], [214, 372], [232, 318], [236, 262], [240, 208]]);
+
+/* --- küçük süs parçaları --- */
+const tree = (x, y, s = 1, c = "#5aa845") => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="2" rx="11" ry="4" fill="rgba(0,40,20,.18)"/><rect x="-2" y="-8" width="4" height="10" rx="1.5" fill="#8a5a33"/><circle cx="0" cy="-14" r="10" fill="${c}"/><circle cx="-5" cy="-17" r="5" fill="rgba(255,255,255,.18)"/></g>`;
+const olive = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="2" rx="12" ry="4" fill="rgba(0,40,20,.16)"/><path d="M-1 2 Q-3 -6 0 -10 M1 2 Q3 -5 2 -9" stroke="#7b5a3a" stroke-width="2.4" fill="none"/><ellipse cx="-5" cy="-14" rx="8" ry="6" fill="#8fb36b"/><ellipse cx="5" cy="-15" rx="8" ry="6.5" fill="#7ea65c"/><ellipse cx="0" cy="-20" rx="7" ry="5" fill="#9cc177"/></g>`;
+const cypress = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="1" rx="6" ry="2.5" fill="rgba(0,40,20,.18)"/><path d="M0 -34 C7 -24 7 -6 4 0 L-4 0 C-7 -6 -7 -24 0 -34Z" fill="#2f7d3c"/><path d="M0 -32 C4 -22 4 -8 2 -2" stroke="#3f9a4c" stroke-width="2" fill="none"/></g>`;
+const rock = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><path d="M-12 2 Q-13 -7 -4 -10 Q6 -13 11 -5 Q14 1 10 3 Z" fill="#a3adb5"/><path d="M-4 -10 Q6 -13 11 -5 Q4 -6 -4 -10Z" fill="#c3cbd1"/></g>`;
+const bush = (x, y, s = 1, f = "#ff6b8a") => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="-3" rx="9" ry="6" fill="#4f9e3f"/><circle cx="-4" cy="-5" r="1.8" fill="${f}"/><circle cx="3" cy="-6" r="1.8" fill="${f}"/><circle cx="0" cy="-2" r="1.6" fill="#fff3a0"/></g>`;
+const house = (x, y, s = 1, door = "#2b7fd4", dome = false) => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="2" cy="1" rx="17" ry="4" fill="rgba(0,40,20,.15)"/><rect x="-13" y="-20" width="26" height="21" rx="2" fill="#fdfbf6"/><rect x="9" y="-20" width="4" height="21" fill="#e3e8ee"/>${dome ? `<path d="M-8 -20 A8 8 0 0 1 8 -20Z" fill="#2b7fd4"/>` : `<rect x="-14" y="-23" width="28" height="4" rx="1.5" fill="#eef1f4"/>`}<rect x="-4" y="-11" width="7" height="12" rx="3" fill="${door}"/><rect x="-11" y="-15" width="5" height="5" rx="1" fill="#7cc0f0"/><rect x="5" y="-15" width="3" height="5" rx="1" fill="#7cc0f0"/></g>`;
+const boat = (x, y, s = 1, c = "#ff6b6b", sail = true, cls = "bob") => `<g class="${cls}" style="transform-origin:${x}px ${y}px"><g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="4" rx="16" ry="3" fill="rgba(255,255,255,.35)"/>${sail ? `<path d="M1 -2 L1 -30 L15 -6Z" fill="#fff"/><path d="M-1 -2 L-1 -24 L-11 -6Z" fill="#f4f7fb"/><rect x="-0.8" y="-31" width="1.6" height="30" fill="#7b5a3a"/>` : ""}<path d="M-15 -3 L15 -3 L10 4 L-10 4Z" fill="#fff"/><path d="M-15 -3 L15 -3 L13.5 -0.5 L-13.5 -0.5Z" fill="${c}"/></g></g>`;
+const gull = (x, y, s = 1, d = 0) => `<g class="gull" style="animation-delay:${d}s"><path transform="translate(${x},${y}) scale(${s})" d="M-7 0 Q-3.5 -4 0 0 Q3.5 -4 7 0" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></g>`;
+const wave = (x, y, s = 1, d = 0) => `<path class="wv" style="animation-delay:${d}s" transform="translate(${x},${y}) scale(${s})" d="M-9 0 Q-4.5 -4 0 0 Q4.5 -4 9 0" stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+const sheep = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="1" rx="7" ry="2" fill="rgba(0,40,20,.15)"/><circle cx="-3" cy="-4" r="3.4" fill="#fff"/><circle cx="1" cy="-5" r="3.8" fill="#fff"/><circle cx="4" cy="-3.5" r="3" fill="#fff"/><circle cx="6.5" cy="-5" r="2" fill="#3b3b3b"/></g>`;
+const windmill = (x, y) => `<g transform="translate(${x},${y})"><ellipse cx="0" cy="1" rx="14" ry="4" fill="rgba(0,40,20,.18)"/><path d="M-10 0 L-8 -34 L8 -34 L10 0Z" fill="#fdfbf6"/><path d="M4 -34 L8 -34 L10 0 L5 0Z" fill="#e3e8ee"/><path d="M-10 -34 Q0 -46 10 -34Z" fill="#b8532a"/><rect x="-3" y="-11" width="6" height="11" rx="3" fill="#2b7fd4"/><g class="spin" style="transform-origin:0px -37px"><g fill="#fff" stroke="#c9b48e" stroke-width=".8"><path d="M0 -37 L3 -60 L-2 -60Z"/><path d="M0 -37 L23 -40 L23 -35Z"/><path d="M0 -37 L-3 -14 L2 -14Z"/><path d="M0 -37 L-23 -34 L-23 -39Z"/></g></g><circle cx="0" cy="-37" r="2.6" fill="#7b5a3a"/></g>`;
+const bunting = (x1, y1, x2, y2, sag = 8) => {
+  const cols = ["#ff6b6b", "#ffc83d", "#1d8fe1", "#2fbf5b", "#ff9f1c"]; let f = "";
+  const n = Math.max(3, Math.round(Math.hypot(x2 - x1, y2 - y1) / 9));
+  for (let i = 1; i < n; i++) { const t = i / n, x = x1 + (x2 - x1) * t, y = y1 + (y2 - y1) * t + Math.sin(Math.PI * t) * sag; f += `<path d="M${x - 3},${y} L${x + 3},${y} L${x},${y + 6}Z" fill="${cols[i % 5]}"/>`; }
+  return `<path d="M${x1},${y1} Q${(x1 + x2) / 2},${(y1 + y2) / 2 + sag * 2} ${x2},${y2}" stroke="#7b5a3a" stroke-width=".8" fill="none"/>${f}`;
+};
+const scaffold = (x, y, w, h) => {
+  let s = `<g opacity=".95">`;
+  for (let i = 0; i <= 2; i++) s += `<rect x="${x + i * w / 2 - 1}" y="${y - h}" width="2" height="${h}" fill="#d9a35f"/>`;
+  for (let j = 1; j <= 3; j++) s += `<rect x="${x - 2}" y="${y - j * h / 3.3}" width="${w + 4}" height="2" fill="#c78d48"/>`;
+  return s + `<path d="M${x} ${y} L${x + w / 2} ${y - h / 3.3}" stroke="#c78d48" stroke-width="1.4"/></g>`;
+};
+const debris = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><rect x="-12" y="-4" width="18" height="3.5" rx="1" fill="#9a7552" transform="rotate(-18)"/><rect x="-4" y="-7" width="16" height="3.5" rx="1" fill="#86654a" transform="rotate(14)"/><circle cx="-8" cy="0" r="3.5" fill="#9aa4ab"/><circle cx="7" cy="1" r="2.8" fill="#aab3b9"/><circle cx="1" cy="-1" r="2.2" fill="#8d979e"/></g>`;
+
+/* --- binalar: (n = biten görev sayısı) --- */
+const BUILD = {
+  cafe(n) {
+    const painted = n >= 4, wall = painted ? "#fdfbf6" : n >= 1 ? "#e6dccd" : "#cdc2b3", side = painted ? "#e2e8ef" : "#b9ad9e";
+    let s = `<ellipse cx="4" cy="2" rx="50" ry="9" fill="rgba(0,40,20,.18)"/>`;
+    s += `<rect x="-38" y="-52" width="58" height="53" rx="3" fill="${wall}"/><path d="M20 -52 L30 -46 L30 1 L20 1Z" fill="${side}"/>`;
+    s += painted ? `<rect x="-40" y="-57" width="62" height="6" rx="2" fill="#eef2f6"/><path d="M22 -57 L32 -51 L32 -46 L22 -51Z" fill="#d5dde6"/>`
+      : `<path d="M-40 -57 L-14 -57 L-10 -53 L-4 -57 L22 -57 L22 -52 L-40 -52Z" fill="#b8ab9a"/>`;
+    if (!painted) s += `<path d="M-30 -44 L-24 -36 L-27 -28 M8 -48 L4 -40 L9 -33" stroke="#8f8373" stroke-width="1.2" fill="none"/>`;
+    s += `<rect x="-14" y="-32" width="15" height="33" rx="7" fill="${painted ? "#2b7fd4" : "#7d6a58"}"/>`;
+    if (painted) s += `<circle cx="-2" cy="-15" r="1.2" fill="#ffd84d"/>`;
+    s += n >= 3 ? `<rect x="-33" y="-40" width="14" height="13" rx="2" fill="#2b7fd4"/><rect x="-31" y="-38" width="10" height="9" fill="#bfe6ff"/><path d="M-26 -38 V-29 M-31 -33.5 H-21" stroke="#2b7fd4" stroke-width="1.2"/><rect x="5" y="-40" width="11" height="13" rx="2" fill="#2b7fd4"/><rect x="6.8" y="-38" width="7.4" height="9" fill="#bfe6ff"/>`
+      : `<rect x="-33" y="-40" width="14" height="13" fill="#4e4237"/><path d="M-34 -38 L-18 -30 M-34 -30 L-18 -38" stroke="#a0784f" stroke-width="2.4"/><rect x="5" y="-40" width="11" height="13" fill="#4e4237"/><path d="M4 -36 L17 -32" stroke="#a0784f" stroke-width="2.4"/>`;
+    if (n >= 5) {
+      s += `<path d="M-38 -44 L20 -44 L24 -34 L-42 -34Z" fill="#fff"/>`;
+      for (let i = 0; i < 6; i++) s += `<path d="M${-42 + i * 11},-34 L${-42 + i * 11 + 5.5},-34 L${-38 + i * 10.5 + 5},-44 L${-38 + i * 10.5},-44Z" fill="#1d8fe1"/>`;
+      s += `<path d="M-42 -34 ${[0, 1, 2, 3, 4, 5].map(i => `Q${-36.5 + i * 11} -29 ${-31 + i * 11} -34`).join(" ")}" fill="#1d8fe1"/>`;
+      s += `<rect x="-24" y="-66" width="34" height="11" rx="3" fill="#ff9f1c"/><text x="-7" y="-57.6" font-size="8" font-weight="900" fill="#fff" text-anchor="middle" font-family="Rubik,sans-serif">KAFE</text>`;
+      s += bunting(-40, -55, 56, -38, 3);
+    }
+    if (n >= 4) s += `<g transform="translate(-24,0)"><path d="M-4 0 L4 0 L5 -7 L-5 -7Z" fill="#d9773e"/><circle cx="-2" cy="-10" r="3" fill="#ff5d73"/><circle cx="2.5" cy="-9" r="2.6" fill="#ff8aa0"/><circle cx="0" cy="-12" r="2.2" fill="#4f9e3f"/></g><g transform="translate(12,0)"><path d="M-4 0 L4 0 L5 -7 L-5 -7Z" fill="#d9773e"/><circle cx="-1" cy="-10" r="3" fill="#ffc83d"/><circle cx="2" cy="-12" r="2.2" fill="#4f9e3f"/></g>`;
+    if (n >= 2) {
+      const tbl = (x, y, c) => `<g transform="translate(${x},${y})"><ellipse cx="0" cy="1" rx="9" ry="2.5" fill="rgba(0,0,0,.15)"/><rect x="-0.8" y="-24" width="1.6" height="24" fill="#7b5a3a"/><path d="M-13 -21 Q0 -32 13 -21Z" fill="${c}"/><path d="M-13 -21 Q-6 -23 0 -21 Q6 -23 13 -21" stroke="#fff" stroke-width="1" fill="none"/><ellipse cx="0" cy="-8" rx="7" ry="2.4" fill="#f3e2c0"/><rect x="-0.8" y="-8" width="1.6" height="8" fill="#a07850"/><rect x="-11" y="-6" width="4" height="6" rx="1" fill="#1d8fe1"/><rect x="7" y="-6" width="4" height="6" rx="1" fill="#1d8fe1"/></g>`;
+      s += tbl(46, 4, "#ff6b6b") + tbl(60, -14, "#ffc83d");
+    } else s += `<g transform="translate(46,0)"><rect x="-10" y="-3" width="18" height="3" rx="1" fill="#9a7552" transform="rotate(22)"/><ellipse cx="4" cy="-2" rx="7" ry="2.2" fill="#b79e7c" transform="rotate(-30)"/></g>`;
+    if (n < 1) s += debris(-12, 6, 1.3) + debris(30, 8, 1);
+    return s;
+  },
+  pier(n) {
+    const wood = n >= 2 ? "#c98a4f" : "#9c8775", dark = n >= 2 ? "#a36a35" : "#7f6c5c";
+    let s = `<ellipse cx="-58" cy="14" rx="66" ry="8" fill="rgba(0,50,90,.18)"/>`;
+    const posts = [-8, -34, -60, -86, -112];
+    posts.forEach((x, i) => { const broken = n < 2 && (i === 2 || i === 4); s += `<rect x="${x - 2.5}" y="${broken ? 2 : -4}" width="5" height="${broken ? 9 : 16}" rx="1.5" fill="${dark}"/><ellipse cx="${x}" cy="12" rx="5" ry="1.6" fill="rgba(255,255,255,.55)"/>`; });
+    if (n >= 2) {
+      s += `<path d="M-118 -10 L6 -10 L6 2 L-118 2Z" fill="${wood}"/><path d="M-118 2 L6 2 L6 5 L-118 5Z" fill="${dark}"/>`;
+      for (let x = -112; x < 6; x += 7) s += `<path d="M${x} -10 V2" stroke="${dark}" stroke-width=".9" opacity=".6"/>`;
+    } else {
+      s += `<path d="M-40 -10 L6 -10 L6 2 L-40 2Z" fill="${wood}"/><path d="M-40 2 L6 2 L6 5 L-40 5Z" fill="${dark}"/><path d="M-30 -10 L-36 -10 L-33 2 L-27 2Z" fill="#3b6f96"/>`;
+      s += `<path d="M-84 -10 L-66 -10 L-68 2 L-84 2Z" fill="${wood}"/><path d="M-104 -8 L-96 -9 L-95 1 L-103 2Z" fill="${wood}" transform="rotate(-8 -100 -4)"/>`;
+      if (n < 1) s += `<rect x="-58" y="14" width="14" height="3" rx="1" fill="${wood}" transform="rotate(-14 -50 15)"/><rect x="-94" y="18" width="12" height="3" rx="1" fill="${wood}" transform="rotate(10 -88 19)"/><rect x="-20" y="20" width="10" height="3" rx="1" fill="${wood}" transform="rotate(-6 -15 21)"/>`;
+    }
+    if (n >= 3) { s += `<path d="M-118 -19 H6" stroke="#8a5530" stroke-width="2"/>`; for (let x = -116; x <= 4; x += 15) s += `<rect x="${x - 1}" y="-19" width="2" height="9" fill="#8a5530"/>`; }
+    if (n >= 4) [-34, -86].forEach(x => { s += `<rect x="${x - 1}" y="-34" width="2" height="24" fill="#4a4a4a"/><circle cx="${x}" cy="-36" r="6" fill="rgba(255,214,80,.35)" class="glow"/><rect x="${x - 3}" y="-40" width="6" height="7" rx="1.5" fill="#ffd650" stroke="#4a4a4a" stroke-width="1"/>`; });
+    if (n >= 5) [-58, -104].forEach(x => { s += `<rect x="${x - 7}" y="-15" width="14" height="3" rx="1" fill="#1d8fe1"/><rect x="${x - 7}" y="-12" width="2" height="4" fill="#7b5a3a"/><rect x="${x + 5}" y="-12" width="2" height="4" fill="#7b5a3a"/>`; });
+    if (n >= 6) s += boat(-104, 26, 0.95, "#1d8fe1", false, "bob") + `<path d="M-112 2 Q-114 14 -110 22" stroke="#7b5a3a" stroke-width="1" fill="none"/>`;
+    return s;
+  },
+  bakery(n) {
+    const roofOk = n >= 2, stone = n >= 3 ? "#efdcb8" : "#cfc2b0", stoneD = n >= 3 ? "#e0c79a" : "#b8a995";
+    let s = `<ellipse cx="0" cy="2" rx="52" ry="9" fill="rgba(0,40,20,.18)"/>`;
+    s += `<rect x="-32" y="-46" width="60" height="47" rx="3" fill="${stone}"/><path d="M28 -46 L38 -40 L38 1 L28 1Z" fill="${stoneD}"/>`;
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) s += `<rect x="${-29 + c * 14 + (r % 2) * 6}" y="${-42 + r * 10}" width="9" height="4" rx="2" fill="${stoneD}" opacity=".55"/>`;
+    s += `<path d="M-38 -44 L-2 -72 L34 -44Z" fill="${roofOk ? "#e0703a" : "#a8806a"}"/><path d="M34 -44 L-2 -72 L8 -72 L44 -38Z" fill="${roofOk ? "#b8532a" : "#8c6a57"}"/>`;
+    if (roofOk) for (let k = 1; k < 4; k++) s += `<path d="M${-38 + k * 9} ${-44 - k * 7} L${34 - k * 9} ${-44 - k * 7}" stroke="#c45a2c" stroke-width="1.2"/>`;
+    else s += `<path d="M-14 -56 L-4 -63 L4 -54 L-6 -50Z" fill="#3a2f28"/><path d="M-18 -50 l3 -2 M6 -50 l3 2" stroke="#6b5040" stroke-width="2"/>`;
+    s += n >= 1 ? `<rect x="14" y="-74" width="9" height="20" fill="#b8532a"/><rect x="12" y="-77" width="13" height="4" rx="1" fill="#8f3f1e"/>` : `<path d="M14 -62 L23 -62 L23 -58 L20 -60 L17 -56 L14 -58Z" fill="#8f6a55"/><circle cx="30" cy="-48" r="2" fill="#8f6a55"/>`;
+    if (n >= 6) s += `<g class="smoke"><circle cx="18" cy="-84" r="4" fill="#fff" opacity=".85"/><circle cx="22" cy="-92" r="5" fill="#fff" opacity=".7"/><circle cx="17" cy="-101" r="6" fill="#fff" opacity=".5"/></g>`;
+    s += `<path d="M-8 1 V-18 A7 7 0 0 1 6 -18 V1Z" fill="${n >= 3 ? "#8a5530" : "#6b5a4b"}"/>`;
+    s += n >= 3 ? `<rect x="-28" y="-34" width="16" height="14" rx="2" fill="#8a5530"/><rect x="-26" y="-32" width="12" height="10" fill="#ffe9b8"/><path d="M-26 -27 H-14" stroke="#8a5530" stroke-width="1.2"/><ellipse cx="-22" cy="-29" rx="3" ry="1.6" fill="#c98a4f"/><ellipse cx="-17" cy="-29" rx="2.5" ry="1.4" fill="#d9a05f"/><ellipse cx="-20" cy="-24" rx="3.5" ry="1.6" fill="#b97a45"/>`
+      : `<rect x="-28" y="-34" width="16" height="14" rx="2" fill="#4e4237"/><path d="M-26 -32 L-20 -26 L-23 -22" stroke="#8f8373" stroke-width="1" fill="none"/>`;
+    s += n >= 2 ? `<path d="M-62 1 A16 15 0 0 1 -30 1Z" fill="#d9c3a0"/><path d="M-51 1 A5 6 0 0 1 -41 1Z" fill="${n >= 6 ? "#ff8a2a" : "#3a2f28"}"/>${n >= 6 ? `<circle cx="-46" cy="-3" r="7" fill="rgba(255,140,40,.35)" class="glow"/>` : ""}`
+      : `<path d="M-62 1 Q-60 -8 -54 -10 L-50 -6 L-44 -12 L-34 -4 L-30 1Z" fill="#b8aa96"/><circle cx="-56" cy="3" r="2.5" fill="#9aa4ab"/>`;
+    if (n >= 4) s += `<g transform="translate(46,2)"><rect x="-13" y="-14" width="26" height="14" rx="2" fill="#c98a4f"/><rect x="-13" y="-16" width="26" height="3" rx="1" fill="#a36a35"/>${n >= 6 ? `<ellipse cx="-6" cy="-18" rx="5" ry="2.4" fill="#d9a05f"/><ellipse cx="5" cy="-18" rx="4.5" ry="2.2" fill="#b97a45"/>` : ""}<rect x="-15" y="-34" width="2" height="20" fill="#7b5a3a"/><rect x="13" y="-34" width="2" height="20" fill="#7b5a3a"/><path d="M-17 -34 H17 L19 -27 H-19Z" fill="#ff6b6b"/><path d="M-11 -34 L-13 -27 M-3 -34 L-4 -27 M5 -34 L5 -27 M13 -34 L14 -27" stroke="#fff" stroke-width="3"/></g>`;
+    if (n >= 5) s += `<path d="M-22 -48 V-44 M2 -48 V-44" stroke="#7b5a3a" stroke-width="1"/><rect x="-27" y="-56" width="34" height="10" rx="3" fill="#7b5a3a"/><text x="-10" y="-48.3" font-size="7.4" font-weight="900" fill="#ffe9b8" text-anchor="middle" font-family="Rubik,sans-serif">FIRIN</text>`;
+    if (n < 1) s += debris(18, 8, 1.2);
+    return s;
+  },
+  garden(n) {
+    let s = `<ellipse cx="0" cy="-12" rx="66" ry="30" fill="${n >= 1 ? "#a8794a" : "#c9a26b"}"/>`;
+    if (n < 1) s += `<path d="M-30 -20 l8 4 l-3 6 M10 -30 l6 6 l8 -2 M28 -8 l-6 5" stroke="#a8814f" stroke-width="1.3" fill="none"/><circle cx="-40" cy="-10" r="2" fill="#9e8a6a"/><path d="M-12 -2 q2 -6 4 0 M20 -24 q2 -6 4 0" stroke="#8c9a5a" stroke-width="1.4" fill="none"/>`;
+    else for (let r = -3; r <= 2; r++) s += `<path d="M${-50 + Math.abs(r) * 6} ${-12 + r * 8} H${50 - Math.abs(r) * 6}" stroke="#8a5f36" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>`;
+    if (n >= 4) { const fl = ["#ff5d73", "#ffc83d", "#c084fc", "#ff9f1c", "#fff", "#ff8aa0"];
+      for (let r = -3; r <= 2; r++) for (let c = -5; c <= 5; c++) { const x = c * 9 + (r % 2) * 4, y = -12 + r * 8; if (Math.abs(x) > 52 - Math.abs(r) * 6 || (Math.abs(x) < 14 && Math.abs(y + 12) < 12)) continue; s += `<circle cx="${x}" cy="${y - 2}" r="2.6" fill="${fl[(r * 7 + c * 3 + 60) % 6]}"/><circle cx="${x - 1.6}" cy="${y + .4}" r="1.3" fill="#4f9e3f"/>`; } }
+    if (n >= 5) [[-30, 6], [-22, 0], [-14, -6], [14, -18], [22, -24], [30, -30]].forEach(([x, y]) => { s += `<ellipse cx="${x}" cy="${y}" rx="4.5" ry="2.6" fill="#e9e3d6"/>`; });
+    s += `<ellipse cx="0" cy="-12" rx="13" ry="6" fill="#d2ccc0"/><ellipse cx="0" cy="-13" rx="10" ry="4" fill="${n >= 3 ? "#5cc8f5" : "#9c8f7a"}"/>`;
+    if (n >= 3) s += `<rect x="-1.5" y="-24" width="3" height="11" fill="#d2ccc0"/><g class="drops"><circle cx="-4" cy="-25" r="1.4" fill="#8fdcff"/><circle cx="4" cy="-26" r="1.4" fill="#8fdcff"/><circle cx="0" cy="-28" r="1.6" fill="#bdeaff"/></g>`;
+    else s += `<path d="M-6 -14 l4 2 l-2 3" stroke="#7d705e" stroke-width="1" fill="none"/>`;
+    if (n >= 6) s += `<g transform="translate(40,-30)"><rect x="-14" y="-24" width="2.4" height="24" fill="#fff"/><rect x="12" y="-24" width="2.4" height="24" fill="#fff"/><rect x="-16" y="-28" width="32" height="4" rx="1" fill="#fff"/><path d="M-16 -28 q6 6 10 0 q6 7 12 0 q5 6 10 0" fill="#4f9e3f"/><circle cx="-8" cy="-24" r="1.8" fill="#c084fc"/><circle cx="6" cy="-23" r="1.8" fill="#c084fc"/></g>`;
+    if (n >= 2) { s += `<path d="M-64 10 H-14 M14 10 H64" stroke="#fff" stroke-width="2"/>`; for (let x = -64; x <= 64; x += 6) if (Math.abs(x) >= 14) s += `<path d="M${x - 2} 14 V5 L${x} 3 L${x + 2} 5 V14Z" fill="#fff"/>`; }
+    else [[-56, 8, -14], [-40, 9, 20], [36, 8, -25], [52, 9, 8]].forEach(([x, y, a]) => { s += `<rect x="${x - 1.5}" y="${y - 9}" width="3" height="10" fill="#d8cfc0" transform="rotate(${a} ${x} ${y})"/>`; });
+    if (n >= 7) s += `<g transform="translate(0,12)"><path d="M-14 0 V-20 A14 14 0 0 1 14 -20 V0" stroke="#fff" stroke-width="3" fill="none"/>${[-13, -10, -4, 4, 10, 13].map((x, i) => `<circle cx="${x}" cy="${-20 - (14 - Math.abs(x)) * .8}" r="2.4" fill="${["#ff5d73", "#ffc83d", "#ff8aa0", "#c084fc", "#ffc83d", "#ff5d73"][i]}"/>`).join("")}</g>` + bunting(-62, -30, 62, -30, 4);
+    return s;
+  },
+  harbor(n) {
+    let s = "";
+    s += n >= 3 ? `<path d="M-70 -2 L34 -2 L34 8 L-70 8Z" fill="#c9c4b8"/>${[-70, -52, -34, -16, 2, 20].map(x => `<rect x="${x + 1}" y="0" width="16" height="7" rx="1.5" fill="#d9d4c9"/>`).join("")}`
+      : `<path d="M-70 -2 L-30 -2 L-34 8 L-70 8Z" fill="#b5ada0"/><path d="M-20 -2 L34 -2 L34 8 L-16 8Z" fill="#b5ada0"/><rect x="-28" y="6" width="7" height="5" rx="1.5" fill="#b5ada0" transform="rotate(20 -24 8)"/>`;
+    s += `<g transform="translate(46,-2)"><ellipse cx="0" cy="3" rx="26" ry="5" fill="rgba(0,40,20,.18)"/><rect x="-20" y="-32" width="40" height="34" rx="2" fill="${n >= 4 ? "#c98a4f" : "#a08b78"}"/>`;
+    for (let x = -18; x < 20; x += 6) s += `<path d="M${x} -32 V2" stroke="${n >= 4 ? "#a36a35" : "#867261"}" stroke-width="1"/>`;
+    s += n >= 4 ? `<path d="M-25 -30 L0 -48 L25 -30Z" fill="#1d8fe1"/><path d="M25 -30 L0 -48 L6 -48 L30 -27Z" fill="#136bb0"/><rect x="-8" y="-16" width="16" height="18" fill="#136bb0"/><rect x="-14" y="-26" width="7" height="6" fill="#bfe6ff"/><rect x="7" y="-26" width="7" height="6" fill="#bfe6ff"/>`
+      : `<path d="M-25 -30 L-6 -44 L-2 -38 L6 -46 L25 -30Z" fill="#8c7a6a"/><path d="M-4 -40 L4 -36 L2 -32Z" fill="#3a2f28"/><rect x="-8" y="-16" width="16" height="18" fill="#4e4237"/>`;
+    s += `</g>`;
+    s += n >= 1 ? `<g transform="translate(-52,-4)"><rect x="-1" y="-26" width="2" height="26" fill="#7b5a3a"/><rect x="21" y="-26" width="2" height="26" fill="#7b5a3a"/><path d="M0 -24 H22" stroke="#7b5a3a" stroke-width="1.5"/><path d="M1 -23 Q11 -12 21 -23 V-12 Q11 -2 1 -12Z" fill="none" stroke="#4b6b88" stroke-width="1"/><path d="M5 -20 L7 -9 M11 -18 V-7 M17 -20 L15 -9 M3 -15 Q11 -9 19 -15" stroke="#4b6b88" stroke-width=".8"/><circle cx="7" cy="-11" r="2" fill="#ff9f1c"/><circle cx="16" cy="-12" r="2" fill="#ff9f1c"/></g>`
+      : `<g transform="translate(-44,-5)"><ellipse cx="0" cy="0" rx="13" ry="6" fill="#8a7a66"/><path d="M-10 -2 L8 3 M-6 -5 L10 1 M-11 2 L4 -5 M-2 -5 L6 4" stroke="#5f5346" stroke-width="1"/><circle cx="-4" cy="-1" r="2" fill="#e0a050"/></g>`;
+    if (n >= 5) [[-24, "#ff6b6b"], [2, "#1d8fe1"]].forEach(([x, c]) => { s += `<g transform="translate(${x},-6)"><rect x="-11" y="-6" width="22" height="7" rx="1" fill="#c98a4f"/><ellipse cx="-5" cy="-7" rx="3.5" ry="1.8" fill="#8fd0ff"/><ellipse cx="2" cy="-7" rx="3.5" ry="1.8" fill="#bcd3e6"/><ellipse cx="7" cy="-7" rx="2.6" ry="1.6" fill="#ff9f8a"/><rect x="-12" y="-24" width="1.6" height="18" fill="#7b5a3a"/><rect x="10.4" y="-24" width="1.6" height="18" fill="#7b5a3a"/><path d="M-14 -24 H14 L15 -18 H-15Z" fill="${c}"/><path d="M-8 -24 L-9 -18 M0 -24 V-18 M8 -24 L9 -18" stroke="#fff" stroke-width="2.6"/></g>`; });
+    if (n >= 2) s += boat(-66, 30, 1.05, "#ff6b6b", n >= 6, "bob") + boat(-26, 40, 0.95, "#ffc83d", n >= 6, "bob bob2");
+    else s += `<g transform="translate(-62,30)"><path d="M-14 0 Q0 -12 14 0Z" fill="#9aa6ae"/><path d="M-14 0 Q0 -5 14 0" stroke="#cf6060" stroke-width="2" fill="none"/></g><g transform="translate(-24,40) rotate(-12)"><path d="M-12 0 Q0 -10 12 0Z" fill="#a9b2b9"/></g><rect x="-48" y="44" width="12" height="2.6" rx="1" fill="#8a7461" transform="rotate(12 -42 45)"/>`;
+    if (n >= 7) s += bunting(-70, -30, 20, -48, 5) + bunting(20, -48, 70, -30, 3);
+    return s;
+  },
+  light(n) {
+    let s = rock(-22, 6, 1.6) + rock(20, 8, 1.4) + rock(2, 12, 1.2) + `<ellipse cx="0" cy="4" rx="34" ry="7" fill="rgba(0,40,20,.2)"/>`;
+    const white = n >= 3;
+    s += `<path d="M-15 2 L15 2 L11 -78 L-11 -78Z" fill="${white ? "#fdfbf6" : "#bdb5ab"}"/><path d="M7 2 L15 2 L11 -78 L5 -78Z" fill="${white ? "#e2e8ef" : "#a59d93"}"/>`;
+    if (white) s += `<path d="M-14 -20 L14 -20 L13.2 -36 L-13.2 -36Z" fill="#ff5d5d"/><path d="M-12.4 -52 L12.4 -52 L11.6 -66 L-11.6 -66Z" fill="#ff5d5d"/><path d="M6.5 -20 L14 -20 L13.2 -36 L6 -36Z M5.6 -52 L12.4 -52 L11.6 -66 L5.2 -66Z" fill="#d94040"/>`;
+    else s += `<path d="M-8 -40 L-3 -32 L-6 -24 M6 -60 L2 -52 L7 -46" stroke="#8a8279" stroke-width="1.2" fill="none"/>`;
+    if (n >= 4) s += `<rect x="-3" y="-47" width="6" height="8" rx="3" fill="#2b7fd4"/><rect x="-2.5" y="-74" width="5" height="6" rx="2.5" fill="#2b7fd4"/>`;
+    s += n >= 2 ? `<path d="M-6 2 V-10 A6 6 0 0 1 6 -10 V2Z" fill="#2b7fd4"/><circle cx="3" cy="-4" r="1" fill="#ffd84d"/>` : `<path d="M-6 2 V-10 A6 6 0 0 1 6 -10 V2Z" fill="#3a3430"/><path d="M-7 -8 L7 -2 M-7 -2 L7 -8" stroke="#a0784f" stroke-width="2"/>`;
+    if (n >= 1) s += `<path d="M-24 6 L-24 2 L-18 2 L-18 -2 L-12 -2 L-12 2 L-6 2 L-6 6Z" fill="#d2ccc0"/>`;
+    if (n >= 5) {
+      if (n >= 7) s += `<g class="beam" style="transform-origin:0px -88px"><path d="M0 -88 L130 -112 L130 -64Z" fill="url(#beamG)"/><path d="M0 -88 L-130 -112 L-130 -64Z" fill="url(#beamG2)"/></g><circle cx="0" cy="-88" r="22" fill="rgba(255,230,120,.45)" class="glow"/>`;
+      s += `<rect x="-16" y="-80" width="32" height="4" rx="1" fill="#4a4a4a"/><path d="M-14 -80 V-84 M-7 -80 V-84 M0 -80 V-84 M7 -80 V-84 M14 -80 V-84" stroke="#4a4a4a" stroke-width="1.2"/><path d="M-15 -84 H15" stroke="#4a4a4a" stroke-width="1.4"/>`;
+      s += `<rect x="-9" y="-97" width="18" height="17" rx="2" fill="${n >= 7 ? "#fff3a0" : "#cfe9f7"}" stroke="#4a4a4a" stroke-width="1.6"/><path d="M-3 -97 V-80 M3 -97 V-80" stroke="#4a4a4a" stroke-width="1"/><circle cx="0" cy="-88" r="4.5" fill="${n >= 7 ? "#ffd400" : "#e8c860"}"/>`;
+      s += n >= 6 ? `<path d="M-11 -97 A11 10 0 0 1 11 -97Z" fill="#ff5d5d"/><circle cx="0" cy="-108" r="2" fill="#ff5d5d"/><rect x="-0.7" y="-113" width="1.4" height="6" fill="#4a4a4a"/>` : `<path d="M-11 -97 L-6 -101 L-1 -98 L4 -103 L11 -97Z" fill="#9aa4ab"/>`;
+    } else s += `<path d="M-11 -78 L-7 -84 L-3 -80 L2 -87 L6 -81 L11 -78Z" fill="${white ? "#fdfbf6" : "#bdb5ab"}"/>`;
+    return s;
+  },
+};
+
+/* --- harita --- */
+function map1Base() {
+  let s = `<rect width="${MAP_W}" height="${MAP_H}" fill="url(#seaG)"/>`;
+  [[40, 80, 0], [120, 40, 1.2], [330, 60, .6], [60, 250, 2], [120, 320, .4], [40, 420, 1.6], [90, 560, .9], [30, 640, 2.4], [60, 720, .3], [40, 860, 1.4], [360, 120, 2.1], [300, 100, 1.1]]
+    .forEach(([x, y, d]) => { s += wave(x, y, 1, d); });
+  s += `<path d="${LAND}" fill="none" stroke="#7fd8f7" stroke-width="46" stroke-linejoin="round" opacity=".75"/>
+  <path d="${LAND}" fill="none" stroke="#c8f0ff" stroke-width="24" stroke-linejoin="round" opacity=".8" class="foam"/>
+  <path d="${LAND}" fill="#f6dfa6" stroke="#f6dfa6" stroke-width="16" stroke-linejoin="round"/>
+  <path d="${LAND}" fill="url(#grassP)"/>`;
+  /* tepeler ve doğa */
+  s += `<path d="M300 330 Q340 300 400 310 L400 420 Q350 440 300 400 Q280 370 300 330Z" fill="#7cc45a"/><path d="M330 470 Q370 450 400 455 L400 540 Q360 545 335 520Z" fill="#7cc45a"/><path d="M200 650 Q240 630 260 660 Q240 690 205 680Z" fill="#7cc45a"/>`;
+  s += `<path d="${TRAIL}" fill="none" stroke="#e7cf98" stroke-width="10" stroke-linecap="round"/><path d="${TRAIL}" fill="none" stroke="#f7e8c2" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 9"/>`;
+  s += windmill(352, 392) + sheep(320, 440) + sheep(340, 452, .9) + sheep(372, 430, .85);
+  s += [cypress(214, 286), cypress(226, 292, .8), cypress(316, 300, .9), cypress(386, 330), cypress(250, 700, .9), cypress(366, 640), cypress(380, 650, .8), cypress(214, 400, .8)].join("");
+  s += [olive(230, 360), olive(268, 420), olive(388, 520, 1.1), olive(350, 560), olive(236, 560, .9), olive(380, 720), olive(220, 860, .9), olive(360, 960), olive(240, 990)].join("");
+  s += [tree(300, 250, .9), tree(330, 270), tree(250, 470, .8, "#6cbf4e"), tree(372, 600, .9), tree(206, 730, .8, "#6cbf4e"), tree(380, 820), tree(392, 880, .8, "#6cbf4e")].join("");
+  s += house(352, 806, 1) + house(330, 846, .9, "#2fbf5b") + house(372, 866, .95, "#2b7fd4", true) + house(290, 906, .85, "#ff9f1c") + house(336, 930, 1, "#2b7fd4") + house(392, 770, .8);
+  s += [bush(204, 940), bush(250, 880, 1, "#ffc83d"), bush(236, 620), bush(358, 690, 1, "#c084fc"), bush(262, 340, .9, "#ffc83d")].join("");
+  s += [rock(72, 960, 1.4), rock(48, 340, 1.8), rock(64, 352, 1.1), rock(300, 152, 1.4), rock(178, 170, 1.2), rock(318, 184, 1)].join("");
+  /* deniz: adacık, tekneler, martılar */
+  s += `<ellipse cx="62" cy="600" rx="30" ry="13" fill="#7fd8f7" opacity=".8"/><ellipse cx="62" cy="597" rx="22" ry="9" fill="#f6dfa6"/>` + `<g transform="translate(62,594)"><path d="M0 0 Q-2 -12 2 -22" stroke="#8a5a33" stroke-width="2.4" fill="none"/><path d="M2 -22 q-12 -2 -16 6 M2 -22 q10 -5 15 3 M2 -22 q-4 -10 -12 -10 M2 -22 q6 -9 12 -8" stroke="#3f9a4c" stroke-width="3.2" fill="none" stroke-linecap="round"/></g>`;
+  s += boat(86, 160, .9, "#ff9f1c", true, "bob") + boat(330, 40, .8, "#2fbf5b", true, "bob bob2") + boat(70, 470, .8, "#1d8fe1", true, "bob bob2");
+  s += compass(52, 52) + gull(150, 110, 1, 0) + gull(168, 98, .8, .6) + gull(110, 650, .9, 1.2) + gull(300, 120, .7, .3) + gull(40, 520, .8, 1.8);
+  return s;
+}
+const MAP_DEFS = `  <defs>
+    <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f9be0"/><stop offset=".5" stop-color="#2aa8e8"/><stop offset="1" stop-color="#3db6ee"/></linearGradient>
+    <radialGradient id="beamG" cx="0" cy=".5" r="1"><stop offset="0" stop-color="#fff6b0" stop-opacity=".85"/><stop offset="1" stop-color="#fff6b0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="beamG2" cx="1" cy=".5" r="1"><stop offset="0" stop-color="#fff6b0" stop-opacity=".85"/><stop offset="1" stop-color="#fff6b0" stop-opacity="0"/></radialGradient>
+    <filter id="fogF" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="softF"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <pattern id="grassP" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#8fd16a"/><path d="M4 8 l1.2 -3 l1.2 3 M14 18 l1.2 -3 l1.2 3" stroke="#7cc45a" stroke-width="1.1" fill="none"/></pattern>
+  </defs>
+    <pattern id="grassP2" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#9ad46e"/><path d="M5 9 l1.2 -3 l1.2 3 M15 19 l1.2 -3 l1.2 3" stroke="#86c75c" stroke-width="1.1" fill="none"/></pattern>
+  </defs>`;
+const MAPS = [{ base: () => map1Base() }];
+/* harita ch: oyuncunun ilerlemesine göre (ar, tk) çizilir; bölge numaraları oyundaki sırayla aynı */
+function coveMapSVG(ch, ar, tk) {
+  const from = CHAPTERS[ch], to = CHAPTERS[ch + 1] || AREAS.length;
+  let s = `<svg viewBox="0 0 ${MAP_W} ${MAP_H}" xmlns="http://www.w3.org/2000/svg" class="map-svg">` + MAP_DEFS + MAPS[ch].base();
+  /* bölgeler */
+  for (let k = from; k < to; k++) {
+    const id = AREAS[k].id, len = AREAS[k].tasks.length, [x, y] = MAP_POS[id], n = k < ar ? len : k === ar ? tk : 0, st = k < ar ? "done" : k === ar ? "cur" : "lock";
+    s += `<g class="area ${st}" data-area="${k}" transform="translate(${x},${y}) scale(${MAP_SC[id]})">`;
+    if (st === "cur") { const [rx, cx] = MAP_RING[id] || [64, 0]; s += `<ellipse cx="${cx}" cy="0" rx="${rx}" ry="22" fill="none" stroke="#ffe066" stroke-width="3" stroke-dasharray="6 6" class="ring"/>`; }
+    s += `<g class="ab">` + BUILD[id](n);
+    if (st === "cur" && n < len && MAP_SCAF[id]) s += scaffold(...MAP_SCAF[id]);
+    s += `</g></g>`;
+  }
+  for (let k = Math.max(from, ar + 1); k < to; k++) s += fogMarkup(k);
+  return s + `</svg>`;
+}
+/* kilitli bölgenin sisi (çizgi film bulutları) */
+const FOG_P = [[-.62, .12, .42], [-.28, -.18, .52], [.14, -.26, .5], [.52, -.04, .44], [.78, .2, .32], [-.82, .3, .3], [-.4, .3, .44], [.06, .24, .5], [.46, .3, .4]];
+function fogMarkup(k) {
+  const A = AREAS[k]; if (!A) return ""; const id = A.id;
+  const [x, y, r] = MAP_FOG[id], pf = (dx, dy) => FOG_P.map(([a, b, c]) => `<circle cx="${(x + a * r + dx).toFixed(1)}" cy="${(y + b * r * .8 + dy).toFixed(1)}" r="${(c * r).toFixed(1)}"/>`).join("");
+  return `<g class="fog" data-fog="${k}" style="transform-origin:${x}px ${y}px"><g fill="#b9cfe0" filter="url(#softF)">${pf(0, r * .14)}</g><g fill="#fff">${pf(0, 0)}</g><g fill="rgba(255,255,255,.9)" filter="url(#softF)">${pf(-r * .05, -r * .07)}</g></g>`;
+}
+const compass = (x, y) => `<g transform="translate(${x},${y})" opacity=".9"><circle r="22" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/><circle r="15" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1" stroke-dasharray="2 3"/><path d="M0 -20 L4 0 L0 20 L-4 0Z" fill="#fff"/><path d="M0 -20 L4 0 L-4 0Z" fill="#ff6b6b"/><path d="M-20 0 L0 3 L20 0 L0 -3Z" fill="rgba(255,255,255,.75)"/><text y="-25" font-size="9" font-weight="900" fill="#fff" text-anchor="middle" font-family="Rubik,sans-serif">K</text></g>`;
+/* tek bina küçük resmi (kartlar için) */
+function buildingSVG(id, n) {
+  return `<svg viewBox="${MAP_BOX[id]}" xmlns="http://www.w3.org/2000/svg" class="bld-svg">${MAP_DEFS}${BUILD[id](n)}</svg>`;
+}
+
+/* =====================================================================
+   2. HARİTA — MARTI ADASI
+   Fenerin ışığı denizin ortasındaki unutulmuş adayı gösterir.
+   ===================================================================== */
+Object.assign(MAP_POS, { beach: [236, 928], turtle: [170, 800], olive: [290, 702], square: [198, 566], mills: [146, 398], castle: [226, 226] });
+Object.assign(MAP_SC, { beach: 1.25, turtle: 1.2, olive: 1.25, square: 1.2, mills: 1.2, castle: 1.25 });
+Object.assign(MAP_FOG, { beach: [236, 900, 95], turtle: [156, 786, 96], olive: [290, 670, 104], square: [200, 530, 110], mills: [150, 360, 110], castle: [228, 170, 120] });
+Object.assign(MAP_BOX, { beach: "-80 -70 160 98", turtle: "-96 -68 176 100", olive: "-90 -84 172 104", square: "-84 -86 168 116", mills: "-82 -84 170 104", castle: "-84 -128 168 146" });
+Object.assign(MAP_RING, { beach: [74, 0], turtle: [74, -6], olive: [76, -8], square: [76, 0], mills: [74, 0], castle: [78, 0] });
+Object.assign(MAP_SCAF, { olive: [16, 0, 18, 46], square: [40, -6, 16, 40], castle: [40, 0, 20, 56] });
+
+const ISLAND = smoothPath([[200, 978], [128, 970], [78, 940], [56, 890], [72, 852], [104, 846], [142, 826], [150, 798], [132, 772], [96, 756], [56, 742], [38, 700],
+  [42, 640], [62, 598], [48, 540], [54, 470], [80, 432], [62, 382], [44, 330], [62, 262], [100, 204], [150, 152], [212, 118], [272, 116], [322, 146],
+  [354, 204], [350, 258], [328, 296], [346, 340], [378, 380], [372, 450], [352, 500], [370, 560], [386, 630], [378, 700], [362, 780], [344, 852],
+  [312, 912], [268, 958], [200, 978]]) + "Z";
+const TRAIL2 = smoothPath([[236, 940], [206, 896], [184, 846], [176, 812], [196, 772], [252, 744], [288, 712], [268, 648], [226, 606], [200, 576],
+  [176, 516], [160, 462], [148, 410], [168, 348], [196, 300], [218, 258], [226, 232]]);
+
+/* --- adaya özgü süsler --- */
+const palm = (x, y, h = 44, lean = 8, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="${lean * .6}" cy="1" rx="12" ry="3" fill="rgba(0,40,20,.16)"/><path d="M0 0 Q${lean * .2} ${-h * .55} ${lean} ${-h}" stroke="#a0703f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M0 0 Q${lean * .2} ${-h * .55} ${lean} ${-h}" stroke="#7d5530" stroke-width="4" fill="none" stroke-dasharray="1.4 4.5"/><g transform="translate(${lean},${-h})">${[[-19, 7], [-13, -6], [0, -11], [13, -6], [19, 7], [7, 11], [-8, 11]].map(([dx, dy]) => `<path d="M0 0 Q${dx * .5} ${dy - 9} ${dx} ${dy}" stroke="#3f9a4c" stroke-width="4.5" fill="none" stroke-linecap="round"/>`).join("")}<circle r="2.6" fill="#7b5a3a"/></g></g>`;
+const pine = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="1" rx="14" ry="3.5" fill="rgba(0,40,20,.17)"/><path d="M0 0 Q-1 -10 1 -18 M1 -15 L-6 -20 M1 -15 L7 -21" stroke="#8a5a33" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="-22" rx="18" ry="6" fill="#3f8f45"/><ellipse cx="-4" cy="-25" rx="12" ry="4.5" fill="#4fa553"/><ellipse cx="5" cy="-24" rx="8" ry="3" fill="#5db660"/></g>`;
+const goat = (x, y, s = 1, c = "#f4efe6") => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="1" rx="7" ry="2" fill="rgba(0,40,20,.15)"/><rect x="-5" y="-7" width="10" height="5" rx="2.5" fill="${c}"/><path d="M-4 -2 V1 M-1 -2 V1 M2 -2 V1 M4 -2 V1" stroke="#6b5a4b" stroke-width="1"/><circle cx="6" cy="-8" r="2.6" fill="${c}"/><path d="M5.5 -10 Q4 -14 2 -13 M7 -10 Q7 -14 5 -14" stroke="#8a7461" stroke-width="1" fill="none"/></g>`;
+const bougain = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="-4" rx="10" ry="6" fill="#4f9e3f"/><circle cx="-5" cy="-6" r="3" fill="#e84fa0"/><circle cx="1" cy="-8" r="3.2" fill="#f06bb4"/><circle cx="6" cy="-4" r="2.8" fill="#e84fa0"/><circle cx="-1" cy="-3" r="2.4" fill="#f58cc6"/></g>`;
+const dolphin = (x, y, s = 1, d = 0) => `<g class="dolph" style="animation-delay:${d}s;transform-origin:${x}px ${y}px"><g transform="translate(${x},${y}) scale(${s})"><path d="M-14 4 Q-6 -12 12 -6 Q16 -5 18 -2 L13 -2 Q10 2 4 1 Q-4 0 -10 6Z" fill="#6b9cc4"/><path d="M0 -8 L4 -14 L6 -7Z" fill="#5a89b0"/><path d="M-14 4 L-19 1 L-17 8Z" fill="#5a89b0"/><circle cx="11" cy="-5" r=".9" fill="#1e3a52"/><ellipse cx="0" cy="8" rx="16" ry="2.5" fill="rgba(255,255,255,.5)"/></g></g>`;
+const islet = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="2" rx="22" ry="8" fill="#7fd8f7" opacity=".8"/><path d="M-16 2 Q-14 -10 -2 -12 Q12 -12 16 2Z" fill="#a3adb5"/><path d="M-2 -12 Q12 -12 16 2 Q8 -4 -2 -12Z" fill="#c3cbd1"/></g>`;
+const millTower = (x, y, built, sails, spin, s = 1) => {
+  if (!built) return `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="1" rx="14" ry="4" fill="rgba(0,40,20,.18)"/><path d="M-11 0 L-10 -14 L-6 -17 L-3 -12 L2 -18 L6 -15 L10 -16 L11 0Z" fill="#c9c0b3"/><path d="M3 -16 L6 -15 L10 -16 L11 0 L5 0Z" fill="#b2a99c"/><circle cx="-14" cy="2" r="2.5" fill="#a3adb5"/><circle cx="14" cy="1" r="3" fill="#9aa4ab"/></g>`;
+  let m = `<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="1" rx="14" ry="4" fill="rgba(0,40,20,.18)"/><path d="M-11 0 L-9 -34 L9 -34 L11 0Z" fill="#fdfbf6"/><path d="M4 -34 L9 -34 L11 0 L5 0Z" fill="#e3e8ee"/><path d="M-11 -34 Q0 -48 11 -34Z" fill="#7b5a3a"/><rect x="-3" y="-11" width="6" height="11" rx="3" fill="#2b7fd4"/><rect x="-2" y="-25" width="4" height="5" rx="2" fill="#2b7fd4"/>`;
+  if (sails) {
+    m += `<g class="${spin ? "spin" : ""}" style="transform-origin:0px -38px">`;
+    for (let i = 0; i < 6; i++) { const a = i * 60; m += `<g transform="rotate(${a} 0 -38)"><path d="M0 -38 L0 -64" stroke="#7b5a3a" stroke-width="1.2"/><path d="M0 -40 L9 -62 L0 -62Z" fill="#fff" stroke="#d8cfc0" stroke-width=".6"/></g>`; }
+    m += `</g><circle cx="0" cy="-38" r="2.4" fill="#7b5a3a"/>`;
+  }
+  return m + `</g>`;
+};
+
+Object.assign(BUILD, {
+  beach(n) {
+    let s = `<ellipse cx="0" cy="6" rx="78" ry="14" fill="#efd08a" opacity=".55"/>`;
+    s += palm(-58, 4, 48, -10) + palm(62, 6, 42, 12);
+    if (n >= 3) s += `<path d="M-56 -30 Q-30 -6 -8 -26" stroke="#e85d5d" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-56 -30 Q-30 -6 -8 -26" stroke="#ffd166" stroke-width="5" fill="none" stroke-dasharray="4 5"/><path d="M-58 -32 L-56 -30 M-10 -28 L-8 -26" stroke="#7b5a3a" stroke-width="1.4"/>`;
+    const ok = n >= 2, w = ok ? "#c98a4f" : "#a08b78", wd = ok ? "#a36a35" : "#867261";
+    s += `<g transform="translate(6,0)"><ellipse cx="0" cy="2" rx="30" ry="5" fill="rgba(0,40,20,.16)"/>`;
+    s += `<rect x="-20" y="-12" width="3.5" height="13" fill="${wd}"/><rect x="16" y="${ok ? -12 : -9}" width="3.5" height="${ok ? 13 : 10}" fill="${wd}" ${ok ? "" : `transform="rotate(10 18 0)"`}/>`;
+    s += `<rect x="-26" y="-15" width="52" height="5" rx="1" fill="${wd}"/><rect x="-21" y="-40" width="42" height="26" fill="${w}"/>`;
+    for (let x = -18; x < 20; x += 6) s += `<path d="M${x} -40 V-14" stroke="${wd}" stroke-width="1"/>`;
+    s += `<rect x="-6" y="-32" width="12" height="18" rx="2" fill="${ok ? "#2b7fd4" : "#4e4237"}"/><rect x="-17" y="-34" width="8" height="7" rx="1" fill="${ok ? "#bfe6ff" : "#4e4237"}"/>`;
+    s += ok ? `<path d="M-32 -38 L0 -62 L32 -38Z" fill="#e9c46a"/>${[-24, -16, -8, 0, 8, 16, 24].map(x => `<path d="M${x} -38 L${x * .3} ${-56 + Math.abs(x) * .25}" stroke="#c9a23f" stroke-width="1"/>`).join("")}<path d="M-34 -38 Q-26 -34 -18 -38 Q-10 -34 -2 -38 Q6 -34 14 -38 Q22 -34 34 -38" stroke="#c9a23f" stroke-width="1.6" fill="none"/>`
+      : `<path d="M-32 -38 L-12 -54 L-8 -46 L2 -58 L6 -48 L32 -38Z" fill="#b59a6a"/><path d="M-6 -50 L0 -44 M8 -46 L14 -40" stroke="#7d6a58" stroke-width="2"/>`;
+    if (n >= 5) [["#ff6b6b", -30], ["#1d8fe1", -25], ["#ffc83d", -20]].forEach(([c, x]) => { s += `<ellipse cx="${x}" cy="-20" rx="3.4" ry="15" fill="${c}" transform="rotate(-12 ${x} -20)"/><path d="M${x} -32 V-8" stroke="#fff" stroke-width="1" transform="rotate(-12 ${x} -20)"/>`; });
+    if (n >= 7) s += `<circle cx="14" cy="-26" r="5.5" fill="none" stroke="#ff5d5d" stroke-width="3"/><circle cx="14" cy="-26" r="5.5" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4.3 4.3"/><rect x="-14" y="-74" width="28" height="10" rx="3" fill="#1d8fe1"/><text x="0" y="-66.5" font-size="7.4" font-weight="900" fill="#fff" text-anchor="middle" font-family="Rubik,sans-serif">PLAJ</text><path d="M0 -64 V-60" stroke="#7b5a3a" stroke-width="1.2"/>`;
+    s += `</g>`;
+    if (n >= 4) [[40, 18, "#ff6b6b"], [64, 22, "#ffc83d"]].forEach(([x, y, c]) => { s += `<g transform="translate(${x},${y})"><rect x="-9" y="-3" width="18" height="5" rx="2" fill="#fff" stroke="#9fb5c7" stroke-width=".8"/><rect x="-0.8" y="-26" width="1.6" height="24" fill="#7b5a3a"/><path d="M-14 -22 Q0 -34 14 -22Z" fill="${c}"/><path d="M-14 -22 Q-7 -25 0 -22 Q7 -25 14 -22" stroke="#fff" stroke-width="1" fill="none"/></g>`; });
+    if (n >= 6) s += `<g transform="translate(-40,20)"><rect x="-14" y="-12" width="28" height="12" rx="2" fill="#c98a4f"/><rect x="-14" y="-14" width="28" height="3" rx="1" fill="#a36a35"/><circle cx="-7" cy="-17" r="3" fill="#ff9f1c"/><circle cx="-1" cy="-17" r="3" fill="#ffc83d"/><rect x="5" y="-22" width="5" height="8" rx="1.5" fill="#ff8aa0"/><path d="M8 -22 L10 -27" stroke="#fff" stroke-width="1"/><rect x="-16" y="-32" width="1.8" height="20" fill="#7b5a3a"/><rect x="14" y="-32" width="1.8" height="20" fill="#7b5a3a"/><path d="M-20 -30 L0 -40 L20 -30Z" fill="#e9c46a"/></g>`;
+    if (n >= 7) s += bunting(-56, -46, 6, -58, 4) + bunting(6, -58, 66, -40, 4);
+    if (n < 1) s += `<path d="M-40 14 q4 -6 8 0 q4 -6 8 0" stroke="#4f9e3f" stroke-width="2" fill="none"/><path d="M30 16 q4 -5 8 0 q4 -5 8 0" stroke="#3f8f45" stroke-width="2" fill="none"/>` + debris(-12, 18, 1.1) + `<g transform="translate(48,12)"><rect x="-6" y="-10" width="12" height="12" rx="3" fill="#9a6b45"/><path d="M-6 -6 H6 M-6 -1 H6" stroke="#6b4a30" stroke-width="1.2"/></g><rect x="-60" y="18" width="3" height="7" rx="1" fill="#5aa26a" transform="rotate(60 -58 21)"/>`;
+    return s;
+  },
+  turtle(n) {
+    let s = `<ellipse cx="-6" cy="2" rx="72" ry="20" fill="#f6dfa6"/><ellipse cx="-58" cy="12" rx="30" ry="10" fill="#7fd8f7" opacity=".7"/>`;
+    if (n >= 4) { s += `<path d="M-40 -18 L46 -22 L46 -15 L-40 -11Z" fill="#c98a4f"/>`; for (let x = -38; x < 46; x += 6) s += `<path d="M${x} ${-18 - (x + 40) * .046} V${-11 - (x + 40) * .046}" stroke="#a36a35" stroke-width=".9"/>`; }
+    if (n >= 2) [[-30, -2], [-8, 8], [14, -4]].forEach(([x, y]) => { s += `<ellipse cx="${x}" cy="${y}" rx="9" ry="4" fill="#e9c77e"/>`; for (let a = 0; a < 6; a++) { const px = x + Math.cos(a * 1.047) * 11, py = y + Math.sin(a * 1.047) * 5; s += `<rect x="${px - .8}" y="${py - 5}" width="1.6" height="5" fill="#8a5530"/>`; } s += `<ellipse cx="${x}" cy="${y - 3}" rx="11" ry="5" fill="none" stroke="#e85d5d" stroke-width=".8"/>`; });
+    if (n >= 3) s += `<g transform="translate(34,-2)"><rect x="-1" y="-22" width="2" height="22" fill="#7b5a3a"/><rect x="-11" y="-30" width="22" height="13" rx="3" fill="#2fbf5b"/><ellipse cx="0" cy="-23.5" rx="5" ry="3.6" fill="#fff"/><circle cx="5.5" cy="-24" r="1.6" fill="#fff"/><path d="M-3 -21 l-2 2 M3 -21 l2 2 M-3 -26 l-2 -2 M3 -26 l2 -2" stroke="#fff" stroke-width="1.2"/></g>`;
+    if (n >= 5) s += `<g transform="translate(58,-8)"><ellipse cx="0" cy="2" rx="12" ry="3" fill="rgba(0,40,20,.16)"/><path d="M-9 0 L-6 -34 M9 0 L6 -34 M-8 -12 L8 -22 M8 -12 L-8 -22" stroke="#8a5530" stroke-width="2.2"/><rect x="-10" y="-38" width="20" height="5" rx="1" fill="#a36a35"/><path d="M-10 -38 V-44 H10 V-38" stroke="#8a5530" stroke-width="1.4" fill="none"/><path d="M-13 -44 L0 -54 L13 -44Z" fill="#2fbf5b"/></g>`;
+    if (n >= 6) s += `<g transform="translate(-52,-12)"><ellipse cx="0" cy="2" rx="14" ry="3" fill="rgba(0,40,20,.16)"/><rect x="-11" y="-16" width="22" height="17" fill="#c98a4f"/><path d="M-14 -15 L0 -26 L14 -15Z" fill="#2fbf5b"/><circle cx="0" cy="-8" r="4" fill="#fff"/><text x="0" y="-5.6" font-size="7" font-weight="900" fill="#1d8fe1" text-anchor="middle" font-family="Rubik,sans-serif">i</text></g>`;
+    if (n >= 7) {
+      [[-30, 8], [-40, 12], [-50, 9], [-22, 14]].forEach(([x, y]) => { s += `<g transform="translate(${x},${y})"><ellipse rx="3" ry="2.2" fill="#3f9a4c"/><circle cx="-3.4" cy="-.4" r="1.3" fill="#5db660"/></g>`; });
+      s += `<g class="swim"><g transform="translate(-78,22)"><ellipse rx="9" ry="6.5" fill="#3f9a4c"/><path d="M-6 -2 Q0 -6 6 -2 Q0 3 -6 -2Z" fill="#5db660"/><circle cx="-10" cy="-1" r="3" fill="#5db660"/><path d="M-4 5 l-4 4 M4 5 l4 4 M-4 -5 l-4 -4 M4 -5 l4 -4" stroke="#5db660" stroke-width="2.4" stroke-linecap="round"/></g></g>`;
+      s += `<path d="M-60 -20 q-3 -4 0 -6 q3 -2 3 1 q0 -3 3 -1 q3 2 0 6 l-3 3Z" fill="#ff6b8a"/>`;
+    }
+    if (n < 1) s += `<rect x="-26" y="-2" width="4" height="9" rx="1.5" fill="#5aa26a" transform="rotate(70 -24 2)"/><rect x="10" y="4" width="4" height="9" rx="1.5" fill="#7fb8d9" transform="rotate(-50 12 8)"/><path d="M-6 -8 q6 -6 10 0 q-2 6 -10 0Z" fill="#f1f4f6"/><rect x="26" y="-6" width="5" height="6" rx="1" fill="#c0c7cc"/><path d="M-44 4 q4 -6 8 0" stroke="#4f9e3f" stroke-width="2" fill="none"/>`;
+    return s;
+  },
+  olive(n) {
+    let s = `<ellipse cx="0" cy="2" rx="62" ry="10" fill="rgba(0,40,20,.16)"/>`;
+    const tree = (x, y, sc) => n >= 1 ? olive(x, y, sc) + `<circle cx="${x - 4}" cy="${y - 15 * sc}" r="1.4" fill="#4b2d5c"/><circle cx="${x + 5}" cy="${y - 17 * sc}" r="1.4" fill="#4b2d5c"/>` : `<g transform="translate(${x},${y}) scale(${sc})"><path d="M0 0 L-2 -10" stroke="#7b5a3a" stroke-width="2.4"/><path d="M-12 -12 q4 -12 12 -8 q8 -8 12 4 q6 6 -4 10 q-8 6 -14 0 q-10 0 -6 -6Z" fill="#8a9a5a"/><path d="M-10 -14 l6 4 M4 -16 l4 6 M-2 -8 l-6 -6" stroke="#6b7a40" stroke-width="1"/></g>`;
+    s += tree(-74, -14, 1) + tree(66, -18, .9);
+    const st = n >= 3 ? "#efe3cb" : "#cfc4b3", sd = n >= 3 ? "#dfcfaf" : "#b9ad9c";
+    s += `<rect x="-28" y="-44" width="54" height="45" rx="3" fill="${st}"/><path d="M26 -44 L36 -38 L36 1 L26 1Z" fill="${sd}"/>`;
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) s += `<rect x="${-25 + c * 13 + (r % 2) * 5}" y="${-40 + r * 10}" width="8" height="4" rx="2" fill="${sd}" opacity=".6"/>`;
+    s += n >= 3 ? `<path d="M-34 -42 L-2 -64 L32 -42Z" fill="#d9703c"/><path d="M32 -42 L-2 -64 L8 -64 L42 -36Z" fill="#b8532a"/>${[1, 2, 3].map(k => `<path d="M${-34 + k * 8} ${-42 - k * 5.5} L${32 - k * 8} ${-42 - k * 5.5}" stroke="#c45a2c" stroke-width="1.1"/>`).join("")}`
+      : `<path d="M-34 -42 L-2 -64 L32 -42Z" fill="none" stroke="#7d6a58" stroke-width="2.4"/><path d="M-26 -42 L-12 -52 M-4 -62 V-42 M10 -52 L22 -42" stroke="#7d6a58" stroke-width="2"/><path d="M-34 -42 L-16 -55 L-10 -42Z" fill="#a8806a"/>`;
+    s += `<path d="M-8 1 V-18 A7 7 0 0 1 6 -18 V1Z" fill="${n >= 3 ? "#7b5a3a" : "#5e4c3e"}"/><rect x="-24" y="-34" width="11" height="11" rx="2" fill="${n >= 3 ? "#2b7fd4" : "#4e4237"}"/>`;
+    s += n >= 2 ? `<g transform="translate(-46,0)"><ellipse cx="0" cy="-2" rx="14" ry="5" fill="#bcb4a8"/><ellipse cx="0" cy="-4" rx="11" ry="3.6" fill="#d2ccc0"/><circle cx="0" cy="-15" r="10" fill="#9aa4ab"/><circle cx="0" cy="-15" r="7" fill="#aab3b9"/><circle cx="0" cy="-15" r="2" fill="#6b747a"/><path d="M0 -25 V-30" stroke="#7b5a3a" stroke-width="2"/></g>`
+      : `<g transform="translate(-46,0)"><ellipse cx="0" cy="-2" rx="14" ry="5" fill="#b0a89c"/><path d="M-10 -2 A9 9 0 0 1 -2 -13 L0 -4Z" fill="#9aa4ab"/><path d="M4 -2 A8 8 0 0 0 10 -10 L12 -2Z" fill="#8d979e"/></g>`;
+    if (n >= 4) [[34, 4], [42, 0], [50, 5]].forEach(([x, y], i) => { s += `<g transform="translate(${x},${y})"><path d="M-5 0 Q-8 -8 -4 -14 L4 -14 Q8 -8 5 0Z" fill="${["#c8693a", "#b85c30", "#d27a45"][i]}"/><rect x="-4.5" y="-16" width="9" height="3" rx="1.5" fill="#8f4a22"/></g>`; });
+    if (n >= 5) s += `<g transform="translate(68,4)"><rect x="-10" y="-30" width="3" height="30" fill="#7b5a3a"/><rect x="7" y="-30" width="3" height="30" fill="#7b5a3a"/><rect x="-12" y="-33" width="24" height="5" rx="1.5" fill="#8a5530"/><rect x="-1.2" y="-28" width="2.4" height="14" fill="#9aa4ab"/><path d="M-1.2 -26 h2.4 M-1.2 -22 h2.4 M-1.2 -18 h2.4" stroke="#6b747a" stroke-width=".8"/><rect x="-8" y="-14" width="16" height="11" rx="2" fill="#c98a4f"/>${n >= 7 ? `<path d="M0 -3 Q-1 0 0 1 Q1 0 0 -3Z" fill="#e8c020" class="drops"/>` : ""}</g>`;
+    if (n >= 6) s += `<rect x="-24" y="-56" width="44" height="10" rx="3" fill="#5f7d2e"/><text x="-2" y="-48.6" font-size="6.2" font-weight="900" fill="#f4f0d0" text-anchor="middle" font-family="Rubik,sans-serif">ZEYTİNYAĞI</text>`;
+    if (n >= 7) s += `<g transform="translate(40,-22)"><rect x="-16" y="-2" width="30" height="3" rx="1" fill="#8a5530"/><rect x="-14" y="1" width="2" height="8" fill="#8a5530"/><rect x="10" y="1" width="2" height="8" fill="#8a5530"/>${[-12, -5, 2, 8].map(x => `<rect x="${x}" y="-11" width="4.5" height="9" rx="1.5" fill="#e8c020"/><rect x="${x + 1.2}" y="-14" width="2" height="3" fill="#5f7d2e"/>`).join("")}<circle cx="-1" cy="-7" r="12" fill="rgba(255,220,60,.25)" class="glow"/></g>`;
+    if (n < 1) s += debris(18, 8, 1);
+    return s;
+  },
+  square(n) {
+    let s = `<ellipse cx="0" cy="-6" rx="74" ry="28" fill="${n >= 1 ? "#e9dfcb" : "#d3c6ad"}"/>`;
+    if (n >= 1) for (let r = -2; r <= 2; r++) s += `<ellipse cx="0" cy="-6" rx="${74 - Math.abs(r) * 0}" ry="28" fill="none"/><path d="M${-62 + Math.abs(r) * 8} ${-6 + r * 9} H${62 - Math.abs(r) * 8}" stroke="#d8ccb2" stroke-width="1"/>`;
+    else s += `<ellipse cx="-30" cy="4" rx="10" ry="4" fill="#bfae8c"/><ellipse cx="28" cy="-14" rx="12" ry="4" fill="#bfae8c"/><path d="M-10 6 l4 -3 l3 3 M20 4 l3 -4 l3 4" stroke="#a37d4a" stroke-width="1.6" fill="none"/>`;
+    /* kahvehane */
+    const open = n >= 4;
+    s += `<g transform="translate(46,-24)"><rect x="-22" y="-30" width="40" height="31" rx="2" fill="${open ? "#fdfbf6" : "#d6cdbf"}"/><path d="M18 -30 L26 -25 L26 1 L18 1Z" fill="${open ? "#e2e8ef" : "#bdb3a6"}"/><rect x="-24" y="-34" width="44" height="5" rx="1.5" fill="${open ? "#eef2f6" : "#c4b9aa"}"/>`;
+    s += open ? `<rect x="-6" y="-20" width="11" height="21" rx="5" fill="#2b7fd4"/><rect x="-18" y="-22" width="9" height="9" rx="1" fill="#bfe6ff"/><rect x="9" y="-22" width="7" height="9" rx="1" fill="#bfe6ff"/><path d="M-24 -26 L20 -26 L23 -19 L-27 -19Z" fill="#ff6b6b"/><path d="M-19 -26 L-21 -19 M-10 -26 L-11 -19 M-1 -26 V-19 M8 -26 L9 -19 M16 -26 L18 -19" stroke="#fff" stroke-width="3.4"/><rect x="-12" y="-42" width="22" height="9" rx="3" fill="#7b5a3a"/><text x="-1" y="-35.4" font-size="6.6" font-weight="900" fill="#ffe9b8" text-anchor="middle" font-family="Rubik,sans-serif">ÇAY</text>`
+      : `<rect x="-6" y="-20" width="11" height="21" fill="#4e4237"/><path d="M-7 -16 L6 -6 M-7 -6 L6 -16" stroke="#a0784f" stroke-width="2.2"/><rect x="-18" y="-22" width="9" height="9" fill="#4e4237"/><path d="M-19 -20 L-8 -15" stroke="#a0784f" stroke-width="2.2"/>`;
+    s += `</g>`;
+    if (open) [[30, 6], [58, 8]].forEach(([x, y]) => { s += `<g transform="translate(${x},${y})"><ellipse cx="0" cy="0" rx="8" ry="3" fill="#c98a4f"/><rect x="-0.8" y="0" width="1.6" height="6" fill="#8a5530"/><rect x="-2" y="-4" width="2.2" height="3.5" rx=".6" fill="#c0392b" opacity=".9"/><rect x="2" y="-4" width="2.2" height="3.5" rx=".6" fill="#c0392b" opacity=".9"/><rect x="-12" y="1" width="4" height="5" rx="1" fill="#2b7fd4"/><rect x="8" y="1" width="4" height="5" rx="1" fill="#2b7fd4"/></g>`; });
+    /* çeşme */
+    s += `<g transform="translate(-58,-14)"><rect x="-12" y="-28" width="24" height="28" rx="2" fill="${n >= 2 ? "#f1ece2" : "#cbc3b6"}"/><path d="M-12 -28 Q0 -40 12 -28Z" fill="${n >= 2 ? "#e6dfd2" : "#bdb4a6"}"/><path d="M-7 -4 V-18 A7 7 0 0 1 7 -18 V-4Z" fill="${n >= 2 ? "#d8d0c2" : "#a99f91"}"/><rect x="-14" y="-4" width="28" height="6" rx="2" fill="${n >= 2 ? "#e0d8ca" : "#b5ab9c"}"/>`;
+    s += n >= 2 ? `<rect x="-1" y="-14" width="2" height="3" fill="#b0a48a"/><path d="M0 -11 V-4" stroke="#5cc8f5" stroke-width="1.6" class="drops"/><rect x="-11" y="-3" width="22" height="2.5" rx="1" fill="#5cc8f5"/>` : `<path d="M-6 -24 l4 5 l-3 4" stroke="#8a8279" stroke-width="1" fill="none"/>`;
+    s += `</g>`;
+    /* çınar */
+    s += `<g transform="translate(-12,-2)"><ellipse cx="0" cy="3" rx="22" ry="6" fill="rgba(0,40,20,.18)"/><path d="M-5 2 Q-4 -14 -2 -24 L3 -24 Q5 -14 6 2Z" fill="#8a6a4a"/><path d="M-2 -20 L-14 -34 M3 -22 L14 -36 M0 -24 L-2 -40" stroke="#8a6a4a" stroke-width="3" stroke-linecap="round"/>`;
+    s += n >= 3 ? `<circle cx="-16" cy="-40" r="14" fill="#4f9e3f"/><circle cx="14" cy="-42" r="15" fill="#4f9e3f"/><circle cx="0" cy="-54" r="16" fill="#5aa845"/><circle cx="-4" cy="-36" r="13" fill="#5db660"/><circle cx="10" cy="-34" r="11" fill="#5aa845"/><circle cx="-6" cy="-56" r="6" fill="rgba(255,255,255,.15)"/>`
+      : `<path d="M-14 -34 L-20 -42 M14 -36 L20 -44 M-2 -40 L4 -50" stroke="#8a6a4a" stroke-width="2" stroke-linecap="round"/><circle cx="-20" cy="-42" r="3" fill="#a3a55a"/><circle cx="18" cy="-44" r="2.5" fill="#a3a55a"/>`;
+    if (n >= 5) s += `<path d="M-16 2 A16 5 0 0 0 16 2" stroke="#a36a35" stroke-width="4" fill="none"/>`;
+    s += `</g>`;
+    if (n >= 5) [[-40, 14], [8, 18]].forEach(([x, y]) => { s += `<g transform="translate(${x},${y})"><rect x="-9" y="-4" width="18" height="3" rx="1" fill="#a36a35"/><rect x="-9" y="-8" width="18" height="2" rx="1" fill="#c98a4f"/><rect x="-8" y="-1" width="2" height="4" fill="#7b5a3a"/><rect x="6" y="-1" width="2" height="4" fill="#7b5a3a"/></g>`; });
+    if (n >= 6) { s += `<path d="M-28 -46 Q10 -34 46 -58" stroke="#5f5346" stroke-width=".8" fill="none"/>`; [[-20, -43], [-8, -40], [4, -40], [16, -42], [28, -47], [38, -53]].forEach(([x, y]) => { s += `<circle cx="${x}" cy="${y + 3}" r="2.4" fill="#ffd650" class="glow"/>`; }); }
+    if (n >= 7) { s += bunting(-70, -36, -26, -50, 3); [[-70, -50, "#ff6b6b"], [-64, -56, "#1d8fe1"], [70, -40, "#ffc83d"]].forEach(([x, y, c]) => { s += `<path d="M${x} ${y + 9} Q${x + 2} ${y + 16} ${x} ${y + 22}" stroke="#7b5a3a" stroke-width=".7" fill="none"/><ellipse cx="${x}" cy="${y}" rx="5" ry="6.2" fill="${c}"/><circle cx="${x - 1.6}" cy="${y - 2}" r="1.4" fill="rgba(255,255,255,.5)"/>`; }); }
+    return s;
+  },
+  mills(n) {
+    let s = `<path d="M-80 8 Q-50 -16 0 -22 Q50 -16 84 8Z" fill="#86c75c"/>`;
+    if (n >= 1) s += `<path d="M-30 20 Q-20 6 -4 2 Q10 -4 30 -6" stroke="#e3dccd" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="5 3"/>`;
+    s += millTower(-48, -4, n >= 2, n >= 3, n >= 7) + millTower(48, -4, n >= 6, n >= 6, n >= 7, .95) + millTower(0, -14, n >= 4, n >= 5, n >= 7, 1.1);
+    if (n >= 7) s += `<g transform="translate(74,6)"><path d="M-6 0 L0 -20 L6 0 M0 -20 V2" stroke="#8a5530" stroke-width="1.4" fill="none"/><rect x="-8" y="-20" width="16" height="12" rx="1" fill="#fff" stroke="#c98a4f" stroke-width="1"/><rect x="-6" y="-18" width="12" height="4" fill="#7fd0f5"/><path d="M-6 -14 Q0 -17 6 -14 V-10 H-6Z" fill="#8fd16a"/><circle cx="2" cy="-16" r="1.4" fill="#ffd84d"/></g>`;
+    if (n < 1) s += debris(-20, 14, 1) + debris(24, 12, .9);
+    return s;
+  },
+  castle(n) {
+    let s = rock(-62, 8, 1.6) + rock(60, 10, 1.5) + rock(-20, 14, 1.2) + `<ellipse cx="0" cy="4" rx="70" ry="10" fill="rgba(0,40,20,.2)"/>`;
+    const st = "#dcd1bc", sd = "#c7baa1", up = n >= 2;
+    const block = (x1, y1, x2, y2) => { let b = ""; for (let y = y1 + 4; y < y2; y += 7) for (let x = x1 + ((y / 7) % 2 ? 2 : 6); x < x2 - 6; x += 11) b += `<rect x="${x}" y="${y}" width="8" height="3.4" rx="1.4" fill="${sd}" opacity=".7"/>`; return b; };
+    if (n >= 4) { [[-66, -42], [42, -42]].forEach(([x]) => { s += `<rect x="${x}" y="-70" width="24" height="72" fill="${st}"/><rect x="${x + 16}" y="-70" width="8" height="72" fill="${sd}"/>` + block(x, -70, x + 24, 2) + `<rect x="${x + 9}" y="-54" width="5" height="9" rx="2.5" fill="#3a3430"/>`; if (n >= 5) for (let i = 0; i < 3; i++) s += `<rect x="${x + i * 9}" y="-77" width="6" height="8" fill="${st}"/>`; }); }
+    else [[-66, -20], [42, -26]].forEach(([x, h]) => { s += `<path d="M${x} 2 V${h} L${x + 6} ${h - 5} L${x + 12} ${h + 2} L${x + 18} ${h - 6} L${x + 24} ${h} V2Z" fill="#c9c0b3"/>`; });
+    s += up ? `<rect x="-42" y="-34" width="84" height="36" fill="${st}"/>` + block(-42, -34, 42, 2) : `<path d="M-42 2 V-14 L-34 -18 L-26 -10 L-16 -20 L-6 -12 L6 -16 L16 -8 L26 -18 L36 -12 L42 -16 V2Z" fill="#c9c0b3"/>`;
+    if (up && n >= 5) for (let x = -42; x < 42; x += 10) s += `<rect x="${x}" y="-41" width="6" height="8" fill="${st}"/>`;
+    s += n >= 3 ? `<path d="M-11 2 V-14 A11 11 0 0 1 11 -14 V2Z" fill="#8a5530"/><path d="M0 -25 V2 M-11 -10 H11 M-11 -4 H11" stroke="#6b4022" stroke-width="1.2"/><circle cx="4" cy="-8" r="1.2" fill="#ffd84d"/>` : up ? `<path d="M-11 2 V-14 A11 11 0 0 1 11 -14 V2Z" fill="#3a3430"/>` : "";
+    if (n >= 6) s += `<g transform="translate(-54,-77)"><rect x="-0.8" y="-30" width="1.6" height="30" fill="#5f5346"/><g class="flag"><path d="M0.8 -30 Q10 -34 20 -30 Q28 -26 34 -29 L34 -15 Q26 -12 20 -16 Q10 -20 0.8 -16Z" fill="#1d8fe1"/><path d="M10 -23 Q13 -27 16 -23 Q19 -27 22 -23" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></g></g>`;
+    if (n >= 7) {
+      [[-28, "#1d8fe1"], [28, "#ff9f1c"]].forEach(([x, c]) => { s += `<path d="M${x - 6} -33 H${x + 6} V-14 L${x} -18 L${x - 6} -14Z" fill="${c}"/><circle cx="${x}" cy="-26" r="2.4" fill="#fff"/>`; });
+      [[-40, -40], [40, -40]].forEach(([x, y]) => { s += `<rect x="${x - 1}" y="${y}" width="2" height="7" fill="#5f5346"/><path d="M${x} ${y - 8} Q${x + 4} ${y - 2} ${x} ${y} Q${x - 4} ${y - 2} ${x} ${y - 8}Z" fill="#ff9f1c" class="glow"/>`; });
+      [[-30, -104, "#ffd84d"], [26, -112, "#ff6b8a"], [52, -96, "#7be08f"]].forEach(([x, y, c]) => { s += `<g class="fw" style="transform-origin:${x}px ${y}px">${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path d="M${x} ${y} l${(Math.cos(a * Math.PI / 180) * 9).toFixed(1)} ${(Math.sin(a * Math.PI / 180) * 9).toFixed(1)}" stroke="${c}" stroke-width="2" stroke-linecap="round"/>`).join("")}</g>`; });
+    }
+    if (n < 1) s += debris(-24, 10, 1.3) + debris(22, 12, 1.1);
+    return s;
+  },
+});
+
+function map2Base() {
+  let s = `<rect width="${MAP_W}" height="${MAP_H}" fill="url(#seaG)"/>`;
+  [[30, 90, 0], [110, 50, 1.2], [350, 70, .6], [24, 300, 2], [384, 250, .4], [20, 520, 1.6], [388, 560, .9], [22, 660, 2.4], [388, 820, .3], [30, 990, 1.4], [370, 960, 2.1]]
+    .forEach(([x, y, d]) => { s += wave(x, y, 1, d); });
+  /* Mavi Koy'dan gelen tekne yolu */
+  s += `<path d="M-10 1010 Q70 960 150 962" stroke="rgba(255,255,255,.6)" stroke-width="2.4" stroke-dasharray="5 7" fill="none"/>`;
+  s += `<path d="${ISLAND}" fill="none" stroke="#7fd8f7" stroke-width="46" stroke-linejoin="round" opacity=".75"/>
+  <path d="${ISLAND}" fill="none" stroke="#c8f0ff" stroke-width="24" stroke-linejoin="round" opacity=".8" class="foam"/>
+  <path d="${ISLAND}" fill="#f6dfa6" stroke="#f6dfa6" stroke-width="16" stroke-linejoin="round"/>
+  <path d="${ISLAND}" fill="url(#grassP2)"/>`;
+  /* kumsal ve tepeler */
+  s += `<path d="M120 960 Q200 878 320 912 Q300 958 200 975 Q150 975 120 960Z" fill="#f6dfa6"/><ellipse cx="120" cy="806" rx="30" ry="16" fill="#f6dfa6"/>`;
+  s += `<path d="M150 150 Q230 96 320 160 Q340 240 300 280 Q230 300 170 270 Q120 220 150 150Z" fill="#86c75c"/><path d="M180 170 Q230 132 290 178 Q300 230 262 252 Q214 262 186 236 Q164 206 180 170Z" fill="#7cbc54"/>`;
+  s += `<path d="M60 330 Q120 300 210 340 Q220 420 170 450 Q100 455 62 420Z" fill="#86c75c"/>`;
+  s += `<path d="${TRAIL2}" fill="none" stroke="#e7cf98" stroke-width="10" stroke-linecap="round"/><path d="${TRAIL2}" fill="none" stroke="#f7e8c2" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 9"/>`;
+  /* köy evleri */
+  s += house(286, 520, 1, "#2b7fd4", true) + house(318, 552, .9, "#ff9f1c") + house(116, 548, .95, "#2fbf5b") + house(96, 590, .85) + house(300, 600, .9, "#2b7fd4") + house(330, 470, .85) + house(110, 500, .8, "#ff9f1c", true);
+  s += [bougain(300, 528), bougain(126, 556, .9), bougain(312, 606, .8), bougain(108, 596, .8)].join("");
+  /* ağaçlar, kayalar, keçiler */
+  s += [pine(80, 300), pine(334, 330, 1.1), pine(350, 420), pine(70, 470, .9), pine(330, 790), pine(80, 660), pine(350, 880, .9)].join("");
+  s += [olive(236, 690, .9), olive(344, 690), olive(356, 740, .9), olive(250, 760, .85), olive(330, 640, .9), olive(236, 640, .8)].join("");
+  s += [cypress(186, 300), cypress(270, 300, .9), cypress(300, 290, .8), cypress(214, 470, .8), cypress(366, 520, .9), cypress(66, 380, .8)].join("");
+  s += [rock(170, 140, 1.4), rock(310, 140, 1.2), rock(340, 200, 1), rock(86, 250, 1.3), rock(70, 880, 1.2), rock(356, 860, 1.3)].join("");
+  s += goat(286, 262) + goat(300, 272, .9, "#c9a27a") + goat(96, 268, .9) + goat(342, 360, .85, "#8a6a4a");
+  s += [olive(96, 650, .9), olive(120, 700, .8), tree(76, 560, .8), bush(100, 630, 1, "#ffc83d"), bush(250, 820, .9), bush(330, 740, .9, "#c084fc"), house(84, 700, .75, "#2b7fd4"), goat(126, 662, .8)].join("");
+  s += palm(170, 940, 40, -8, .9) + palm(300, 920, 36, 8, .85);
+  /* deniz */
+  s += islet(36, 180, 1.2) + islet(370, 680, 1) + islet(28, 590, .8);
+  s += dolphin(372, 304, .8, 0) + dolphin(352, 980, .9, 1.4) + dolphin(372, 120, .8, 2.2);
+  s += boat(110, 975, .95, "#1d8fe1", true, "bob") + boat(360, 330, .8, "#ff6b6b", true, "bob bob2") + boat(40, 760, .8, "#ffc83d", true, "bob bob2");
+  s += compass(52, 52) + gull(140, 90, 1, 0) + gull(158, 80, .8, .6) + gull(300, 70, .8, 1.1) + gull(30, 480, .8, 1.8) + gull(380, 600, .7, .4);
+  return s;
+}
+MAPS.push({ base: () => map2Base() });
+
+/* =====================================================================
    MAVİ KOY — oyun ekranı (Telegram Mini App)
    Bütün hesaplar sunucuda tekrar yapılır; burası gösterir ve hamleleri gönderir.
    ===================================================================== */
-const CLIENT_VERSION = "2";
+const CLIENT_VERSION = "3";
 const CONFIG = {
   API_URL: "https://mavi-koy.mustafaaunver.workers.dev",   // Cloudflare Worker adresin
   BOT_USERNAME: "", CHANNEL_URL: "",                       // sunucudan otomatik gelir
@@ -810,7 +1332,7 @@ const EMO = {
   E: ["⚡", "🔋", "🌩️", "☀️"], C: ["🪙", "💵", "💰", "🏺"], D: ["💎", "💎", "💎"], X: ["🎁", "🧳"],
 };
 const WHO_E = { nine: "👵", kaptan: "👨‍✈️", hasan: "🧔", elif: "👩‍🏫", can: "🧑‍🎨", deniz: "👧", mehmet: "👨‍🍳", zehra: "👩‍🌾", selin: "🏄‍♀️", ali: "👴" };
-const AREA_E = { cafe: "☕", pier: "⚓", bakery: "🥖", garden: "🌷", harbor: "⛵", light: "🗼" };
+const AREA_E = { cafe: "☕", pier: "⚓", bakery: "🥖", garden: "🌷", harbor: "⛵", light: "🗼", beach: "🏝", turtle: "🐢", olive: "🫒", square: "🌳", mills: "🌬", castle: "🏰" };
 const AREA_POS = { cafe: [22, 52], pier: [50, 80], bakery: [40, 30], garden: [66, 40], harbor: [80, 72], light: [88, 20] };
 const emo = code => { const p = parse(code); return p && EMO[p.ch] ? EMO[p.ch][p.lv - 1] || "❓" : ""; };
 
@@ -840,7 +1362,7 @@ tr: {
   dqT: "🎯 GÜNÜN GÖREVLERİ", dqReset: "{t} sonra yenilenir", dq_merge: "{g} kez birleştir", dq_tap: "{g} eşya üret", dq_ord: "{g} sipariş teslim et", dq_sell: "{g} eşya sat", dq_task: "Koyda 1 görev yap", dq_chest: "1 hediye kutusu aç",
   dqBonus: "Hepsini bitir", dqBonusR: "+5 💎 ve 🎁", claim: "AL", chT: "📢 Kanala katıl", chD: "+10 💎 · yenilikler ve etkinlikler", chJoin: "Katıl", chCheck: "Kontrol et",
   lvlT: "Seviye {l}! 🎉", lvlNew: "Hediye kutuna geldi: {x}", areaDoneT: "{n} yenilendi! ✨", continue: "Devam",
-  coveTitle: "Mavi Koy", doIt: "Yap", allDone: "Koyun her köşesi yenilendi! 🎉 Yeni bölgeler yakında geliyor 🏗", areaOf: "{d}/{n} görev",
+  coveTitle: "Mavi Koy", doIt: "Yap", allDone: "Martı Adası da yenilendi! 🎉 Yeni haritalar yakında geliyor 🗺", areaOf: "{d}/{n} görev",
   a_cafe: "Nine'nin Kafesi", a_pier: "İskele", a_bakery: "Fırın", a_garden: "Çiçek Bahçesi", a_harbor: "Balıkçı Barınağı", a_light: "Deniz Feneri",
   t_cafe: ["Enkazı temizle", "Masaları onar", "Pencereleri tak", "Duvarları boya", "Kafeyi aç"],
   t_pier: ["Kırık tahtaları sök", "Yeni tahtalar çak", "Korkulukları onar", "Fenerleri as", "Bankları koy", "Tekneyi bağla"],
@@ -869,6 +1391,31 @@ tr: {
   teamInvite: "📤 Takıma davet et", teamInviteText: "Mavi Koy'da takımıma katıl! 🛡 Takım: {name} · Kod: {code}", teamWeek: "Bu hafta {s} XP", teamMembers: "ÜYELER · {n}/{m}", joinTeamQ: "{code} kodlu takıma katılmak ister misin?",
   setTitle: "Ayarlar", sound: "🔊 Ses efektleri", haptic: "📳 Titreşim", lang: "🌐 Dil", howTo: "❓ Nasıl oynanır?", channel: "📢 Duyuru kanalı", version: "Sürüm {v}", offlineNote: "⚠️ Sunucuya bağlanılamıyor, internetini kontrol et.",
   howT: "Nasıl oynanır?", howP: "• ⚡ işaretli üreteçlere dokun: eşya çıkar (1 enerji).\n• Aynı iki eşyayı üst üste sürükle: bir üst seviyesi olur.\n• Yukarıdaki siparişleri hazırla ve teslim et: 🪙 altın, 🧱 tuğla ve XP kazan.\n• Tuğlalarla koyu yenile: kafe, iskele, fırın, bahçe, barınak, fener.\n• Çizgili (paketli) eşyaların üstüne aynısını bırakırsan açılır.\n• Yer kalmazsa eşya sat ya da 📦 depoya koy.\n• Enerji zamanla dolar; dolunca bot haber verir.", ok: "Tamam",
+  a_beach: "Plaj Kulübesi", a_turtle: "Kaplumbağa Koyu", a_olive: "Zeytinyağı Değirmeni", a_square: "Köy Meydanı", a_mills: "Yel Değirmenleri", a_castle: "Eski Kale",
+  t_beach: ["Kumsalı temizle", "Kulübeyi onar", "Hamağı as", "Şemsiyeleri dik", "Sörf tahtalarını diz", "Meyve suyu tezgâhını kur", "Plajı aç"],
+  t_turtle: ["Çöpleri topla", "Yuvaları çitle", "Tabelaları dik", "Tahta yolu döşe", "Gözetleme kulesini kur", "Bilgi kulübesini aç", "Yavruları denize uğurla"],
+  t_olive: ["Ağaçları buda", "Taş değirmeni onar", "Çatıyı yenile", "Küpleri diz", "Presi kur", "Tabelayı as", "İlk yağı sık"],
+  t_square: ["Meydanı süpür", "Çeşmeyi onar", "Çınarı canlandır", "Kahvehaneyi aç", "Bankları koy", "Fenerleri as", "Şenliği başlat"],
+  t_mills: ["Patikayı aç", "1. değirmeni onar", "Kanatlarını tak", "2. değirmeni onar", "Yelkenlerini ger", "3. değirmeni kur", "Değirmenleri döndür"],
+  t_castle: ["Molozları kaldır", "Surları ör", "Kapıyı tak", "Kuleleri yükselt", "Mazgalları yap", "Bayrağı dik", "Kale şenliği"],
+  in_beach: "Sörfçü Selin: \"Fırtına plajı darmadağın etmiş! Kulübeyi kurarsak adaya ilk misafirler gelir.\"",
+  in_turtle: "Küçük Deniz: \"Kaplumbağalar yumurtlamaya geliyor ama kumsal çöp dolu! Yuvaları koruyalım mı?\"",
+  in_olive: "Ali Dede: \"Dedemden kalma değirmen… Yeniden dönerse adanın zeytinyağı herkese yeter!\"",
+  in_square: "Öğretmen Elif: \"Bu çınarın altında herkes buluşurdu. Meydanı yeniden şenlendirelim!\"",
+  in_mills: "Ressam Can: \"Değirmenler dönerken bu tepeyi resmetmek istiyorum. Yardım eder misin?\"",
+  in_castle: "Nine: \"Gençliğimde bu kalede şenlikler olurdu evladım. Haydi son bir gayret!\"",
+  s_beach: "Selin: \"Plaj açıldı! Dalgalar harika, sörf zamanı 🏄‍♀️\"", s_turtle: "Deniz: \"Yavrular denize ulaştı! Bu koy artık onların yuvası 🐢\"",
+  s_olive: "Ali Dede: \"İlk yağ altın gibi aktı! Ellerine sağlık 🫒\"", s_square: "Elif: \"Meydan yine cıvıl cıvıl! Çaylar benden ☕\"",
+  s_mills: "Can: \"Üç değirmen birden dönüyor! Tablom hazır 🎨\"", s_castle: "Nine: \"Kale yeniden ayakta! Martı Adası eskisinden de güzel 🏰\"",
+  ch_0: "Mavi Koy", ch_1: "Martı Adası", chDone: "{n} tamamlandı ✓", chGo_1: "Martı Adası'na git ⛵",
+  newMapT: "Yeni harita açıldı! 🏝", newMapP: "Fenerin ışığı denizin ortasında unutulmuş bir adayı gösterdi: Martı Adası! Fırtına orayı da yıkmış. Teknene atla, adayı yeniden canlandır.", newMapBtn: "Adaya git ⛵",
+  mapNext: "Sıradaki: {x}", mapLock: "🔒 Önce {n} bitmeli", mapArea: "{k}. bölge", mapNow: "Şimdi", mapGoal: "Bitince", mapReward: "Bölge ödülü:", mapDone: "Yenilendi ✓",
+  in_cafe: "Nine: \"Fırtına kafemizi yıktı… Siparişleri hazırla, tuğla topla, birlikte kuralım!\"",
+  in_pier: "Kaptan Rıza: \"Fırtına iskelemi paramparça etti. Tekneler yanaşamıyor, yardım et!\"",
+  in_bakery: "Fırıncı Mehmet: \"Fırınım soğudu… Koyda sabahları ekmek kokmuyor artık.\"",
+  in_garden: "Çiçekçi Zehra: \"Çiçeklerim kurudu, çeşme sustu. Bahçeyi yeniden yeşertelim mi?\"",
+  in_harbor: "Balıkçı Hasan: \"Kayıklar ters döndü, ağlar dolaştı. Barınağı birlikte toparlayalım!\"",
+  in_light: "Ali Dede: \"Fener sönük kalırsa gemiler yolunu bulamaz. Son bir gayret!\"",
   updT: "Güncelleme", updClient: "Oyunun yeni sürümü çıktı. Yüklemek için dokun.", updServer: "Oyun şu an güncelleniyor. Birkaç dakika sonra tekrar aç.", updBtn: "Yenile",
   tut0: "İki buğdayı birleştir: birini diğerinin üstüne sürükle 👆", tut1: "Nine'nin siparişi hazır! Teslim et 👆", tut2: "Oltaya 🎣 dokun, deniz ürünü çıkar",
   tut3: "Aynı eşyaları birleştir ve Balıkçı Hasan'ın siparişini hazırla", tut4: "Tuğlaların var! KOY'a git ve kafeyi tamir et", tut5: "Görevi yapmak için Yap'a bas",
@@ -908,7 +1455,7 @@ en: {
   dqT: "🎯 DAILY QUESTS", dqReset: "Resets in {t}", dq_merge: "Merge {g} times", dq_tap: "Produce {g} items", dq_ord: "Deliver {g} orders", dq_sell: "Sell {g} items", dq_task: "Do 1 task in the cove", dq_chest: "Open 1 gift box",
   dqBonus: "Finish them all", dqBonusR: "+5 💎 and 🎁", claim: "CLAIM", chT: "📢 Join the channel", chD: "+10 💎 · news and events", chJoin: "Join", chCheck: "Check",
   lvlT: "Level {l}! 🎉", lvlNew: "Added to your gifts: {x}", areaDoneT: "{n} rebuilt! ✨", continue: "Continue",
-  coveTitle: "Blue Cove", doIt: "Do it", allDone: "Every corner of the cove is rebuilt! 🎉 New areas are coming soon 🏗", areaOf: "{d}/{n} tasks",
+  coveTitle: "Blue Cove", doIt: "Do it", allDone: "Gull Island is rebuilt too! 🎉 New maps are coming soon 🗺", areaOf: "{d}/{n} tasks",
   a_cafe: "Granny's Café", a_pier: "The Pier", a_bakery: "The Bakery", a_garden: "Flower Garden", a_harbor: "Fishing Harbor", a_light: "The Lighthouse",
   t_cafe: ["Clear the rubble", "Fix the tables", "Fit the windows", "Paint the walls", "Open the café"],
   t_pier: ["Remove broken planks", "Nail new planks", "Fix the railings", "Hang the lanterns", "Place the benches", "Moor the boat"],
@@ -937,6 +1484,31 @@ en: {
   teamInvite: "📤 Invite to team", teamInviteText: "Join my team in Blue Cove! 🛡 Team: {name} · Code: {code}", teamWeek: "{s} XP this week", teamMembers: "MEMBERS · {n}/{m}", joinTeamQ: "Join the team with code {code}?",
   setTitle: "Settings", sound: "🔊 Sound effects", haptic: "📳 Vibration", lang: "🌐 Language", howTo: "❓ How to play", channel: "📢 News channel", version: "Version {v}", offlineNote: "⚠️ Can't reach the server, check your connection.",
   howT: "How to play", howP: "• Tap ⚡ producers to make items (1 energy).\n• Drag two identical items together to get the next level.\n• Prepare the orders on top and deliver them: earn 🪙 gold, 🧱 bricks and XP.\n• Use bricks to rebuild the cove: café, pier, bakery, garden, harbor, lighthouse.\n• Drop a matching item on a striped (wrapped) item to unwrap it.\n• Out of space? Sell items or use 📦 storage.\n• Energy refills over time; the bot tells you when it's full.", ok: "OK",
+  a_beach: "Beach Hut", a_turtle: "Turtle Cove", a_olive: "Olive Oil Mill", a_square: "Village Square", a_mills: "Windmills", a_castle: "Old Castle",
+  t_beach: ["Clean the beach", "Fix the hut", "Hang the hammock", "Set up umbrellas", "Line up surfboards", "Build the juice stand", "Open the beach"],
+  t_turtle: ["Pick up trash", "Fence the nests", "Put up signs", "Lay the boardwalk", "Build the lookout", "Open the info hut", "Send the hatchlings to sea"],
+  t_olive: ["Prune the trees", "Fix the millstone", "Redo the roof", "Line up the jars", "Build the press", "Hang the sign", "Press the first oil"],
+  t_square: ["Sweep the square", "Fix the fountain", "Revive the plane tree", "Open the tea house", "Place benches", "Hang lanterns", "Start the festival"],
+  t_mills: ["Clear the path", "Fix mill #1", "Attach its blades", "Fix mill #2", "Rig its sails", "Build mill #3", "Set them spinning"],
+  t_castle: ["Clear the rubble", "Rebuild the walls", "Fit the gate", "Raise the towers", "Add battlements", "Raise the flag", "Castle festival"],
+  in_beach: "Surfer Selin: \"The storm wrecked the beach! If we rebuild the hut, the first visitors will come.\"",
+  in_turtle: "Little Deniz: \"Turtles come here to nest but the beach is full of trash! Let's protect the nests?\"",
+  in_olive: "Grandpa Ali: \"My grandpa's old mill… If it turns again, there's olive oil for everyone!\"",
+  in_square: "Teacher Elif: \"Everyone used to meet under this plane tree. Let's bring the square back to life!\"",
+  in_mills: "Painter Can: \"I want to paint this hill with the windmills turning. Will you help?\"",
+  in_castle: "Granny: \"When I was young there were festivals at this castle. One last push, dear!\"",
+  s_beach: "Selin: \"The beach is open! Great waves — surf's up 🏄‍♀️\"", s_turtle: "Deniz: \"The hatchlings made it to the sea! This cove is their home now 🐢\"",
+  s_olive: "Grandpa Ali: \"The first oil flowed like gold! Well done 🫒\"", s_square: "Elif: \"The square is buzzing again! Tea's on me ☕\"",
+  s_mills: "Can: \"All three mills are turning! My painting is ready 🎨\"", s_castle: "Granny: \"The castle stands again! Gull Island is lovelier than ever 🏰\"",
+  ch_0: "Blue Cove", ch_1: "Gull Island", chDone: "{n} complete ✓", chGo_1: "Sail to Gull Island ⛵",
+  newMapT: "New map unlocked! 🏝", newMapP: "The lighthouse beam revealed a forgotten island out at sea: Gull Island! The storm hit it too. Hop on your boat and bring the island back to life.", newMapBtn: "Sail to the island ⛵",
+  mapNext: "Next: {x}", mapLock: "🔒 Finish {n} first", mapArea: "Area {k}", mapNow: "Now", mapGoal: "When done", mapReward: "Area reward:", mapDone: "Rebuilt ✓",
+  in_cafe: "Granny: \"The storm wrecked our café… Fill orders, collect bricks and let's rebuild it together!\"",
+  in_pier: "Captain Riza: \"The storm smashed my pier. Boats can't dock — help me out!\"",
+  in_bakery: "Baker Mehmet: \"My oven went cold… The cove doesn't smell of fresh bread anymore.\"",
+  in_garden: "Florist Zehra: \"My flowers dried up and the fountain went silent. Shall we make it bloom again?\"",
+  in_harbor: "Fisher Hasan: \"Boats flipped, nets tangled. Let's fix up the harbor together!\"",
+  in_light: "Grandpa Ali: \"If the lighthouse stays dark, ships can't find their way. One last push!\"",
   updT: "Update", updClient: "A new version of the game is out. Tap to load it.", updServer: "The game is being updated. Please open it again in a few minutes.", updBtn: "Reload",
   tut0: "Merge the two wheats: drag one onto the other 👆", tut1: "Granny's order is ready! Deliver it 👆", tut2: "Tap the fishing rod 🎣 to get seafood",
   tut3: "Merge identical items and prepare Fisher Hasan's order", tut4: "You have bricks! Go to the COVE and fix the café", tut5: "Tap Do it to complete the task",
@@ -1076,7 +1648,7 @@ async function api(path, body) {
   const r = await fetch(CONFIG.API_URL.replace(/\/$/, "") + path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(Object.assign({ initData: tg.initData, cv: +CLIENT_VERSION }, body || {})) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) { const e = new Error(j.error || "HTTP " + r.status); e.status = r.status; if (r.status === 426) needUpdate("client"); throw e; }
-  if ((path === "/api/state" || path === "/api/sync") && (j.sv | 0) < 2) { needUpdate("server"); const e = new Error("oldServer"); e.status = 503; throw e; }
+  if ((path === "/api/state" || path === "/api/sync") && (j.sv | 0) < 3) { needUpdate("server"); const e = new Error("oldServer"); e.status = 503; throw e; }
   return j;
 }
 /* Sürüm kontrolü: GitHub'daki oyun ekranı daha yeniyse bir kez yenilenir (Telegram bilgisi adreste kalır) */
@@ -1189,8 +1761,8 @@ function copyText(s) { try { navigator.clipboard.writeText(s).then(() => toast(t
 
 /* ---------------- modal ---------------- */
 let modalOnClose = null;
-function modal(html, onClose) {
-  $("mbox").innerHTML = html; $("modal").classList.add("on"); modalOnClose = onClose || null;
+function modal(html, onClose, cls) {
+  $("mbox").innerHTML = html; $("modal").className = "modal on" + (cls ? " " + cls : ""); modalOnClose = onClose || null;
   $("mbox").querySelectorAll("[data-close]").forEach(b => (b.onclick = () => closeModal()));
   updateBackButton();
 }
@@ -1563,35 +2135,117 @@ function showLevelUps(list) {
 /* =====================================================================
    KOY
    ===================================================================== */
+const MAP_PLATE = { cafe: [146, 936], pier: [50, 818], bakery: [304, 788], garden: [226, 630], harbor: [246, 500], light: [240, 222],
+  beach: [236, 952], turtle: [176, 826], olive: [292, 718], square: [198, 598], mills: [146, 414], castle: [226, 244] };
+const MAP_PIN = { cafe: [140, 826], pier: [72, 762], bakery: [290, 662], garden: [290, 548], harbor: [200, 428], light: [240, 40],
+  beach: [240, 846], turtle: [166, 768], olive: [288, 622], square: [186, 488], mills: [146, 322], castle: [226, 122] };
+let mapKey = "", mapCh = null;
+const chapterOf = k => { let c = 0; CHAPTERS.forEach((f, i) => { if (k >= f) c = i; }); return c; };
 function renderCove() {
-  $("brV").textContent = fmt(S.br); $("coV2").textContent = fmt(S.coins);
-  $("cove").innerHTML = `<div class="sun"></div><div class="hill"></div><div class="wave"></div>` + AREAS.map((A, k) => {
-    const [x, y] = AREA_POS[A.id], st = k < S.ar ? "done" : k === S.ar ? "cur" : "";
-    return `<div class="spot ${st}" style="left:${x}%;top:${y}%"><b>${AREA_E[A.id]}</b>${k > S.ar ? "<i>🔒</i>" : k === S.ar ? "<i>🚧</i>" : "<i>✨</i>"}<small>${esc(t("a_" + A.id))}</small></div>`;
-  }).join("");
-  const A = AREAS[S.ar], card = $("areaCard");
-  if (!A) { card.innerHTML = `<div style="text-align:center"><div class="big" style="font-size:54px">🗼✨</div><p class="note" style="font-size:14px">${t("allDone")}</p></div>`; return; }
-  const names = t("t_" + A.id);
-  let h = `<h3>${AREA_E[A.id]} ${esc(t("a_" + A.id)).toUpperCase()}<span class="r">${t("areaOf", { d: S.tk, n: A.tasks.length })}</span></h3>`;
-  if (S.ar === 0 && S.tk === 0) h += `<p class="note" style="margin-bottom:10px">${esc(t("intro_cafe"))}</p>`;
-  A.tasks.forEach((c, k) => {
-    const done = k < S.tk, cur = k === S.tk, cc = taskCoins(S.ar, c);
-    h += `<div class="task ${done ? "done" : cur ? "cur" : ""}"><div class="ck">${done ? "✓" : k + 1}</div><div class="m">${esc(names[k])}</div>
-      ${cur ? `<button class="btn ${S.br >= c && S.coins >= cc ? "btn-green" : "btn-gray"} btn-sm" id="doTask" style="flex:0 0 auto">${t("doIt")} · 🧱${c}${cc ? " 🪙" + fmt(cc) : ""}</button>` : done ? "" : `<span class="tag">🧱${c}</span>`}</div>`;
+  $("brV").textContent = fmt(S.br);
+  const curCh = chapterOf(S.ar), ch = mapCh == null ? curCh : Math.min(mapCh, curCh);
+  const key = ch + ":" + S.ar + ":" + S.tk;
+  if (key !== mapKey) { $("mapSvg").innerHTML = coveMapSVG(ch, S.ar, S.tk); mapKey = key; }
+  /* haritalar arası geçiş (2. harita açılınca) */
+  const tabs = $("mapTabs");
+  tabs.classList.toggle("hidden", curCh < 1);
+  if (curCh >= 1) tabs.innerHTML = CHAPTERS.slice(0, curCh + 1).map((f, i) => `<button data-ch="${i}" class="${i === ch ? "on" : ""}">${i < curCh ? "✓ " : ""}${esc(t("ch_" + i))}</button>`).join("");
+  /* tabelalar, kilitler, iğne */
+  let ui = "";
+  AREAS.forEach((A, k) => {
+    if (chapterOf(k) !== ch) return;
+    const id = A.id, name = esc(t("a_" + id));
+    if (k < S.ar) { const [x, y] = MAP_PLATE[id]; ui += `<button class="plate done" data-k="${k}" style="left:${x / 4}%;top:${y / 10}%"><span class="ok">✓</span>${name}</button>`; }
+    else if (k === S.ar) {
+      const [x, y] = MAP_PLATE[id], [px, py] = MAP_PIN[id];
+      ui += `<button class="plate cur" data-k="${k}" style="left:${x / 4}%;top:${y / 10}%"><span>${name}</span><span class="pb"><i style="width:${Math.round(S.tk / A.tasks.length * 100)}%"></i></span><small>${t("areaOf", { d: S.tk, n: A.tasks.length })}</small></button>`;
+      ui += `<div class="mpin" style="left:${px / 4}%;top:${py / 10}%">🔨</div>`;
+    } else { const [x, y] = MAP_FOG[id]; ui += `<button class="lockb" data-k="${k}" style="left:${x / 4}%;top:${y / 10}%"><b>🔒</b><span>${name}</span></button>`; }
   });
-  card.innerHTML = h;
-  const b = $("doTask"); if (b) b.onclick = doTask;
+  $("mapUi").innerHTML = ui;
+  /* alttaki kart */
+  const A = AREAS[S.ar], card = $("areaCard");
+  card.onclick = null;
+  if (ch < curCh && A) { card.className = "map-card all"; card.innerHTML = `<div>${esc(t("chDone", { n: t("ch_" + ch) }))}</div><button class="btn btn-green go" id="chGo">${esc(t("chGo_" + curCh))}</button>`; $("chGo").onclick = () => showChapter(curCh); return; }
+  if (!A) { card.className = "map-card all"; card.innerHTML = `${t("allDone")}`; return; }
+  card.className = "map-card";
+  const c = A.tasks[S.tk], cc = taskCoins(S.ar, c), can = S.br >= c && S.coins >= cc;
+  card.innerHTML = `<div class="th">${buildingSVG(A.id, A.tasks.length)}</div>
+    <div class="mid"><div class="nm">${esc(t("a_" + A.id))}<span>${S.tk}/${A.tasks.length}</span></div><div class="pb"><i style="width:${Math.round(S.tk / A.tasks.length * 100)}%"></i></div><div class="nx">${esc(t("mapNext", { x: t("t_" + A.id)[S.tk] }))}</div></div>
+    <button class="btn ${can ? "btn-green" : "btn-gray"} go" id="doTask">${t("doIt")}<small>🧱${c}${cc ? " · 🪙" + fmt(cc) : ""}</small></button>`;
+  $("doTask").onclick = e => { e.stopPropagation(); doTask(); };
+  card.onclick = () => openArea(S.ar);
 }
+function showChapter(c, focus = true) {
+  mapCh = c; sfx("click"); renderCove();
+  const cur = chapterOf(S.ar);
+  requestAnimationFrame(() => { if (c === cur) focusArea(S.ar, false); else { const sc = $("mapScroll"); sc.scrollTo({ top: sc.scrollHeight }); } });
+}
+$("mapTabs").addEventListener("click", e => { const b = e.target.closest("button[data-ch]"); if (b) showChapter(+b.dataset.ch); });
+/* yeni harita penceresi: bir kez (veya bölüm bitince) */
+function newMapIntro(c) {
+  PREFS.mapSeen = Math.max(PREFS.mapSeen || 0, c); savePrefs();
+  modal(`<div class="sh-done">${buildingSVG(AREAS[CHAPTERS[c]].id, 0)}</div><h2>${t("newMapT")}</h2><p>${esc(t("newMapP"))}</p><button class="btn btn-green" id="nmGo">${t("newMapBtn")}</button>`);
+  sfx("level");
+  $("nmGo").onclick = () => {
+    closeModal(); if (current !== "cove") go("cove"); mapCh = c; renderCove();
+    const svg = document.querySelector("#mapSvg svg");
+    if (svg) { svg.insertAdjacentHTML("beforeend", fogMarkup(CHAPTERS[c])); const f = svg.lastElementChild; requestAnimationFrame(() => requestAnimationFrame(() => f.classList.add("clear"))); setTimeout(() => f.remove(), 1300); }
+    requestAnimationFrame(() => focusArea(S.ar, false));
+  };
+}
+function focusArea(k, smooth) {
+  const A = AREAS[Math.min(k, AREAS.length - 1)], sc = $("mapScroll"), m = $("coveMap"); if (!A || !sc || !m.clientHeight) return;
+  const y = (MAP_POS[A.id][1] - 40) / MAP_H * m.clientHeight;
+  const cr = $("areaCard").getBoundingClientRect(), sr = sc.getBoundingClientRect(), visible = cr.height ? cr.top - sr.top : sc.clientHeight;
+  sc.scrollTo({ top: Math.max(0, y - visible * 0.52), behavior: smooth ? "smooth" : "auto" });
+}
+function openArea(k) {
+  const A = AREAS[k]; if (!A) return;
+  if (k > S.ar) { toast(t("mapLock", { n: t("a_" + AREAS[k - 1].id) })); haptic("warning"); return; }
+  const id = A.id, len = A.tasks.length, n = k < S.ar ? len : S.tk, names = t("t_" + id);
+  let h = `<div class="sh-art"><button class="sh-x" data-close>✕</button>`;
+  h += k < S.ar ? `<div>${buildingSVG(id, len)}<small>${t("mapDone")}</small></div>`
+    : `<div>${buildingSVG(id, n)}<small>${t("mapNow")}</small></div><div class="arr">➜</div><div>${buildingSVG(id, len)}<small>${t("mapGoal")}</small></div>`;
+  h += `</div><div class="sh-body"><h2>${esc(t("a_" + id))}<span>${t("areaOf", { d: n, n: len })}</span></h2>`;
+  h += `<div class="story">${esc(t(k < S.ar ? "s_" + id : "in_" + id))}</div><div class="pb"><i style="width:${Math.round(n / len * 100)}%"></i></div>`;
+  A.tasks.forEach((c, i) => {
+    const done = i < n, cur = k === S.ar && i === n, cc = taskCoins(k, c);
+    h += `<div class="task ${done ? "done" : cur ? "cur" : ""}"><div class="ck">${done ? "✓" : i + 1}</div><div class="m">${esc(names[i])}</div>
+      ${cur ? `<button class="btn ${S.br >= c && S.coins >= cc ? "btn-green" : "btn-gray"} btn-sm" id="shTask" style="flex:0 0 auto">${t("doIt")} · 🧱${c}${cc ? " 🪙" + fmt(cc) : ""}</button>` : done ? "" : `<span class="tag">🧱${c}${cc ? " 🪙" + fmt(cc) : ""}</span>`}</div>`;
+  });
+  if (k === S.ar) h += `<div class="sh-rw">${t("mapReward")} <span class="chip">💎 +${A.gem}</span>${A.items.map(x => `<span class="chip">${emo(x)}</span>`).join("")}</div>`;
+  h += `</div>`;
+  modal(h, null, "sheet");
+  const b = $("shTask"); if (b) b.onclick = () => { if (doTask()) { if (AREAS[S.ar] && S.ar === k) openArea(k); else closeModal(); } };
+}
+$("coveMap").addEventListener("click", e => {
+  const el = e.target.closest("[data-k],[data-area],[data-fog]"); if (!el) return;
+  const k = +(el.dataset.k ?? el.dataset.area ?? el.dataset.fog); haptic("light"); openArea(k);
+});
 function doTask() {
-  const A = AREAS[S.ar], res = act({ type: "task" }); if (!res.ok) return;
+  const A = AREAS[S.ar], res = act({ type: "task" }); if (!res.ok) return false;
   sfx("build"); haptic("success");
-  const spot = document.querySelectorAll("#cove .spot")[res.area]; if (spot) sparks(spot.getBoundingClientRect(), null, 18);
-  renderAll(); tutCheck();
-  if (res.areaDone) setTimeout(() => {
-    modal(`<div class="big">${AREA_E[res.areaDone]}✨</div><h2>${t("areaDoneT", { n: t("a_" + res.areaDone) })}</h2><p>${esc(t("s_" + res.areaDone))}</p>
-      <div class="chips"><span class="chip">💎 +${A.gem}</span>${A.items.map(x => `<span class="chip">${emo(x)}</span>`).join("")}</div><button class="btn btn-green" data-close>${t("continue")}</button>`);
-    sfx("level");
-  }, 700);
+  if (res.areaDone && CHAPTERS.includes(res.area + 1)) mapCh = chapterOf(res.area);   // yeni haritaya "Adaya git" ile geçilir
+  const nextFog = res.areaDone ? res.area + 1 : -1;
+  renderAll();
+  const g = document.querySelector(`#mapSvg [data-area="${res.area}"] .ab`);
+  if (g) { g.classList.remove("pop"); void g.getBBox(); g.classList.add("pop"); if (current === "cove") sparks(g.getBoundingClientRect(), null, 22); }
+  if (res.areaDone) {
+    /* bir sonraki bölgenin bulutları dağılır */
+    const newCh = CHAPTERS.indexOf(nextFog);
+    if (nextFog < AREAS.length && newCh < 0) {
+      const svg = document.querySelector("#mapSvg svg");
+      if (svg) { svg.insertAdjacentHTML("beforeend", fogMarkup(nextFog)); const f = svg.lastElementChild; requestAnimationFrame(() => requestAnimationFrame(() => f.classList.add("clear"))); setTimeout(() => f.remove(), 1300); }
+    }
+    setTimeout(() => {
+      modal(`<div class="sh-done">${buildingSVG(res.areaDone, A.tasks.length)}</div><h2>${t("areaDoneT", { n: t("a_" + res.areaDone) })}</h2><p>${esc(t("s_" + res.areaDone))}</p>
+        <div class="chips"><span class="chip">💎 +${A.gem}</span>${A.items.map(x => `<span class="chip">${emo(x)}</span>`).join("")}</div><button class="btn btn-green" data-close>${t("continue")}</button>`, () => { if (newCh > 0) setTimeout(() => newMapIntro(newCh), 250); else if (current === "cove") focusArea(S.ar, true); });
+      sfx("level");
+    }, 900);
+  }
+  tutCheck();
+  return true;
 }
 
 /* =====================================================================
@@ -1745,7 +2399,7 @@ function renderTut() {
   const tg2 = tutTarget(step);
   if (current === "board" || step >= 4) {
     tutBar = document.createElement("div"); tutBar.className = "hintbar"; tutBar.textContent = t("tut" + step);
-    const ob = $("boardWrap").getBoundingClientRect(); tutBar.style.position = "fixed"; tutBar.style.top = (step >= 4 || current !== "board" ? window.innerHeight - 150 : ob.bottom - 4) + "px";
+    const ob = $("boardWrap").getBoundingClientRect(); tutBar.style.position = "fixed"; tutBar.style.top = (step === 5 && current === "cove" ? $("areaCard").getBoundingClientRect().top - 58 : step >= 4 || current !== "board" ? window.innerHeight - 150 : ob.bottom - 4) + "px";
     document.body.appendChild(tutBar);
   }
   if (!tg2 || !tg2.el) return;
@@ -1782,6 +2436,7 @@ function go(name) {
   const sc = $("sc-" + name); if (sc && name !== "board") sc.scrollTop = 0;
   sel = -1; hintItem = null;
   render();
+  if (name === "cove") { mapCh = null; renderCove(); requestAnimationFrame(() => focusArea(S.ar, false)); const c = chapterOf(S.ar); if (c > 0 && (PREFS.mapSeen || 0) < c && AREAS[S.ar] && S.tk === 0 && S.ar === CHAPTERS[c]) setTimeout(() => newMapIntro(c), 350); else if (c > (PREFS.mapSeen || 0)) { PREFS.mapSeen = c; savePrefs(); } }
   if (name === "rank") renderRank();
   if (name === "friends") renderFriends();
   updateBackButton();
