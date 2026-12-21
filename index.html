@@ -353,6 +353,10 @@ body.short .map-card{bottom:calc(56px + var(--safe-b))}
 .map-svg .fw{animation:fw 2.2s ease-out infinite}
 @keyframes fw{0%{transform:scale(.2);opacity:0}20%{opacity:1}70%{transform:scale(1.15);opacity:.9}100%{transform:scale(1.3);opacity:0}}
 
+/* iOS: uzun basınca çıkan büyüteç (cam baloncuk), seçim ve menü kapalı */
+*{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+input,textarea{-webkit-user-select:text;user-select:text}
+
 </style>
 </head>
 <body>
@@ -1311,7 +1315,7 @@ MAPS.push({ base: () => map2Base() });
    MAVİ KOY — oyun ekranı (Telegram Mini App)
    Bütün hesaplar sunucuda tekrar yapılır; burası gösterir ve hamleleri gönderir.
    ===================================================================== */
-const CLIENT_VERSION = "3";
+const CLIENT_VERSION = "4";
 const CONFIG = {
   API_URL: "https://mavi-koy.mustafaaunver.workers.dev",   // Cloudflare Worker adresin
   BOT_USERNAME: "", CHANNEL_URL: "",                       // sunucudan otomatik gelir
@@ -2043,6 +2047,11 @@ function endPointer(e, cancel) {
 boardEl.addEventListener("pointerup", e => endPointer(e, false));
 boardEl.addEventListener("pointercancel", e => endPointer(e, true));
 boardEl.addEventListener("contextmenu", e => e.preventDefault());
+/* iOS: tahtada parmak basılı kalınca sistem büyüteci (cam baloncuk) çıkmasın; dokunmayı oyun yönetir */
+boardEl.addEventListener("touchstart", e => { if (e.cancelable) e.preventDefault(); }, { passive: false });
+const isField = n => { const el = n && (n.nodeType === 1 ? n : n.parentElement); return !!(el && el.closest("input,textarea")); };
+document.addEventListener("selectstart", e => { if (!isField(e.target)) e.preventDefault(); });
+document.addEventListener("contextmenu", e => { if (!isField(e.target)) e.preventDefault(); });
 function onTap(i) {
   const code = S.b[i]; hintItem = null;
   if (!code) { sel = -1; renderBoard(); renderInfo(); return; }
