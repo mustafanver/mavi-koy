@@ -357,6 +357,64 @@ body.short .map-card{bottom:calc(56px + var(--safe-b))}
 *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 input,textarea{-webkit-user-select:text;user-select:text}
 
+/* çizim eşyalar */
+svg.ia{display:block;overflow:visible}
+.it svg.ia{width:90%;height:90%;filter:drop-shadow(0 1px 0 rgba(255,255,255,.5))}
+#drag svg.ia{width:100%;height:100%}
+.fly svg.ia{width:calc(var(--cell)*.82);height:calc(var(--cell)*.82)}
+.ord .need span svg.ia{width:32px;height:32px}
+body.short .ord .need span svg.ia{width:28px;height:28px}
+.info .ie svg.ia{width:40px;height:40px}
+.pk .e svg.ia{width:46px;height:46px;margin:0 auto}
+.sto button svg.ia{width:80%;height:80%}
+.chain span svg.ia{width:34px;height:34px}
+.chip svg.ia{width:24px;height:24px;display:inline-block;vertical-align:-6px}
+.mbox p svg.ia,.mbox h2 svg.ia{width:1.6em;height:1.6em;display:inline-block;vertical-align:-.45em}
+svg.ci{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.22em}
+.pill .ic svg.ci{width:19px;height:19px;display:block}
+.map-hud svg.ci{width:18px;height:18px;vertical-align:-4px}
+.ord .rw svg.ci{width:13px;height:13px;vertical-align:-2px;margin-right:1px}
+.it svg.ia{width:98%;height:98%}
+.pill .ic svg.ci{width:24px;height:24px;margin:-3px -2px -3px -3px}
+.btn svg.ci{width:1.35em;height:1.35em;vertical-align:-.3em}
+.ord .who b svg.who{width:34px;height:34px;display:block;filter:drop-shadow(0 2px 3px rgba(0,40,80,.22))}
+body.short .ord .who b svg.who{width:30px;height:30px}
+
+/* etkinlik, acil sipariş, albüm */
+.cell.evt{background:linear-gradient(160deg,#fff0fb,#ffd9f1)!important;box-shadow:inset 0 0 0 2px #f39ad0}
+.ord.evc{width:62px;flex-direction:column;gap:1px;justify-content:center;background:linear-gradient(160deg,#fff,#ffe3f4);padding:2px 5px;border-color:#f39ad0}
+.ord.evc svg.ia{width:29px;height:29px}
+.ord.evc small{font-size:9.5px;font-weight:900;color:var(--ink);line-height:1.1;white-space:nowrap}
+.ord.evc .pb,.evr .pb{display:block;height:5px;border-radius:4px;background:rgba(20,58,92,.14);overflow:hidden;width:100%}
+.ord.evc .pb i,.evr .pb i{display:block;height:100%;background:linear-gradient(90deg,#ff709f,#ffb52e)}
+.ord.urg{background:linear-gradient(160deg,#fff,#ffe9d2);border-color:#ff8f1f}
+.ord.urg.ready{border-color:var(--green)}
+.ord.urg .who small{color:#c2410c;font-size:9px;max-width:none}
+.ord.urg.new{animation:urgP 1.4s ease-in-out infinite;cursor:pointer}
+@keyframes urgP{50%{box-shadow:0 0 0 4px rgba(255,143,31,.35),0 3px 10px rgba(0,40,80,.2)}}
+.ord .un{font-weight:900;font-size:12px;color:#c2410c;line-height:1.2;padding-right:4px;white-space:nowrap}
+.ord .un small{display:block;font-size:10.5px;color:var(--ink2)}
+.bigwho svg{width:92px;height:92px;display:block;margin:0 auto 6px}
+.ord-need{display:flex;justify-content:center;gap:10px;margin:4px 0 10px}
+.ord-need span{width:62px;height:62px;border-radius:16px;background:#f3e6c8;display:grid;place-items:center;position:relative}
+.ord-need span svg.ia{width:54px;height:54px}
+.ord-need span.ok{background:#d8f6e1;box-shadow:inset 0 0 0 2.5px var(--green)}
+.sh-ev{display:flex;justify-content:center;align-items:center;gap:6px;margin:-4px 0 8px;padding:10px;border-radius:18px;background:linear-gradient(160deg,#ffe3f4,#fff1c9)}
+.sh-ev svg.ia{width:78px;height:78px}
+.evh{display:flex;align-items:center;justify-content:center;gap:8px}.evh svg.ia{width:48px;height:48px;flex-shrink:0}
+.evh h2{margin:0;font-size:20px}.evh small{font-weight:800;color:#c2410c;font-size:12.5px}
+.evp{display:inline-block;margin:8px 0;padding:5px 16px;border-radius:14px;font-weight:900;font-size:18px;color:#fff;background:linear-gradient(90deg,#ff709f,#ff8f1f)}
+.evs{margin:8px 0}
+.evr{display:flex;align-items:center;gap:8px;padding:6px 9px;border-radius:13px;background:#f3f7fb;margin-bottom:5px;min-height:46px}
+.evr.ok{background:#e8f9ee}.evr .n{width:44px;font-weight:900;font-size:14px;text-align:left}
+.evr .rw2{flex:1;display:flex;align-items:center;gap:7px;font-size:15px}.evr .rw2 svg.ia{width:32px;height:32px}
+.evr .pb{width:84px;flex:0 0 84px}.evr .btn{margin:0;flex:0 0 auto}
+.alb{background:#f3f7fb;border-radius:15px;padding:8px 8px 9px;margin-bottom:7px}.alb.full{background:#fff6d8;box-shadow:inset 0 0 0 2px #ffc83d}
+.alh{display:flex;align-items:center;justify-content:space-between;min-height:30px;font-size:14px}.alh .btn{margin:0;height:30px;font-size:12px}.alh svg.ia{width:22px;height:22px}
+.alr{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;margin-top:4px}
+.alr span{aspect-ratio:1;border-radius:9px;background:#fff;display:grid;place-items:center}.alr span svg.ia{width:92%;height:92%}
+.alr span.unk{background:#e3eaf1}.alr span.unk svg{filter:brightness(0) opacity(.16)}
+
 </style>
 </head>
 <body>
@@ -365,9 +423,9 @@ input,textarea{-webkit-user-select:text;user-select:text}
 <div id="app">
   <div class="top">
     <div class="lvl" id="lvl"><span id="lvlN">1</span></div>
-    <button class="pill en" id="enPill"><span class="ic">⚡</span><span id="enV">100</span><span class="plus">+</span><span class="sub" id="enT"></span></button>
-    <div class="pill co"><span class="ic">🪙</span><span id="coV">0</span></div>
-    <button class="pill ge" id="gePill"><span class="ic">💎</span><span id="geV">0</span><span class="plus">+</span></button>
+    <button class="pill en" id="enPill"><span class="ic" data-ic="en">⚡</span><span id="enV">100</span><span class="plus">+</span><span class="sub" id="enT"></span></button>
+    <div class="pill co"><span class="ic" data-ic="co">🪙</span><span id="coV">0</span></div>
+    <button class="pill ge" id="gePill"><span class="ic" data-ic="ge">💎</span><span id="geV">0</span><span class="plus">+</span></button>
     <button class="tbtn" id="dailyBtn">📅<i class="dot" id="dailyDot"></i></button>
     <button class="tbtn" id="setBtn">⚙️<i class="dot" id="offDot"></i></button>
   </div>
@@ -387,7 +445,7 @@ input,textarea{-webkit-user-select:text;user-select:text}
     <!-- KOY -->
     <section class="screen" id="sc-cove">
       <div class="map-scroll" id="mapScroll"><div class="map" id="coveMap"><div id="mapSvg"></div><div id="mapUi"></div></div><div class="map-foot"></div></div>
-      <div class="map-tabs hidden" id="mapTabs"></div><div class="map-hud"><span class="pill">🧱 <b id="brV">0</b></span></div>
+      <div class="map-tabs hidden" id="mapTabs"></div><div class="map-hud"><span class="pill"><span data-ic="br">🧱</span> <b id="brV">0</b></span></div>
       <div class="map-card" id="areaCard"></div>
     </section>
 
@@ -463,6 +521,7 @@ const CHAINS = {
   C: { kind: "coin", max: 4, val: [0, 5, 12, 30, 75] },
   D: { kind: "gem", max: 3, val: [0, 1, 3, 8] },
   X: { kind: "chest", max: 2, n: [0, 3, 6] },
+  v: { kind: "event", max: 6, val: [0, 1, 3, 8, 20, 50, 120] },   // hafta sonu etkinliği eşyaları (puan verir)
 };
 const ITEM_CHAINS = ["b", "s", "f", "m", "c", "t"];
 /* Üretecin seviyesine göre çıkan eşyanın seviye olasılıkları */
@@ -491,6 +550,14 @@ const STARS_ITEMS = {
   e_s: { stars: 15, en: 100 }, e_m: { stars: 50, en: 400 },
 };
 const TEAM = { MAX: 10 };
+
+/* Hafta sonu etkinliği: cuma 00:00 – pazar 24:00 (Türkiye saati) */
+const EV_FROM = 4, EV_LEVEL = 3, EV_CHANCE = 0.15, EV_ORDER = 3, EV_URG = 15;
+const EV_STEPS = [{ p: 15, en: 20 }, { p: 40, item: "C2" }, { p: 80, gem: 3 }, { p: 140, item: "X1" }, { p: 220, en: 40 }, { p: 330, gem: 6 }, { p: 480, item: "X2" }, { p: 700, gem: 12 }, { p: 1000, gem: 20, item: "X2" }];
+/* Acil sipariş: günde iki kez (10-17 ve 17-24), kabul edince 2 saat */
+const URG = { LEVEL: 4, MS: 2 * 3600e3, GRACE: 8000, EN: 20, EXT_MS: 3600e3, EXT_GEM: 5, HOURS: [10, 17] };
+/* Albüm: her yeni eşyanın elması (seviyeye göre) ve zincir tamamlama ödülü */
+const ALB = { GEM: [0, 1, 1, 1, 1, 2, 2, 3, 5], FULL_GEM: 10, FULL_ITEM: "X2" };
 
 /* Koy bölgeleri: her görev tuğla (🧱) ister */
 const AREAS = [
@@ -524,6 +591,48 @@ function hrand(n, salt) {
   let x = (Math.imul(n | 0, 0x9E3779B1) ^ Math.imul((salt | 0) + 1, 0x85EBCA77)) >>> 0;
   x ^= x >>> 15; x = Math.imul(x, 0x2C1B3C6D) >>> 0; x ^= x >>> 12; x = Math.imul(x, 0x297A2D39) >>> 0; x ^= x >>> 15;
   return (x >>> 0) / 4294967296;
+}
+/* Etkinlik zamanı: id = hafta numarası */
+function eventInfo(now) {
+  const d = trDay(now), dow = (d + 3) % 7, id = Math.floor((d + 3) / 7), mon = d - dow;   // dow: 0 = pazartesi
+  const at = x => x * 864e5 - 3 * 3600e3;
+  return { id, on: dow >= EV_FROM, start: at(mon + EV_FROM), end: at(mon + 7), theme: id % 3 };
+}
+const eventOn = (S, now) => S.level >= EV_LEVEL && eventInfo(now).on;
+function giveReward(S, r) { if (r.en) S.en += r.en; if (r.gem) S.gems += r.gem; if (r.item) S.inbox.push(r.item); }
+/* Etkinlik bitince: alınmayan ödüller otomatik verilir, kalan etkinlik eşyaları altına döner */
+function eventRoll(S, now) {
+  const I = eventInfo(now), on = eventOn(S, now);
+  if (S.ev.id && (!I.on || S.ev.id !== I.id)) {
+    EV_STEPS.forEach((r, k) => { if (S.ev.p >= r.p && !(S.ev.c & (1 << k))) giveReward(S, r); });
+    const conv = c => { const p = parse(c); return p && p.ch === "v" ? "C" + (p.lv < 3 ? 1 : p.lv < 5 ? 2 : 3) : c; };
+    S.b = S.b.map(conv); S.sto = S.sto.map(conv); S.inbox = S.inbox.map(conv);
+    S.evLast = { id: S.ev.id, p: S.ev.p }; S.ev = { id: 0, p: 0, c: 0 };
+  }
+  if (on && S.ev.id !== I.id) S.ev = { id: I.id, p: 0, c: 0 };
+}
+/* Acil siparişin sıradaki kutusu: şu an kabul edilebilir mi? */
+function urgSlot(now) {
+  const h = Math.floor(((now + 3 * 3600e3) % 864e5) / 3600e3);
+  return h < URG.HOURS[0] ? 0 : trDay(now) * 2 + (h >= URG.HOURS[1] ? 1 : 0);
+}
+const urgAvail = (S, now) => S.level >= URG.LEVEL && !S.urg && urgSlot(now) > 0 && S.urgSlot !== urgSlot(now);
+/* Albüm: görülen eşyalar bit bit tutulur */
+function discover(S) {
+  const add = c => { const p = parse(c); if (p && !p.fl && CHAINS[p.ch] && CHAINS[p.ch].kind === "item") S.alb[p.ch] = (S.alb[p.ch] || 0) | (1 << p.lv); };
+  S.b.forEach(add); S.sto.forEach(add);
+}
+/* İlk açılış: eldeki en yüksek eşyanın altındakiler de görülmüş sayılır */
+function albumInit(S) {
+  S.alb = {}; S.albC = {}; discover(S);
+  for (const ch in S.alb) { let top = 31 - Math.clz32(S.alb[ch]); for (let l = 1; l <= top; l++) S.alb[ch] |= 1 << l; }
+}
+const albumFull = (S, ch) => { for (let l = 1; l <= CHAINS[ch].max; l++) if (!((S.alb[ch] || 0) & (1 << l))) return false; return true; };
+function albumReward(S, ch) {                                              // alınabilir elmas (0. bit: tamamlama ödülü)
+  const seen = S.alb[ch] || 0, got = S.albC[ch] || 0; let gem = 0;
+  for (let l = 1; l <= CHAINS[ch].max; l++) if ((seen & (1 << l)) && !(got & (1 << l))) gem += ALB.GEM[l];
+  const full = albumFull(S, ch) && !(got & 1);
+  return { gem: gem + (full ? ALB.FULL_GEM : 0), full };
 }
 const passActive = (S, now) => (S.passUntil || 0) > now;
 const enMax = (S, now) => passActive(S, now) ? ECON.EN_MAX_PASS : ECON.EN_MAX;
@@ -564,6 +673,7 @@ function newState(now) {
     weekId: weekKey(now), weekScore: 0, prevWeekId: 0, prevWeekScore: 0,
     passUntil: 0, starterBought: false,
     refBy: 0, refCount: 0, refPaid: 0,
+    ev: { id: 0, p: 0, c: 0 }, evLast: null, urg: null, urgSlot: 0,
     tutorial: 0, flags: {}, seed: (now % 2147483647) | 0, created: now, savedAt: now,
   };
 }
@@ -575,8 +685,11 @@ function normalize(S, now) {
   if (!Array.isArray(S.b) || S.b.length !== CELLS) S.b = D.b;
   if (!Array.isArray(S.inbox)) S.inbox = [];
   for (const k of Object.keys(D.stat)) if (typeof S.stat[k] !== "number") S.stat[k] = 0;
+  if (!S.alb || !S.albC) albumInit(S);
   regen(S, now);
   expireBubbles(S, now);
+  eventRoll(S, now);
+  if (S.urg && now > S.urg.until + URG.GRACE) S.urg = null;
   const wk = weekKey(now);
   if (S.weekId !== wk) { if (S.weekId === wk - 1) { S.prevWeekId = S.weekId; S.prevWeekScore = S.weekScore; } S.weekId = wk; S.weekScore = 0; }
   return S;
@@ -644,6 +757,13 @@ function makeOrder(S, ctx) {
 }
 function fillOrders(S, ctx) {
   while (S.ord.length < orderSlots(S.level)) S.ord.push(makeOrder(S, ctx));
+}
+/* Acil sipariş: 3 farklı zincir, büyük ödül */
+function makeUrgent(S, now, ctx) {
+  const left = unlockedChains(S.level).slice(), maxLv = Math.min(7, 2 + Math.floor(S.level / 2)), req = [];
+  for (const d of [1, 2, 2]) { const k = Math.floor(rnd(S, ctx) * left.length), ch = left.splice(k, 1)[0]; req.push(ch + Math.max(1, Math.min(CHAINS[ch].max, maxLv - d))); }
+  const sum = req.reduce((a, c) => a + value(parse(c).lv), 0);
+  return { who: "kaptan", req, co: Math.round(sum * 4 + 20), br: 2 * (1 + Math.floor(sum / 14)), xp: Math.round(sum * 1.5), gem: Math.min(5, 2 + Math.floor(sum / 32)), en: URG.EN, until: now + URG.MS, ext: 0 };
 }
 /* Siparişteki eşyalar tahtada mı? (paketli ve baloncuk sayılmaz) */
 function orderReady(S, o) {
@@ -726,6 +846,7 @@ function apply(S, a, now, ctx) {
   let res;
   try { res = runAction(T, a, now, ctx || {}); }
   catch (e) { if (e && e.sync) return { ok: false, err: "sync" }; throw e; }
+  if (res && res.ok) discover(T);
   if (res && res.ok) { for (const k of Object.keys(S)) if (!(k in T)) delete S[k]; Object.assign(S, T); }
   return res;
 }
@@ -751,6 +872,9 @@ function runAction(S, a, now, ctx) {
       }
       if (S.en >= enMax(S, now)) S.enAt = now;
       S.en -= 1; S.b[to] = item; S.stat.tap++; dqAdd(S, now, "tap", 1);
+      if (eventOn(S, now) && rnd(S, ctx) < EV_CHANCE) {                 // etkinlik: bedava bonus eşya
+        const t2 = nearestEmpty(S, a.i); if (t2 >= 0) { S.b[t2] = "v1"; out.bonus = t2; }
+      }
       out.to = to; out.item = item; break;
     }
     case "move": {                                                    // taşı / birleştir / yer değiştir
@@ -780,6 +904,7 @@ function runAction(S, a, now, ctx) {
       if (C.kind === "energy") S.en += C.val[p.lv];
       else if (C.kind === "coin") S.coins += C.val[p.lv];
       else if (C.kind === "gem") S.gems += C.val[p.lv];
+      else if (C.kind === "event") { if (!S.ev.id) return fail("bad"); S.ev.p += C.val[p.lv]; }
       else return fail("bad");
       S.b[a.i] = null; out.kind = C.kind; out.n = C.val[p.lv]; break;
     }
@@ -832,8 +957,38 @@ function runAction(S, a, now, ctx) {
       cells.forEach(i => (S.b[i] = null));
       const co = Math.round(o.co * (passActive(S, now) ? ECON.PASS_COIN_MULT : 1));
       S.coins += co; S.br += o.br; S.ord.splice(oi, 1); S.stat.ord++; dqAdd(S, now, "ord", 1);
+      if (S.ev.id) S.ev.p += EV_ORDER;
       addXp(S, o.xp, now, out); fillOrders(S, ctx);
       out.co = co; out.br = o.br; out.xp = o.xp; out.cells = cells; break;
+    }
+    case "urgStart": {                                                // acil siparişi kabul et
+      if (!urgAvail(S, now)) return fail("bad");
+      S.urgSlot = urgSlot(now); S.urg = makeUrgent(S, now, ctx); break;
+    }
+    case "urgExt": {                                                  // elmasla +1 saat (bir kez)
+      if (!S.urg || S.urg.ext) return fail("bad"); if (S.gems < URG.EXT_GEM) return fail("noGems");
+      S.gems -= URG.EXT_GEM; S.urg.ext = 1; S.urg.until += URG.EXT_MS; break;
+    }
+    case "urgGo": {                                                   // acil siparişi teslim et
+      const o = S.urg; if (!o) return fail("bad");
+      const cells = orderReady(S, o); if (!cells) return fail("notReady");
+      cells.forEach(i => (S.b[i] = null));
+      const co = Math.round(o.co * (passActive(S, now) ? ECON.PASS_COIN_MULT : 1));
+      S.coins += co; S.br += o.br; S.gems += o.gem; S.en += o.en; S.urg = null; S.stat.ord++; dqAdd(S, now, "ord", 1);
+      if (S.ev.id) S.ev.p += EV_URG;
+      addXp(S, o.xp, now, out); fillOrders(S, ctx); Object.assign(out, { co, br: o.br, xp: o.xp, gem: o.gem, en: o.en, cells }); break;
+    }
+    case "ev": {                                                      // etkinlik ödülü
+      const r = EV_STEPS[a.k]; if (!Number.isInteger(a.k) || !r || !S.ev.id) return fail("bad");
+      if (S.ev.c & (1 << a.k)) return fail("claimed"); if (S.ev.p < r.p) return fail("notDone");
+      S.ev.c |= 1 << a.k; giveReward(S, r); out.r = r; break;
+    }
+    case "album": {                                                   // albüm ödülü
+      if (!ITEM_CHAINS.includes(a.ch)) return fail("bad");
+      const r = albumReward(S, a.ch); if (!r.gem) return fail("claimed");
+      S.gems += r.gem; S.albC[a.ch] = (S.albC[a.ch] || 0) | (S.alb[a.ch] || 0) | (r.full ? 1 : 0);
+      if (r.full) S.inbox.push(ALB.FULL_ITEM);
+      out.gem = r.gem; out.full = r.full; break;
     }
     case "task": {                                                    // koyu yenile
       const A = AREAS[S.ar]; if (!A) return fail("done");
@@ -890,6 +1045,295 @@ const slotCost = S => { const n = S.stMax - ECON.ST_START; return n < ECON.ST_CO
 const refillCost = (S, now) => ECON.REFILL_COST[Math.min(S.rfDay === trDay(now) ? S.rfN : 0, ECON.REFILL_COST.length - 1)];
 const streakNext = (S, now) => (S.streakDay === trDay(now) - 1 ? (S.streak % 7) + 1 : 1);
 const canDaily = (S, now) => S.streakDay !== trDay(now);
+
+/* =====================================================================
+   EŞYA ÇİZİMLERİ — 64x64 SVG, kalın kenarlı "çıkartma" tarzı
+   ITEM_ART[kod] = svg içeriği; çizilmeyenler için emoji kullanılır
+   ===================================================================== */
+const ART_SH = `<ellipse cx="32" cy="57" rx="17" ry="3.6" fill="rgba(60,40,20,.18)"/>`;
+const shine = (x, y, rx, ry, a = -30, o = .55) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#fff" opacity="${o}" transform="rotate(${a} ${x} ${y})"/>`;
+const sparkle = (x, y, r = 3, c = "#fff") => `<path d="M${x} ${y - r} Q${x + r * .18} ${y - r * .18} ${x + r} ${y} Q${x + r * .18} ${y + r * .18} ${x} ${y + r} Q${x - r * .18} ${y + r * .18} ${x - r} ${y} Q${x - r * .18} ${y - r * .18} ${x} ${y - r}Z" fill="${c}"/>`;
+const L = (d, f, s, w = 2.2) => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
+const C = (cx, cy, r, f, s, w = 2.2) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+const E = (cx, cy, rx, ry, f, s, w = 2.2, a = 0) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${f}" stroke="${s}" stroke-width="${w}" ${a ? `transform="rotate(${a} ${cx} ${cy})"` : ""}/>`;
+const seeds = (pts, c = "#fff6dc") => pts.map(([x, y, a]) => `<ellipse cx="${x}" cy="${y}" rx="1.1" ry=".6" fill="${c}" transform="rotate(${a || 20} ${x} ${y})"/>`).join("");
+
+const starP = (x, y, r) => { let d = ""; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .45 : r; d += (i ? "L" : "M") + (x + Math.cos(a) * rr).toFixed(1) + " " + (y + Math.sin(a) * rr).toFixed(1); } return d + "Z"; };
+const wheatStalk = (x, y, a, len = 30) => {
+  let s = `<g transform="rotate(${a} ${x} ${y})"><path d="M${x} ${y} V${y - len}" stroke="#9a7a2a" stroke-width="2"/>`;
+  for (let i = 0; i < 5; i++) { const yy = y - len + 3 + i * 4.2; s += E(x - 3, yy, 2.4, 4, "#f4c84a", "#b0801c", 1.4, -35) + E(x + 3, yy, 2.4, 4, "#f7d266", "#b0801c", 1.4, 35); }
+  return s + E(x, y - len - 1, 2.2, 3.6, "#f7d266", "#b0801c", 1.4) + `</g>`;
+};
+const ITEM_ART = {
+  /* ---------- FIRIN ---------- */
+  b1: ART_SH + wheatStalk(26, 52, -14) + wheatStalk(38, 52, 14) + wheatStalk(32, 54, 0, 34) + L("M24 44 Q32 49 40 44 L40 49 Q32 53 24 49Z", "#e85d5d", "#a83838", 1.8),
+  b2: ART_SH + L("M12 46 Q10 30 24 24 Q32 18 42 23 Q54 29 52 44 Q50 53 32 53 Q14 53 12 46Z", "#fbe7c6", "#c9a26b") + L("M20 36 Q26 30 34 33", "none", "#d9b98a", 1.8) + shine(24, 28, 6, 3) + seeds([[18, 42], [40, 30], [44, 42, -20], [28, 46], [34, 40]], "#fff"),
+  b3: ART_SH + L("M8 42 Q8 26 32 24 Q56 26 56 42 Q56 52 32 52 Q8 52 8 42Z", "#e3a24f", "#a8651f") + L("M10 42 Q12 49 32 50 Q52 49 54 42 Q50 46 32 47 Q14 46 10 42Z", "#c9822f", "none") + [18, 30, 42].map(x => L(`M${x - 4} ${36} Q${x} ${29} ${x + 5} ${31}`, "none", "#f7d593", 3.4)).join("") + shine(22, 30, 8, 3),
+  b4: ART_SH + L("M8 40 Q8 20 32 18 Q56 20 56 40 Q56 54 32 54 Q8 54 8 40Z", "#c47a33", "#87491a") + L("M20 26 L44 46 M44 26 L20 46", "none", "#f0c27b", 3.6) + shine(20, 26, 8, 3.4) + seeds([[16, 36], [26, 22], [40, 22], [48, 34], [36, 50], [22, 48], [30, 34], [50, 44]], "#fff3d6"),
+  b5: ART_SH + [[20, 44], [44, 44], [32, 32]].map(([x, y]) => L(`M${x - 12} ${y + 6} Q${x - 13} ${y - 10} ${x} ${y - 11} Q${x + 13} ${y - 10} ${x + 12} ${y + 6} Q${x} ${y + 10} ${x - 12} ${y + 6}Z`, "#eaa94f", "#9c5f1d") + shine(x - 4, y - 5, 4, 2) + seeds([[x - 3, y - 8], [x + 3, y - 7], [x, y - 3], [x + 6, y - 2]], "#2b2b2b")).join(""),
+  b6: ART_SH + E(32, 44, 26, 10, "#d9d4ca", "#8f877a") + E(32, 41, 23, 8, "#efebe4", "none", 0) + L("M32 40 m-18 0 a18 7 0 1 0 36 0 a18 7 0 1 0 -36 0", "#e7a548", "#9c5f1d") + L("M32 38 m-12 0 a12 4.6 0 1 0 24 0 a12 4.6 0 1 0 -24 0", "none", "#c97c2c", 2) + L("M32 37 m-6 0 a6 2.4 0 1 0 12 0", "none", "#c97c2c", 2) + seeds([[22, 36], [30, 33], [40, 35], [44, 40], [26, 42], [36, 43]], "#fff3d6") + shine(24, 34, 6, 2),
+  b7: ART_SH + L("M10 50 L10 34 L48 20 L54 30 L54 46Z", "#fff6ea", "#c9a074") + L("M10 34 L48 20 L54 30 L16 44Z", "#ffe0e6", "#c9a074") + L("M10 50 L10 34 L16 44 L16 54Z", "#ffd27a", "#c9a074") + L("M16 44 L54 30 L54 46 L16 54Z", "#fde7c4", "#c9a074") + L("M16 48 L54 36", "none", "#f08aa0", 2.4) + L("M16 52 L54 42", "none", "#f7c46a", 2) + C(38, 22, 5.5, "#ff4d5e", "#b8222f", 1.8) + L("M36 16 l2 -3 l2 3", "none", "#3f9a4c", 1.8) + shine(36, 20, 2, 1.2, 0),
+  b8: ART_SH + L("M12 54 V42 Q32 46 52 42 V54 Q32 58 12 54Z", "#fff", "#c9b8a8") + E(32, 42, 20, 4, "#fff", "#c9b8a8") + L("M18 42 V31 Q32 34 46 31 V42", "#fff", "#c9b8a8") + E(32, 31, 14, 3, "#fff", "#c9b8a8") + L("M23 31 V21 Q32 23 41 21 V31", "#fff", "#c9b8a8") + E(32, 21, 9, 2.4, "#fff", "#c9b8a8")
+    + [[16, 50], [24, 51.5], [32, 52], [40, 51.5], [48, 50], [22, 39], [30, 40], [38, 40], [44, 38], [28, 28], [36, 28]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6" fill="#ff8aa0"/>`).join("") + L("M32 19 C28 13 22 16 26 21 L32 26 L38 21 C42 16 36 13 32 19Z", "#ff5d73", "#b8222f", 1.6) + shine(20, 47, 3, 1.4, 0),
+  /* ---------- DENİZ ---------- */
+  s1: ART_SH + L("M32 52 L14 30 Q14 12 32 12 Q50 12 50 30Z", "#ffb38a", "#c96a3f") + [-12, -6, 0, 6, 12].map(d => L(`M32 50 L${32 + d * 1.3} ${15}`, "none", "#e88a5f", 1.6)).join("") + L("M26 50 L38 50 L36 55 L28 55Z", "#ffcfae", "#c96a3f", 1.8) + shine(24, 20, 5, 2.4),
+  s2: ART_SH + L("M44 18 Q58 30 48 46 Q38 56 22 50 Q14 46 16 40 Q26 44 34 38 Q42 30 36 22Z", "#ff8f70", "#c0523a") + [[40, 24], [44, 32], [42, 40], [34, 46], [24, 47]].map(([x, y]) => L(`M${x - 2} ${y - 4} Q${x + 4} ${y} ${x - 1} ${y + 4}`, "none", "#e0694c", 1.4)).join("") + L("M16 40 L8 36 L10 44Z", "#ff8f70", "#c0523a", 1.8) + L("M40 20 Q30 8 18 10 M42 19 Q36 6 26 4", "none", "#c0523a", 1.4) + C(41, 22, 1.6, "#2b2b2b", "none", 0) + shine(46, 30, 2, 5, -20),
+  s3: ART_SH + [[0, 0], [4, 12]].map(([dx, dy]) => `<g transform="translate(${dx},${dy})">` + L("M8 30 Q22 20 40 24 Q50 26 54 30 Q50 34 40 36 Q22 40 8 30Z", "#cfe3ee", "#5d7f96") + L("M10 29 Q24 21 40 24 Q50 26 54 30 Q40 27 26 28 Q16 29 10 29Z", "#3f7fa8", "none", 0) + L("M8 30 L2 24 L3 36Z", "#9fbfd2", "#5d7f96", 1.8) + C(47, 29, 1.6, "#2b2b2b", "none", 0) + shine(30, 32, 8, 1.4, 0) + `</g>`).join(""),
+  s4: ART_SH + L("M8 32 Q20 12 40 16 Q54 20 56 32 Q54 44 40 48 Q20 52 8 32Z", "#d8e2ea", "#6d8597") + L("M8 32 Q20 12 40 16 Q30 24 28 32 Q20 32 8 32Z", "#a9bccb", "none", 0) + L("M8 32 L1 22 L2 42Z", "#b8c8d4", "#6d8597") + L("M26 16 Q30 8 38 14", "#b8c8d4", "#6d8597", 1.8) + L("M44 22 Q46 28 44 34", "none", "#e8b83a", 3) + C(49, 28, 2.4, "#fff", "#2b2b2b", 1.2) + `<circle cx="49.6" cy="28" r="1.2" fill="#2b2b2b"/>` + shine(26, 40, 9, 2, -8) + L("M28 46 Q30 52 36 50", "#b8c8d4", "#6d8597", 1.6),
+  s5: ART_SH + L("M14 30 Q6 22 10 14 Q16 18 18 24 M50 30 Q58 22 54 14 Q48 18 46 24", "none", "#b8322a", 2.4) + L("M6 16 Q6 8 14 10 L11 16 L16 18 Q12 24 6 16Z M58 16 Q58 8 50 10 L53 16 L48 18 Q52 24 58 16Z", "#ff5d4a", "#b8322a", 1.8) + [-1, 1].map(sg => [0, 6, 12].map(o => L(`M${32 + sg * 16} ${40 + o * .4} L${32 + sg * (24 + o * .3)} ${46 + o}`, "none", "#b8322a", 2.2)).join("")).join("") + E(32, 38, 18, 13, "#ff6b52", "#b8322a") + L("M24 26 V20 M40 26 V20", "none", "#b8322a", 2) + C(24, 19, 3, "#fff", "#2b2b2b", 1.2) + C(40, 19, 3, "#fff", "#2b2b2b", 1.2) + `<circle cx="24.6" cy="19.4" r="1.4" fill="#2b2b2b"/><circle cx="40.6" cy="19.4" r="1.4" fill="#2b2b2b"/>` + L("M27 42 Q32 45 37 42", "none", "#8f1f1a", 1.6) + shine(25, 33, 6, 2.6),
+  s6: ART_SH + L("M27 18 Q18 18 14 26 M37 18 Q46 18 50 26", "none", "#a8281c", 3.2) + L("M4 26 Q4 14 14 16 L12 22 L18 24 Q16 32 8 32 Q4 30 4 26Z M60 26 Q60 14 50 16 L52 22 L46 24 Q48 32 56 32 Q60 30 60 26Z", "#ff6b52", "#a8281c", 2)
+    + L("M32 8 Q42 10 41 22 L38 44 Q32 50 26 44 L23 22 Q22 10 32 8Z", "#ff5b45", "#a8281c") + [26, 32, 38].map(y => L(`M25 ${y} Q32 ${y + 3} 39 ${y}`, "none", "#c9372a", 1.6)).join("") + L("M27 46 L20 56 Q32 52 44 56 L37 46Z", "#ff7a62", "#a8281c", 1.8)
+    + [[-1, 26], [-1, 32], [1, 26], [1, 32]].map(([sg, y]) => L(`M${32 + sg * 8} ${y} L${32 + sg * 15} ${y + 5}`, "none", "#a8281c", 1.8)).join("") + L("M29 9 Q22 2 14 4 M35 9 Q42 2 50 4", "none", "#a8281c", 1.3) + C(28.5, 13, 1.6, "#2b2b2b", "none", 0) + C(35.5, 13, 1.6, "#2b2b2b", "none", 0) + shine(29, 26, 1.8, 7, 0) + shine(8, 22, 2, 1.2, 0),
+  s7: ART_SH + L("M32 6 L44 18 L40 22 L40 36 Q32 40 24 36 L24 22 L20 18Z", "#ffd0c2", "#c0705a") + L("M32 6 L44 18 L40 22 Q32 18 24 22 L20 18Z", "#ffb5a0", "none", 0) + [22, 26, 30, 34, 38, 42].map((x, i) => L(`M${x} 36 Q${x + (i % 2 ? 4 : -4)} 46 ${x + (i - 2.5) * 1.6} 56`, "none", "#e0907a", 3.2)).join("") + C(27, 30, 3, "#fff", "#2b2b2b", 1.2) + C(37, 30, 3, "#fff", "#2b2b2b", 1.2) + `<circle cx="27.4" cy="30.6" r="1.5" fill="#2b2b2b"/><circle cx="37.4" cy="30.6" r="1.5" fill="#2b2b2b"/>` + [[28, 14], [34, 20], [30, 24], [36, 12]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.1" fill="#e88a74"/>`).join("") + shine(28, 16, 2, 5, 20),
+  s8: ART_SH + [[-20, 8, 0], [-12, 14, 1], [-3, 16, 0], [6, 16, 1], [14, 14, 0], [21, 8, 1]].map(([dx, dy, k]) => L(`M${32 + dx * .45} 36 Q${32 + dx} ${36 + dy} ${32 + dx * 1.2} ${46 + dy * .4} Q${32 + dx * 1.3 + (k ? 4 : -4)} ${52} ${32 + dx * 1.05 + (k ? 6 : -6)} ${48}`, "none", "#9b4fb0", 5.6) + L(`M${32 + dx * .45} 36 Q${32 + dx} ${36 + dy} ${32 + dx * 1.2} ${46 + dy * .4} Q${32 + dx * 1.3 + (k ? 4 : -4)} ${52} ${32 + dx * 1.05 + (k ? 6 : -6)} ${48}`, "none", "#c77ddb", 3)).join("")
+    + L("M14 30 Q12 8 32 8 Q52 8 50 30 Q48 40 32 40 Q16 40 14 30Z", "#c77ddb", "#7d3a90") + C(25, 27, 4, "#fff", "#2b2b2b", 1.2) + C(39, 27, 4, "#fff", "#2b2b2b", 1.2) + `<circle cx="25.8" cy="28" r="2" fill="#2b2b2b"/><circle cx="39.8" cy="28" r="2" fill="#2b2b2b"/>` + L("M29 34 Q32 36 35 34", "none", "#7d3a90", 1.6) + `<circle cx="20" cy="33" r="2" fill="#ff8ab3" opacity=".7"/><circle cx="44" cy="33" r="2" fill="#ff8ab3" opacity=".7"/>` + shine(24, 15, 6, 3) + [[38, 14], [42, 18], [36, 19]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.4" fill="#e3a6f0"/>`).join(""),
+  /* ---------- ÇİÇEK ---------- */
+  f1: ART_SH + L("M14 52 Q14 42 32 42 Q50 42 50 52Z", "#9a6a3e", "#5e3c1e") + L("M32 44 Q31 34 32 28", "none", "#3f8f2e", 3) + L("M32 32 Q22 34 18 24 Q28 20 32 30Z", "#7fd05a", "#3f8f2e", 1.8) + L("M32 28 Q40 18 48 22 Q44 32 32 30Z", "#8fdc66", "#3f8f2e", 1.8) + shine(24, 26, 3, 1.2) + seeds([[22, 48], [36, 46], [42, 50]], "#c08f5a"),
+  f2: ART_SH + L("M18 34 L46 34 L42 54 L22 54Z", "#b9845a", "#6d4524") + L("M16 32 H48 V37 H16Z", "#9e6c44", "#6d4524", 1.8) + L("M32 33 V20", "none", "#3f8f2e", 2.8) + [[-1, 26, 14, 20], [1, 26, 50, 18], [-1, 20, 18, 10], [1, 20, 46, 8]].map(([sg, y, x, ty]) => L(`M32 ${y} Q${(32 + x) / 2} ${ty - 2} ${x} ${ty + 2} Q${(32 + x) / 2} ${y + 4} 32 ${y}Z`, sg < 0 ? "#79cc52" : "#8fdc66", "#3f8f2e", 1.6)).join("") + shine(24, 44, 2, 5, 10, .35),
+  f3: ART_SH + L("M32 34 Q34 46 28 56", "none", "#3f8f2e", 3) + [0, 90, 180, 270].map(a => `<g transform="rotate(${a + 45} 32 30)">` + L("M32 30 Q22 22 24 14 Q28 9 32 14 Q36 9 40 14 Q42 22 32 30Z", "#5ec24a", "#2f7a24", 1.8) + L("M32 29 L32 17", "none", "#8fe070", 1.2) + `</g>`).join("") + C(32, 30, 2.6, "#4caa38", "#2f7a24", 1.2) + shine(22, 22, 3, 1.4),
+  f4: ART_SH + L("M32 34 Q31 46 32 56", "none", "#3f8f2e", 3) + L("M32 52 Q18 46 16 30 Q28 34 32 46Z", "#5ec24a", "#2f7a24", 1.8) + L("M32 50 Q46 44 48 34 Q38 36 32 46Z", "#6fcf55", "#2f7a24", 1.8) + L("M20 18 Q20 34 32 36 Q44 34 44 18 L38 24 L32 12 L26 24Z", "#ff4d5e", "#a81e2c") + L("M26 24 L32 12 L38 24 Q36 32 32 34 Q28 32 26 24Z", "#ff7080", "#a81e2c", 1.6) + shine(24, 24, 2, 5, 10),
+  f5: ART_SH + L("M32 36 Q31 46 32 56", "none", "#3f8f2e", 3) + L("M31 48 Q20 46 18 38 Q28 38 31 46Z", "#5ec24a", "#2f7a24", 1.8) + L("M33 44 Q44 40 46 32 Q36 34 33 42Z", "#6fcf55", "#2f7a24", 1.8) + C(32, 24, 14, "#ff4d6d", "#a81e3c") + L("M32 24 m-9 0 a9 8 0 1 1 18 0", "none", "#c92a4c", 2) + L("M26 24 Q28 16 36 18 Q40 24 34 28 Q28 30 28 24 Q30 20 34 22", "none", "#c92a4c", 1.8) + L("M20 30 Q24 36 32 37 Q40 36 44 30", "none", "#c92a4c", 1.6) + shine(25, 17, 3.4, 2),
+  f6: ART_SH + L("M32 36 Q31 46 32 56", "none", "#3f8f2e", 3.4) + L("M31 48 Q18 48 14 38 Q26 36 31 46Z", "#5ec24a", "#2f7a24", 1.8) + [...Array(14)].map((_, i) => `<g transform="rotate(${i * 25.7} 32 24)">` + L("M32 24 Q28 12 32 4 Q36 12 32 24Z", i % 2 ? "#ffc93a" : "#ffd84d", "#c98a10", 1.4) + `</g>`).join("") + C(32, 24, 9, "#7a4a1e", "#4e2c0e", 1.8) + [...Array(10)].map((_, i) => `<circle cx="${(32 + Math.cos(i * 2.4) * (i % 3 + 2) * 1.8).toFixed(1)}" cy="${(24 + Math.sin(i * 2.4) * (i % 3 + 2) * 1.8).toFixed(1)}" r=".9" fill="#a8743a"/>`).join("") + shine(28, 20, 2.6, 1.4),
+  f7: ART_SH + L("M18 30 L46 30 L36 56 L28 56Z", "#fff3d6", "#c9a074") + L("M18 30 L32 40 L46 30 L40 46 L24 46Z", "#ffe6b0", "none", 0) + [[22, 22, "#ff4d6d", "#a81e3c"], [42, 22, "#ffc83d", "#b07d1a"], [32, 15, "#c77ddb", "#7d3a90"], [28, 28, "#ff8ab3", "#b84a78"], [38, 28, "#fff", "#b8a8a8"]].map(([x, y, f, s]) => C(x, y, 6.5, f, s, 1.8) + `<circle cx="${x}" cy="${y}" r="2" fill="${s}" opacity=".6"/>`).join("") + L("M16 26 Q12 22 14 16 Q20 20 20 26Z M48 26 Q52 22 50 16 Q44 20 44 26Z", "#5ec24a", "#2f7a24", 1.6) + L("M26 44 Q32 40 38 44 L36 48 Q32 45 28 48Z", "#e85d5d", "#a83838", 1.6) + shine(23, 20, 2, 1),
+  f8: ART_SH + L("M20 42 L44 42 L41 56 L23 56Z", "#d9773e", "#8f4a22") + L("M18 40 H46 V45 H18Z", "#c4652f", "#8f4a22", 1.8) + L("M30 41 Q29 32 26 26 M34 41 Q35 32 38 26 M32 34 Q32 28 32 22", "none", "#7b5a3a", 3) + E(22, 22, 11, 7, "#8fb36b", "#5f7d3e", 1.8) + E(42, 20, 11, 7.5, "#7ea65c", "#5f7d3e", 1.8) + E(32, 13, 11, 7, "#9cc177", "#5f7d3e", 1.8) + [[18, 22], [26, 18], [40, 22], [46, 18], [30, 12], [36, 15]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="1.6" ry="2.2" fill="#4b2d5c"/>`).join("") + shine(28, 10, 3, 1.4),
+  /* ---------- MEYVE ---------- */
+  m1: ART_SH + L("M24 34 Q26 18 34 12 M40 36 Q38 22 34 12", "none", "#5a7d2e", 2.4) + L("M34 12 Q44 6 50 12 Q44 18 34 12Z", "#6fcf55", "#2f7a24", 1.6) + C(22, 42, 11, "#e0263f", "#8f1424") + C(42, 44, 11, "#f0334c", "#8f1424") + shine(18, 37, 3, 2) + shine(38, 39, 3, 2),
+  m2: ART_SH + L("M14 22 Q32 12 50 22 Q54 38 32 56 Q10 38 14 22Z", "#ff3d55", "#a3132a") + L("M16 22 Q24 14 32 20 Q40 14 48 22 Q44 26 40 22 Q36 28 32 22 Q28 28 24 22 Q20 26 16 22Z", "#4caa38", "#2f7a24", 1.6) + [[22, 30], [32, 30], [42, 30], [26, 38], [38, 38], [32, 46], [20, 36], [44, 36]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="1" ry="1.6" fill="#ffe680"/>`).join("") + shine(22, 28, 2.4, 4, 20),
+  m3: ART_SH + L("M8 34 Q8 18 30 16 Q48 14 56 28 Q58 32 56 36 Q48 50 30 50 Q10 50 8 34Z", "#ffe14d", "#c9a010") + L("M56 30 L61 31 L57 35Z", "#ffe14d", "#c9a010", 1.6) + L("M8 34 L3 33 L6 38Z", "#ffe14d", "#c9a010", 1.6) + L("M30 16 Q34 8 42 8 Q38 14 30 16Z", "#6fcf55", "#2f7a24", 1.6) + shine(22, 26, 8, 3, -10) + [[40, 40], [46, 34], [16, 40]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r=".9" fill="#d9b020"/>`).join(""),
+  m4: ART_SH + L("M32 18 Q52 14 54 34 Q54 54 32 56 Q10 54 10 34 Q12 14 32 18Z", "#ffab73", "#c2603a") + L("M32 18 Q24 34 30 56", "none", "#f08a5a", 2) + L("M32 18 Q36 8 46 8 Q44 16 32 18Z", "#6fcf55", "#2f7a24", 1.6) + `<ellipse cx="22" cy="40" rx="9" ry="11" fill="#ff7a6a" opacity=".45"/>` + shine(42, 28, 3.4, 5, 20),
+  m5: ART_SH + L("M32 20 Q44 12 52 22 Q60 36 50 50 Q42 58 32 54 Q22 58 14 50 Q4 36 12 22 Q20 12 32 20Z", "#f0334c", "#8f1424") + L("M32 20 Q31 14 33 8", "none", "#6b4022", 2.6) + L("M33 12 Q42 6 48 12 Q40 18 33 12Z", "#6fcf55", "#2f7a24", 1.6) + shine(20, 30, 3.4, 6, 20) + `<path d="M40 48 Q46 44 48 36" stroke="#c92036" stroke-width="2" fill="none"/>`,
+  m6: ART_SH + C(32, 36, 20, "#ff9f1c", "#b8620a") + [[26, 30], [38, 28], [34, 40], [24, 42], [42, 44], [30, 50]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r=".9" fill="#d97f10"/>`).join("") + L("M32 17 Q34 10 30 6", "none", "#6b4022", 2.4) + L("M32 14 Q42 6 50 12 Q42 20 32 14Z", "#4caa38", "#2f7a24", 1.6) + shine(23, 28, 4, 6, 25),
+  m7: ART_SH + L("M30 14 Q32 6 38 4", "none", "#6b4022", 2.6) + L("M34 10 Q46 4 52 12 Q42 18 34 10Z", "#6fcf55", "#2f7a24", 1.6) + [[24, 20], [34, 20], [44, 21], [19, 30], [29, 30], [39, 30], [49, 31], [24, 40], [34, 40], [44, 40], [29, 49], [39, 49], [34, 57]].map(([x, y]) => C(x, y - 2, 5.6, "#9b4fd0", "#5a2384", 1.8) + `<circle cx="${x - 1.8}" cy="${y - 4}" r="1.4" fill="#d7aaf5"/>`).join(""),
+  m8: ART_SH + L("M6 22 A26 26 0 0 0 58 22Z", "#2f9e44", "#1e6b2c") + L("M10 22 A22 22 0 0 0 54 22Z", "#e8f5d0", "none", 0) + L("M13 22 A19 19 0 0 0 51 22Z", "#ff4d5e", "#c8283a", 1.4) + L("M6 22 H58", "none", "#1e6b2c", 2.2) + [[20, 28], [28, 32], [36, 32], [44, 28], [32, 38], [24, 36], [40, 36], [32, 28]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="1.2" ry="2" fill="#2b2b2b"/>`).join("") + shine(20, 25, 5, 1.6, 10, .45),
+  /* ---------- İÇECEK ---------- */
+  c1: ART_SH + L("M32 6 Q46 26 46 38 Q46 54 32 54 Q18 54 18 38 Q18 26 32 6Z", "#5cc8f5", "#1d6fa8") + L("M24 40 Q24 32 30 26", "none", "#bdeaff", 3) + shine(36, 44, 3, 2, 0, .5),
+  c2: ART_SH + [[22, 40, -8], [40, 36, 10]].map(([x, y, a]) => `<g transform="rotate(${a} ${x} ${y})">` + L(`M${x - 11} ${y - 11} H${x + 11} V${y + 11} H${x - 11}Z`, "#cdeefc", "#4a9cc8") + L(`M${x - 11} ${y - 11} L${x - 6} ${y - 16} H${x + 16} L${x + 11} ${y - 11}Z`, "#eaf8ff", "#4a9cc8", 1.8) + L(`M${x + 11} ${y - 11} L${x + 16} ${y - 16} V${y + 6} L${x + 11} ${y + 11}Z`, "#a8dcf5", "#4a9cc8", 1.8) + shine(x - 4, y - 4, 2, 5, 0, .7) + `</g>`).join("") + sparkle(52, 14, 3),
+  c3: ART_SH + E(32, 52, 18, 4.6, "#fff", "#9aa8b4") + E(32, 51, 10, 2.4, "#e8eef3", "none", 0) + L("M22 14 Q20 26 26 32 Q22 40 25 50 H39 Q42 40 38 32 Q44 26 42 14Z", "#c24a1c", "#7d2a0e") + L("M22 14 H42", "none", "#7d2a0e", 2.2) + L("M23 20 Q22 27 27 32 Q23 38 25.6 47", "none", "#e0703a", 2) + shine(26, 22, 1.4, 4, 0, .5) + L("M40 6 Q42 10 38 12 M34 4 Q36 8 32 10", "none", "#c9d3dc", 1.6) + L("M46 46 Q52 44 52 48", "none", "#c9a074", 1.6),
+  c4: ART_SH + E(32, 52, 20, 5, "#fff", "#9aa8b4") + L("M16 22 H48 L44 48 Q32 54 20 48Z", "#fff", "#9aa8b4") + L("M16 22 H48 L47 28 H17Z", "#1d6fa8", "none", 0) + E(32, 22, 16, 4, "#a8743a", "#6b4022", 1.6) + E(30, 21.4, 8, 1.6, "#d9a865", "none", 0) + L("M48 28 Q58 28 56 36 Q54 42 46 40", "none", "#9aa8b4", 2.4) + [[24, 36], [32, 38], [40, 36]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2" fill="#1d6fa8"/>`).join("") + L("M30 14 Q32 10 30 6 M36 14 Q38 10 36 6", "none", "#c9d3dc", 1.6),
+  c5: ART_SH + L("M18 14 H46 L42 54 Q32 58 22 54Z", "#f8fbff", "#8aa0b4") + L("M19 18 H45 L41.6 52 Q32 55 22.4 52Z", "#fff", "none", 0) + E(32, 16, 14, 4, "#fff", "#8aa0b4", 1.8) + [[24, 12], [30, 10], [36, 11], [41, 13]].map(([x, y]) => C(x, y, 3.6, "#fff", "#c9d6e2", 1.2)).join("") + L("M38 8 L46 2", "none", "#3f9a4c", 2) + L("M44 4 Q50 2 52 6 Q48 8 44 4Z", "#6fcf55", "#2f7a24", 1.2) + shine(24, 32, 1.6, 9, 0, .7) + `<path d="M19 18 H45" stroke="#dfe8f0" stroke-width="2"/>`,
+  c6: ART_SH + L("M18 16 H46 L42 54 Q32 58 22 54Z", "rgba(220,240,255,.6)", "#7a9ab4") + L("M19.5 26 H44.5 L41.6 52 Q32 55 22.4 52Z", "#ff9f1c", "none", 0) + L("M19.5 26 H44.5", "none", "#ffc860", 2) + L("M38 4 L32 40", "none", "#ff5d73", 3.2) + L("M38 4 L32 40", "none", "#fff", 1.2) + C(46, 18, 7, "#ffb22e", "#c9740a", 1.6) + L("M46 11 V25 M39 18 H53 M41 13 L51 23 M51 13 L41 23", "none", "#ffe0a0", 1) + shine(23, 34, 1.6, 7, 0, .6),
+  c7: ART_SH + L("M14 18 H42 Q44 30 46 42 Q46 54 30 56 Q14 56 12 44 Q12 30 14 18Z", "rgba(225,245,255,.7)", "#7a9ab4") + L("M13 28 H43 Q45 36 45.6 42 Q45 52 30 53.6 Q14 53 13 44Z", "#fff3a0", "none", 0) + L("M42 22 Q54 22 54 32 Q54 42 44 42", "none", "#7a9ab4", 3) + L("M12 18 H44", "none", "#7a9ab4", 2.4) + [[22, 40], [34, 44]].map(([x, y]) => C(x, y, 6, "#ffe14d", "#c9a010", 1.4) + L(`M${x} ${y - 6} V${y + 6} M${x - 6} ${y} H${x + 6}`, "none", "#fff7c0", 1)).join("") + [[28, 32], [36, 34]].map(([x, y]) => `<rect x="${x - 3}" y="${y - 3}" width="6" height="6" rx="1" fill="#e8f8ff" stroke="#a8dcf5" stroke-width="1"/>`).join("") + L("M40 18 L36 8 Q38 4 42 6", "#6fcf55", "#2f7a24", 1.4) + shine(17, 32, 1.6, 6, 0, .6),
+  c8: ART_SH + L("M10 16 H54 L34 34 V50 H30 V34Z", "rgba(225,245,255,.7)", "#7a9ab4") + L("M14 19 H50 L33 32Z", "#ff6b8a", "none", 0) + L("M14 19 H50 L41 26 H23Z", "#ffb03a", "none", 0) + L("M20 54 Q32 48 44 54Z", "#e8f2fa", "#7a9ab4", 1.8) + L("M42 4 L30 22", "none", "#7b5a3a", 1.6) + L("M30 8 Q42 0 54 8 L42 10Z", "#ff5d73", "#a81e3c", 1.6) + L("M36 8 L42 4 L48 8", "none", "#fff", 1.2) + C(14, 16, 6, "#ffe14d", "#c9a010", 1.6) + C(50, 16, 4, "#e0263f", "#8f1424", 1.4) + L("M50 12 Q52 6 56 6", "none", "#5a7d2e", 1.4) + shine(22, 22, 4, 1.2, 0, .6),
+  /* ---------- ALET ---------- */
+  t1: ART_SH + L("M24 16 H40 Q44 16 44 20 V22 H20 V20 Q20 16 24 16Z", "#c9d3dc", "#5f6c78") + L("M26 22 H38 L36 50 L32 56 L28 50Z", "#aebbc6", "#5f6c78") + [28, 34, 40, 46].map(y => L(`M26.6 ${y} L37.4 ${y - 3}`, "none", "#5f6c78", 1.6)).join("") + L("M27 18 H37", "none", "#5f6c78", 2.2) + shine(24, 18, 2, 1, 0, .7),
+  t2: ART_SH + `<g transform="rotate(40 32 32)">` + L("M26 6 H38 Q40 6 40 9 V28 Q40 31 37 31 H27 Q24 31 24 28 V9 Q24 6 26 6Z", "#ff9f1c", "#a85f0a") + L("M28 10 V27 M32 10 V27 M36 10 V27", "none", "#ffc860", 1.6) + L("M30 31 H34 V52 L32 58 L30 52Z", "#c9d3dc", "#5f6c78", 1.8) + `</g>` + shine(24, 16, 2, 5, 40, .5),
+  t3: ART_SH + `<g transform="rotate(-40 32 32)">` + L("M28 18 H36 V54 Q36 58 32 58 Q28 58 28 54Z", "#aebbc6", "#5f6c78") + L("M22 6 Q20 18 28 20 H36 Q44 18 42 6 L37 6 L37 12 Q32 15 27 12 L27 6Z", "#c9d3dc", "#5f6c78") + `<circle cx="32" cy="52" r="2.4" fill="#5f6c78"/>` + `</g>` + shine(26, 22, 1.6, 6, -40, .6),
+  t4: ART_SH + `<g transform="rotate(-35 32 36) translate(2 4)">` + L("M29 20 H35 V54 Q35 56 32 56 Q29 56 29 54Z", "#c98a4f", "#7d4a1e") + L("M18 8 H42 Q46 8 46 12 V20 Q46 24 42 24 H18 Q14 24 14 20 V12 Q14 8 18 8Z", "#8d97a0", "#4a535c") + L("M14 16 H9 V12 Q9 8 12 8 H14", "#8d97a0", "#4a535c", 1.8) + shine(22, 12, 5, 1.6, 0, .6) + `</g>`,
+  t5: ART_SH + `<g transform="rotate(-25 32 32)">` + L("M10 22 H52 L52 30 Q32 40 10 34Z", "#c9d3dc", "#5f6c78") + [14, 19, 24, 29, 34, 39, 44, 49].map(x => L(`M${x} 34.5 l2.5 3.5 l2.5 -3.5`, "#c9d3dc", "#5f6c78", 1.2)).join("") + L("M48 16 H60 V36 H48 Q44 26 48 16Z", "#e85d5d", "#a83838") + `<rect x="51" y="21" width="5" height="10" rx="2.4" fill="#a83838"/>` + shine(24, 26, 9, 1.4, 0, .6) + `</g>`,
+  t6: ART_SH + L("M18 6 L12 56 M42 6 L50 56", "none", "#8a5530", 4.2) + L("M18 6 L12 56 M42 6 L50 56", "none", "#c98a4f", 2) + [14, 24, 34, 44].map((y, i) => L(`M${17.6 - i * 1.3} ${y} H${42.6 + i * 1.3}`, "none", "#8a5530", 3.4) + L(`M${17.6 - i * 1.3} ${y} H${42.6 + i * 1.3}`, "none", "#d9a35f", 1.4)).join(""),
+  t7: ART_SH + [...Array(8)].map((_, i) => `<g transform="rotate(${i * 45} 32 32)"><rect x="28" y="6" width="8" height="9" rx="2" fill="#ffc83d" stroke="#a86a00" stroke-width="2"/></g>`).join("") + C(32, 32, 19, "#ffc83d", "#a86a00", 2.2) + C(32, 32, 13, "#ffe08a", "none", 0)
+    + `<g transform="rotate(-45 32 32)">` + L("M29.5 16 H34.5 V50 Q34.5 52 32 52 Q29.5 52 29.5 50Z", "#c98a4f", "#7d4a1e", 1.8) + L("M22 10 H42 V19 H22Z", "#8d97a0", "#4a535c", 1.8) + `</g>` + `<g transform="rotate(45 32 32)">` + L("M29.5 18 H34.5 V50 Q34.5 52 32 52 Q29.5 52 29.5 50Z", "#aebbc6", "#5f6c78", 1.8) + L("M25 8 Q24 17 30 18 H34 Q40 17 39 8 L36 8 L36 12 Q32 14 28 12 L28 8Z", "#c9d3dc", "#5f6c78", 1.8) + `</g>` + sparkle(52, 12, 3.4) + sparkle(12, 50, 2.6),
+  /* ---------- ENERJİ / ALTIN / ELMAS / KUTU ---------- */
+  E1: ART_SH + L("M36 6 L16 36 L30 36 L26 58 L48 26 L34 26Z", "#ffd84d", "#c98a10", 2.6) + L("M34 12 L22 32 L30 32", "none", "#fff3a8", 2) + sparkle(50, 12, 3.5),
+  E2: ART_SH + L("M20 14 H44 Q48 14 48 18 V52 Q48 56 44 56 H20 Q16 56 16 52 V18 Q16 14 20 14Z", "#4fd06a", "#24803a") + `<rect x="26" y="8" width="12" height="6" rx="2" fill="#9aa4ab" stroke="#5f6870" stroke-width="2"/>` + L("M20 40 H44 V52 Q44 53 43 53 H21 Q20 53 20 52Z", "#2fae4c", "none", 0) + L("M34 20 L26 34 L32 34 L29 46 L39 30 L33 30Z", "#fff", "#24803a", 1.4) + shine(22, 24, 2, 6, 0, .5),
+  E3: ART_SH + L("M14 38 Q6 38 8 30 Q10 22 20 24 Q22 12 34 12 Q46 12 48 24 Q58 24 56 33 Q54 40 46 38Z", "#f4f7fb", "#8a9db0") + L("M14 38 H46 Q40 36 34 38 Q26 35 20 38Z", "#d5dfe9", "none", 0) + L("M34 34 L24 48 L31 48 L27 60 L42 42 L35 42 L38 34Z", "#ffd84d", "#c98a10", 2) + shine(26, 18, 6, 2.6, -10),
+  E4: ART_SH + [...Array(12)].map((_, i) => `<g transform="rotate(${i * 30} 32 30)">` + L("M32 4 L35 12 L29 12Z", "#ffb000", "#c97a00", 1.4) + `</g>`).join("") + C(32, 30, 15, "#ffd84d", "#c98a10", 2.4) + C(32, 30, 10, "#ffe680", "none", 0) + L("M26 32 Q32 37 38 32", "none", "#c97a00", 2) + `<circle cx="27" cy="27" r="1.6" fill="#7a4a00"/><circle cx="37" cy="27" r="1.6" fill="#7a4a00"/>` + shine(25, 22, 4, 2),
+  C1: ART_SH + E(32, 34, 18, 18, "#e8a417", "#a86a00") + E(32, 32, 18, 18, "#ffc83d", "#a86a00") + E(32, 32, 12.5, 12.5, "#ffd96a", "#d99a10", 1.6) + L(starP(32, 32, 8), "#ffe9a0", "#c98a10", 1.6) + shine(24, 24, 4, 2),
+  C2: ART_SH + [52, 46, 40, 34].map(y => E(32, y, 18, 6, "#ffc83d", "#a86a00") + E(32, y + 2, 18, 6, "none", "none", 0)).join("") + E(32, 28, 18, 6, "#ffd96a", "#a86a00") + E(18, 42, 9, 9, "#ffc83d", "#a86a00") + E(18, 42, 5.5, 5.5, "#ffe080", "#d99a10", 1.2) + shine(26, 26, 6, 1.4, 0) + sparkle(48, 16, 3.4),
+  C3: ART_SH + L("M18 30 Q10 42 14 52 Q20 58 32 58 Q44 58 50 52 Q54 42 46 30Z", "#c9874a", "#7d4a1e") + L("M22 22 L42 22 L46 30 L18 30Z", "#b5733a", "#7d4a1e") + L("M20 30 Q32 34 44 30", "none", "#e85d5d", 3) + E(32, 18, 10, 5, "#ffc83d", "#a86a00", 1.8) + C(24, 16, 4, "#ffd96a", "#a86a00", 1.4) + C(40, 15, 4, "#ffd96a", "#a86a00", 1.4) + L(starP(32, 44, 6), "#ffd96a", "#a86a00", 1.4) + shine(20, 42, 2, 5, 10, .4),
+  C4: ART_SH + L("M24 10 H40 V16 Q50 24 50 36 Q50 52 32 56 Q14 52 14 36 Q14 24 24 16Z", "#d9773e", "#8f4a22") + L("M16 30 Q32 36 48 30 M15 40 Q32 46 49 40", "none", "#f6c26b", 2.4) + `<rect x="22" y="7" width="20" height="5" rx="2" fill="#c4652f" stroke="#8f4a22" stroke-width="2"/>` + [[26, 6], [34, 3], [40, 7]].map(([x, y]) => E(x, y, 5, 5, "#ffc83d", "#a86a00", 1.6)).join("") + shine(22, 26, 2.4, 6, 10, .45) + sparkle(52, 14, 3.4) + sparkle(12, 18, 2.4),
+  D1: ART_SH + L("M18 22 L26 12 H38 L46 22 L32 54Z", "#5cc8f5", "#1d6fa8") + L("M18 22 H46 M26 12 L30 22 L32 54 M38 12 L34 22", "none", "#1d6fa8", 1.4) + L("M18 22 L30 22 L32 54Z", "#8fdcff", "none", 0) + L("M26 12 H38 L34 22 H30Z", "#bdeaff", "none", 0) + sparkle(44, 12, 3.4),
+  D2: ART_SH + [[20, 32, .8], [44, 32, .8], [32, 22, 1]].map(([x, y, s]) => `<g transform="translate(${x},${y}) scale(${s})">` + L("M-14 -6 L-8 -14 H8 L14 -6 L0 22Z", "#5cc8f5", "#1d6fa8") + L("M-14 -6 L-2 -6 L0 22Z", "#8fdcff", "none", 0) + L("M-8 -14 H8 L4 -6 H-4Z", "#bdeaff", "none", 0) + `</g>`).join("") + sparkle(52, 12, 3.4) + sparkle(10, 18, 2.6),
+  D3: ART_SH + L("M8 54 Q10 44 20 42 Q28 38 34 40 Q44 38 50 42 Q58 46 56 54Z", "#8d97a0", "#59626b") + L("M14 50 Q22 46 30 47", "none", "#aeb7bf", 2) + [[20, 40, .7, "#5cc8f5"], [44, 40, .7, "#c77ddb"], [32, 30, 1, "#5cc8f5"], [26, 46, .55, "#7be08f"], [40, 47, .55, "#ff8aa0"]].map(([x, y, s, f]) => `<g transform="translate(${x},${y}) scale(${s})">` + L("M-14 -6 L-8 -14 H8 L14 -6 L0 22Z", f, "#2b4f70") + L("M-14 -6 L-2 -6 L0 22Z", "rgba(255,255,255,.35)", "none", 0) + `</g>`).join("") + sparkle(50, 14, 3.6) + sparkle(14, 22, 2.8) + sparkle(36, 8, 2.4),
+  X1: ART_SH + L("M12 28 H52 V54 Q52 56 50 56 H14 Q12 56 12 54Z", "#ff5d73", "#a81e3c") + L("M10 20 H54 V30 H10Z", "#ff7a8c", "#a81e3c") + L("M28 20 H36 V56 H28Z", "#ffd84d", "#c98a10", 1.8) + L("M32 20 Q22 6 16 12 Q14 20 32 20 Q50 20 48 12 Q42 6 32 20Z", "#ffd84d", "#c98a10", 1.8) + shine(18, 36, 2, 6, 0, .4),
+  X2: ART_SH + L("M24 14 Q24 8 32 8 Q40 8 40 14", "none", "#6b4022", 3.4) + L("M10 18 H54 Q58 18 58 22 V52 Q58 56 54 56 H10 Q6 56 6 52 V22 Q6 18 10 18Z", "#3ea0e0", "#1d5f96") + L("M18 18 V56 M46 18 V56", "none", "#c98a4f", 4) + L("M6 34 H58", "none", "#1d5f96", 1.6) + `<rect x="27" y="30" width="10" height="8" rx="2" fill="#ffd84d" stroke="#c98a10" stroke-width="1.6"/>` + [[26, 46, "#ff9f1c"], [38, 26, "#fff"]].map(([x, y, c]) => C(x, y, 3, c, "#1d5f96", 1.2)).join("") + shine(12, 26, 2, 5, 0, .4),
+};
+/* üreteçler: seviyeye göre süs (bronz, gümüş, altın, mavi taş) */
+const GEN_TRIM = ["#c98a4f", "#c9d3dc", "#ffc83d", "#5cc8f5"], GEN_TRIM_S = ["#7d4a1e", "#6d7b88", "#a86a00", "#1d6fa8"];
+const genArt = {
+  B: lv => ART_SH + L("M6 54 Q6 20 32 16 Q58 20 58 54Z", "#c9bfb0", "#7d7266") + [[14, 46], [24, 40], [38, 40], [48, 46], [18, 32], [44, 32], [30, 26]].map(([x, y]) => `<rect x="${x - 4}" y="${y - 2}" width="8" height="4" rx="2" fill="#b0a596"/>`).join("") + L("M20 54 V42 Q20 32 32 32 Q44 32 44 42 V54Z", "#3a2a22", GEN_TRIM_S[lv - 1], 3) + L("M20 54 V42 Q20 32 32 32 Q44 32 44 42 V54", "none", GEN_TRIM[lv - 1], 2.4) + L("M24 54 Q26 44 32 42 Q38 44 40 54Z", "#ff8a2a", "none", 0) + L("M27 54 Q29 47 32 46 Q35 47 37 54Z", "#ffd84d", "none", 0) + (lv >= 2 ? `<rect x="40" y="8" width="8" height="12" rx="1" fill="#b8532a" stroke="#7d3517" stroke-width="2"/>` : "") + (lv >= 3 ? sparkle(12, 18, 3) : "") + (lv >= 4 ? sparkle(54, 30, 3.4, "#bdeaff") : "") + shine(18, 26, 6, 2.6),
+  S: lv => ART_SH + L("M10 56 L50 8", "none", "#7b5a3a", 4) + L("M10 56 L50 8", "none", GEN_TRIM[lv - 1], 1.6) + C(20, 44, 6, "#5f6870", "#2b2f33", 2) + C(20, 44, 2.4, GEN_TRIM[lv - 1], "none", 0) + L("M50 8 Q56 20 52 34", "none", "#dfe6ee", 1.2) + `<g transform="translate(48,42) rotate(-20)">` + L("M-10 0 Q-2 -8 8 -4 Q12 -2 14 0 Q12 2 8 4 Q-2 8 -10 0Z", "#5cc8f5", "#1d6fa8", 1.8) + L("M-10 0 L-15 -4 L-15 4Z", "#5cc8f5", "#1d6fa8", 1.6) + `<circle cx="8" cy="-1" r="1.2" fill="#2b2b2b"/></g>` + (lv >= 3 ? sparkle(28, 14, 3) : "") + (lv >= 4 ? sparkle(12, 26, 3, "#bdeaff") : ""),
+  F: lv => ART_SH + L("M18 34 L46 34 L42 56 L22 56Z", "#d9773e", "#8f4a22") + L("M15 30 H49 V37 H15Z", "#c4652f", "#8f4a22", 1.8) + L("M15 33.5 H49", "none", GEN_TRIM[lv - 1], 2.4) + L("M32 31 V18", "none", "#3f8f2e", 2.6) + L("M32 26 Q20 26 16 16 Q28 14 32 24Z M32 22 Q44 22 48 12 Q36 10 32 20Z", "#6fcf55", "#2f7a24", 1.8) + C(32, 14, 5, lv >= 3 ? "#ff4d6d" : "#ffc83d", lv >= 3 ? "#a81e3c" : "#b07d1a", 1.6) + (lv >= 4 ? sparkle(50, 26, 3.4, "#bdeaff") : "") + shine(22, 44, 2, 5, 10, .35),
+};
+Object.assign(genArt, {
+  M: lv => ART_SH + L("M10 30 H54 L48 56 H16Z", "#d9a35f", "#8a5a2a") + [16, 22, 28, 34, 40, 46].map(x => L(`M${x} 32 L${x + 1.6} 54`, "none", "#b8793a", 1.6)).join("") + L("M12 40 H52 M14 48 H50", "none", "#b8793a", 1.6) + L("M8 28 H56 V33 H8Z", "#c98a4f", "#8a5a2a", 1.8) + L("M14 28 Q32 2 50 28", "none", "#8a5a2a", 3) + L("M14 28 Q32 2 50 28", "none", GEN_TRIM[lv - 1], 1.4) + C(22, 26, 6, "#f0334c", "#8f1424", 1.6) + C(34, 25, 6, "#ff9f1c", "#b8620a", 1.6) + C(44, 26, 5, "#ffe14d", "#c9a010", 1.6) + C(28, 20, 4, "#9b4fd0", "#5a2384", 1.4) + (lv >= 3 ? sparkle(54, 14, 3) : "") + (lv >= 4 ? sparkle(10, 18, 3, "#bdeaff") : ""),
+  K: lv => ART_SH + E(32, 54, 14, 3.4, "#c9874a", "#7d4a1e", 1.8) + L("M24 54 L22 46 H42 L40 54Z", "#e0a050", "#8a5a2a", 1.8) + L("M18 46 Q14 30 22 22 H42 Q50 30 46 46Z", "#e8a64a", "#8a5a2a") + L("M17 34 H47", "none", GEN_TRIM[lv - 1], 2.6) + L("M24 22 Q24 14 32 14 Q40 14 40 22", "#d99040", "#8a5a2a", 1.8) + E(32, 14, 6, 2.4, "#c9874a", "#8a5a2a", 1.6) + `<rect x="28" y="7" width="8" height="5" rx="1.6" fill="#8a5a2a"/>` + L("M18 30 Q8 30 10 22", "none", "#8a5a2a", 2.4) + L("M46 30 Q56 30 54 22", "none", "#8a5a2a", 2.4) + L("M44 40 H52 V43 H46", "#c9874a", "#8a5a2a", 1.6) + `<g transform="translate(32,4)">` + L("M-3 6 Q-6 -2 0 -4 Q4 -6 3 0", "none", "#c9d3dc", 1.4) + `</g>` + shine(24, 30, 2, 6, 10, .5) + (lv >= 3 ? sparkle(54, 46, 3) : "") + (lv >= 4 ? sparkle(10, 44, 3, "#bdeaff") : ""),
+  T: lv => ART_SH + L("M8 26 H56 V54 Q56 56 54 56 H10 Q8 56 8 54Z", "#e85d5d", "#a83838") + L("M8 26 L12 20 H52 L56 26Z", "#ff7a7a", "#a83838") + L("M22 20 V14 Q22 10 26 10 H38 Q42 10 42 14 V20", "none", "#4a535c", 3.4) + L("M8 36 H56", "none", "#a83838", 2) + `<rect x="27" y="32" width="10" height="8" rx="1.6" fill="${GEN_TRIM[lv - 1]}" stroke="${GEN_TRIM_S[lv - 1]}" stroke-width="1.4"/>` + shine(14, 44, 2, 5, 0, .4) + shine(20, 23, 6, 1.4, 0, .5) + (lv >= 3 ? sparkle(54, 12, 3) : "") + (lv >= 4 ? sparkle(10, 14, 3, "#bdeaff") : ""),
+});
+const BRICK = L("M6 30 L36 22 L58 30 L28 38Z", "#ff9a7a", "#9c3a22") + L("M6 30 L28 38 V52 L6 44Z", "#d9583a", "#9c3a22") + L("M28 38 L58 30 V44 L28 52Z", "#c24a2e", "#9c3a22") + L("M14 34 L20 36 M38 42 L46 40", "none", "#ffb79e", 1.6);
+const ciSVG = (art, cls = "ci") => `<svg viewBox="0 0 64 64" class="${cls}">${art.replace(ART_SH, "")}</svg>`;
+const itemSVG = code => {
+  const p = parse(code); if (!p) return "";
+  const art = ITEM_ART[p.ch + p.lv] || (genArt[p.ch] && genArt[p.ch](p.lv));
+  return art ? `<svg viewBox="0 0 64 64" class="ia">${art}</svg>` : "";
+};
+/* para birimleri için küçük simgeler */
+const IC = { co: ciSVG(ITEM_ART.C1), ge: ciSVG(ITEM_ART.D1), en: ciSVG(ITEM_ART.E1), br: ciSVG(BRICK) };
+
+/* =====================================================================
+   PARLAK 3B TARZ ÇİZİMLER (2. deneme)
+   Ortak renk geçişleri sayfaya bir kez eklenir (ART_DEFS); her çizim bunları kullanır.
+   ===================================================================== */
+const PAL = {
+  red: ["#ff9a9a", "#ec3b48", "#9a1220"], orange: ["#ffd08a", "#ff8f1f", "#b4500a"], yellow: ["#fff6b0", "#ffd43c", "#c48a0c"],
+  gold: ["#fff3b8", "#ffc12e", "#a46400"], green: ["#c4f59a", "#55c23e", "#21702a"], leaf: ["#b6ee90", "#5db84a", "#2d7428"],
+  blue: ["#b4e8ff", "#2fa2ea", "#11589a"], aqua: ["#dcf8ff", "#6ad0f6", "#1d78b0"], purple: ["#ecc4ff", "#a95fdb", "#56207f"],
+  pink: ["#ffd0e0", "#ff709f", "#b42d5a"], brown: ["#e8b484", "#a86a3a", "#5a3010"], bread: ["#ffe2a8", "#e6a44c", "#98561a"],
+  crust: ["#f6bb72", "#c47a30", "#6a3610"], cream: ["#ffffff", "#f8e8c8", "#c8a06a"], white: ["#ffffff", "#eef3f8", "#a6b6c6"],
+  steel: ["#ffffff", "#b4c2cc", "#55636f"], iron: ["#cfd7de", "#7c8892", "#353e46"], fish: ["#ffffff", "#c6d8e6", "#5f7c92"],
+  wood: ["#f0c08a", "#b8793a", "#663c14"], terra: ["#ffb07c", "#d8683a", "#863414"], stone: ["#f2ebe0", "#c4b8a8", "#776b5e"],
+  coral: ["#ffc0a8", "#ff7a5c", "#b03a22"], peach: ["#ffe0c4", "#ffa868", "#c0602e"], olive: ["#d8eaa0", "#8fb050", "#4a6420"],
+  skin1: ["#fff0e2", "#f6c9a4", "#c98a62"], skin2: ["#ffe2c6", "#e0a676", "#9a5e34"], skin3: ["#eab88a", "#b87848", "#6a3a1a"],
+  hairW: ["#ffffff", "#e4e8ee", "#9aa6b2"], hairB: ["#8a5a3a", "#4a2a16", "#22120a"], hairK: ["#5a5a66", "#26262e", "#0a0a10"],
+  hairR: ["#ffb070", "#d0642a", "#7a2e0c"], hairY: ["#fff0a0", "#f0c040", "#a87810"], navy: ["#6a8cc8", "#233f7a", "#0e1c3e"],
+};
+let ART_DEFS = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>`;
+for (const [k, [a, b, c]] of Object.entries(PAL)) {
+  ART_DEFS += `<radialGradient id="g-${k}" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="${a}"/><stop offset=".55" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></radialGradient>`;
+  ART_DEFS += `<linearGradient id="v-${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".5" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient>`;
+}
+ART_DEFS += `<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="shad" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3a2410" stop-opacity=".38"/><stop offset="1" stop-color="#3a2410" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowY" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffb000" stop-opacity="0"/></radialGradient>
+<radialGradient id="fire" cx="50%" cy="80%" r="70%"><stop offset="0" stop-color="#fff6a0"/><stop offset=".45" stop-color="#ffb52e"/><stop offset="1" stop-color="#ff4d1c"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dff4ff" stop-opacity=".75"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".35"/><stop offset="1" stop-color="#b8dcf0" stop-opacity=".8"/></linearGradient>
+</defs></svg>`;
+
+/* çizim yardımcıları */
+const g3 = k => `url(#g-${k})`, v3 = k => `url(#v-${k})`, dk = k => PAL[k][2];
+const P3 = (d, k, w = 1.6, lin) => `<path d="${d}" fill="${lin ? v3(k) : g3(k)}" stroke="${dk(k)}" stroke-width="${w}" stroke-linejoin="round" stroke-opacity=".85"/>`;
+const O3 = (cx, cy, rx, ry, k, w = 1.6, a = 0) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${g3(k)}" stroke="${dk(k)}" stroke-width="${w}" stroke-opacity=".85"${a ? ` transform="rotate(${a} ${cx} ${cy})"` : ""}/>`;
+const ST3 = (d, c, w) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const HL = (cx, cy, rx, ry, a = -30, o = .9) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="url(#gloss)" opacity="${o}" transform="rotate(${a} ${cx} ${cy})"/>`;
+const DOT = (cx, cy, r, c, o = 1) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${c}" opacity="${o}"/>`;
+const SH3 = (w = 19, y = 57) => `<ellipse cx="32" cy="${y}" rx="${w}" ry="4.2" fill="url(#shad)"/>`;
+const SPK = (x, y, r = 3.2) => `<path d="M${x} ${y - r} Q${x + r * .16} ${y - r * .16} ${x + r} ${y} Q${x + r * .16} ${y + r * .16} ${x} ${y + r} Q${x - r * .16} ${y + r * .16} ${x - r} ${y} Q${x - r * .16} ${y - r * .16} ${x} ${y - r}Z" fill="#fff"/>`;
+const sesame = (pts, c = "#fff4d8") => pts.map(([x, y, a = 25]) => `<ellipse cx="${x}" cy="${y}" rx="1.2" ry=".65" fill="${c}" transform="rotate(${a} ${x} ${y})"/>`).join("");
+const star5 = (x, y, r) => { let d = ""; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .45 : r; d += (i ? "L" : "M") + (x + Math.cos(a) * rr).toFixed(1) + " " + (y + Math.sin(a) * rr).toFixed(1); } return d + "Z"; };
+
+const ART3D = {
+  /* ---------- FIRIN ---------- */
+  b1: SH3(17) + [[-22, 26], [-8, 32], [8, 32], [22, 26]].map(([a, len]) => {
+    let s = `<g transform="rotate(${a * .8} 32 56)">` + ST3(`M32 56 V${56 - len - 8}`, "#b08a2a", 2.6);
+    for (let i = 0; i < 6; i++) { const y = 56 - len - 5 + i * 4.6; s += O3(28.2, y, 3, 5, "gold", 1, -30) + O3(35.8, y, 3, 5, "gold", 1, 30); }
+    return s + O3(32, 56 - len - 8, 2.8, 4.6, "gold", 1) + ST3(`M32 ${56 - len - 12} V${56 - len - 20}`, "#d8b048", 1) + `</g>`;
+  }).join("") + P3("M21 43 Q32 49 43 43 L44 49 Q32 55 20 49Z", "red", 1.4) + HL(28, 45, 5, 1.2, 0),
+  b2: SH3(18) + P3("M11 45 Q9 28 24 22 Q32 17 42 21 Q55 28 53 43 Q51 54 32 54 Q13 54 11 45Z", "cream", 1.6) + ST3("M19 37 Q26 30 35 33", "#e2c896", 2) + ST3("M30 45 Q38 41 45 44", "#e2c896", 1.8) + HL(25, 28, 9, 4.4) + [[18, 42], [41, 29], [45, 40], [27, 48], [36, 38], [22, 33]].map(([x, y]) => DOT(x, y, .9, "#fff")).join(""),
+  b3: SH3(22) + P3("M7 41 Q7 24 32 22 Q57 24 57 41 Q57 53 32 53 Q7 53 7 41Z", "bread") + [17, 29, 41].map(x => P3(`M${x - 5} 35 Q${x} 26 ${x + 7} 29 Q${x + 2} 33 ${x - 5} 35Z`, "cream", 1)).join("") + HL(20, 28, 9, 3.4, -12),
+  b4: SH3(22) + P3("M7 40 Q7 18 32 16 Q57 18 57 40 Q57 55 32 55 Q7 55 7 40Z", "crust") + P3("M19 24 Q32 34 45 46 L42 49 Q30 37 16 27Z M45 24 L48 27 Q34 37 22 49 L19 46 Q31 34 45 24Z", "cream", 1) + HL(20, 24, 9, 4) + sesame([[14, 36], [24, 20], [41, 21], [50, 33], [36, 51], [22, 49], [50, 44], [13, 44]]),
+  b5: SH3(21) + [[19, 46, 12], [45, 46, 12], [32, 33, 13]].map(([x, y, r]) => P3(`M${x - r} ${y + 5} Q${x - r - 1} ${y - r} ${x} ${y - r - 1} Q${x + r + 1} ${y - r} ${x + r} ${y + 5} Q${x} ${y + 9} ${x - r} ${y + 5}Z`, "bread") + HL(x - 4, y - 6, 4.4, 2.2) + sesame([[x - 3, y - 8], [x + 3, y - 7], [x, y - 3], [x + 6, y - 2], [x - 6, y - 2]], "#2a2622")).join(""),
+  b6: SH3(24) + O3(32, 45, 27, 10, "white") + `<ellipse cx="32" cy="43" rx="22" ry="7" fill="#f4f8fb"/>` + P3("M32 41 m-19 0 a19 8 0 1 0 38 0 a19 8 0 1 0 -38 0", "bread") + ST3("M32 39 m-13 0 a13 5 0 1 0 26 0 a13 5 0 1 0 -26 0", "#b87428", 2.2) + ST3("M32 38.4 m-7 0 a7 2.8 0 1 0 14 0", "#b87428", 2) + sesame([[21, 37], [29, 34], [40, 35], [45, 41], [25, 44], [36, 45], [33, 40]]) + HL(24, 35, 7, 2, -8),
+  b7: SH3(22) + P3("M9 50 L9 33 L47 18 L55 29 L55 46 L17 55Z", "cream", 1.4) + P3("M9 33 L47 18 L55 29 L17 44Z", "pink", 1.2) + P3("M17 44 L55 29 L55 46 L17 55Z", "cream", 1.2) + P3("M9 33 L17 44 L17 55 L9 50Z", "bread", 1.2) + ST3("M17 48.6 L55 34", "#ff86a6", 2.8) + ST3("M17 52.4 L55 39.8", "#ffd36a", 2) + O3(38, 22, 6, 6, "red", 1.4) + ST3("M38 16 l-2 -4 M38 16 l3 -3", "#3e8f2e", 1.8) + HL(36, 19.6, 2.4, 1.4, 0) + HL(26, 30, 10, 1.6, -22, .7),
+  b8: SH3(22) + P3("M11 55 V42 Q32 47 53 42 V55 Q32 60 11 55Z", "white", 1.4) + O3(32, 42, 21, 4.6, "white", 1.2) + P3("M17 42 V30 Q32 34 47 30 V42", "white", 1.2) + O3(32, 30, 15, 3.4, "white", 1.2) + P3("M22 30 V20 Q32 23 42 20 V30", "white", 1.2) + O3(32, 20, 10, 2.6, "white", 1.2)
+    + [[15, 51], [23, 52.6], [32, 53], [41, 52.6], [49, 51], [21, 39], [29, 40], [37, 40], [44, 38.4], [27, 27.6], [35, 27.6]].map(([x, y]) => O3(x, y, 1.9, 1.9, "pink", .8)).join("") + ST3("M12 46 Q32 51 52 46", "#ffc2d6", 1.4) + P3("M32 18 C28 11 21 15 25 20 L32 25 L39 20 C43 15 36 11 32 18Z", "red", 1.4) + HL(16, 46, 3, 5, 0, .7) + HL(28, 15, 2, 1.2, 0),
+  /* ---------- DENİZ ---------- */
+  s1: SH3(17) + P3("M32 52 L13 30 Q12 11 32 11 Q52 11 51 30Z", "coral") + [-14, -7, 0, 7, 14].map(d => ST3(`M32 50 L${32 + d * 1.25} 14`, "#e2603e", 1.6)).join("") + P3("M25 50 L39 50 L37 56 L27 56Z", "peach", 1.4) + HL(24, 20, 6, 3),
+  s2: SH3(18) + P3("M44 17 Q59 30 49 46 Q39 57 22 51 Q13 47 15 40 Q26 44 34 38 Q42 30 36 22Z", "coral") + [[40, 24], [45, 33], [42, 41], [34, 47], [24, 48]].map(([x, y]) => ST3(`M${x - 2} ${y - 4} Q${x + 4} ${y} ${x - 1} ${y + 4}`, "#d24e32", 1.6)).join("") + P3("M15 40 L6 35 L8 45Z", "coral", 1.4) + ST3("M40 20 Q30 7 17 9 M42 19 Q36 5 25 3", "#b03a22", 1.4) + DOT(41, 22.6, 1.9, "#1a1a1a") + DOT(41.6, 22, .6, "#fff") + HL(47, 30, 2.6, 6, -20),
+  s3: SH3(22) + [[0, 0], [4, 12]].map(([dx, dy]) => `<g transform="translate(${dx},${dy})">` + P3("M7 30 Q22 19 41 24 Q51 26 55 30 Q51 34 41 36 Q22 41 7 30Z", "fish") + `<path d="M9 29 Q24 20 41 24 Q51 26 55 30 Q41 27 26 28 Q16 29 9 29Z" fill="${v3("blue")}" opacity=".9"/>` + P3("M7 30 L1 23 L2 37Z", "aqua", 1.3) + DOT(47, 29, 1.8, "#1a1a1a") + DOT(47.5, 28.4, .6, "#fff") + HL(30, 32, 10, 1.4, 0, .8) + `</g>`).join(""),
+  s4: SH3(22) + P3("M7 32 Q19 11 40 15 Q55 20 57 32 Q55 45 40 49 Q19 53 7 32Z", "fish") + `<path d="M8 31 Q20 12 40 15 Q31 24 28 32 Q20 32 8 31Z" fill="${v3("steel")}" opacity=".75"/>` + P3("M7 32 L0 21 L1 43Z", "steel", 1.4) + P3("M25 15 Q30 6 39 13", "steel", 1.4) + ST3("M44 21 Q46.6 28 44 35", "#f0b72e", 3.2) + O3(50, 28, 2.8, 2.8, "white", 1) + DOT(50.6, 28, 1.5, "#1a1a1a") + HL(27, 40, 11, 2.4, -8) + P3("M28 47 Q30 53 37 51", "steel", 1.2),
+  s5: SH3(22) + ST3("M14 30 Q6 22 10 14 M50 30 Q58 22 54 14", "#9a1e16", 2.8) + P3("M5 16 Q5 7 14 9 L11 16 L17 18 Q12 25 5 16Z M59 16 Q59 7 50 9 L53 16 L47 18 Q52 25 59 16Z", "red", 1.4) + [-1, 1].map(sg => [0, 6, 12].map(o => ST3(`M${32 + sg * 16} ${40 + o * .4} L${32 + sg * (24 + o * .3)} ${46 + o}`, "#b8261c", 2.6)).join("")).join("") + O3(32, 38, 19, 13.4, "red") + ST3("M24 26 V19 M40 26 V19", "#9a1e16", 2.2) + O3(24, 18, 3.4, 3.4, "white", 1) + O3(40, 18, 3.4, 3.4, "white", 1) + DOT(24.6, 18.4, 1.7, "#1a1a1a") + DOT(40.6, 18.4, 1.7, "#1a1a1a") + ST3("M27 43 Q32 46 37 43", "#7a120c", 1.8) + HL(25, 32, 8, 3.4),
+  s6: SH3(18) + ST3("M27 18 Q18 18 14 26 M37 18 Q46 18 50 26", "#9a1e16", 3.2) + P3("M3 26 Q3 13 14 15 L12 21 L18 24 Q16 33 8 33 Q3 31 3 26Z M61 26 Q61 13 50 15 L52 21 L46 24 Q48 33 56 33 Q61 31 61 26Z", "red", 1.4) + P3("M32 7 Q43 9 42 22 L38 45 Q32 51 26 45 L22 22 Q21 9 32 7Z", "red") + [26, 32, 38].map(y => ST3(`M25 ${y} Q32 ${y + 3} 39 ${y}`, "#b8261c", 1.6)).join("") + P3("M27 46 L19 57 Q32 52 45 57 L37 46Z", "coral", 1.4) + ST3("M29 8 Q22 1 13 3 M35 8 Q42 1 51 3", "#9a1e16", 1.3) + DOT(28.6, 13, 1.7, "#1a1a1a") + DOT(35.4, 13, 1.7, "#1a1a1a") + HL(29, 24, 2.6, 8, 0) + HL(8, 21, 2.6, 1.6, 0),
+  s7: SH3(15) + P3("M32 5 L45 18 L41 22 L41 36 Q32 41 23 36 L23 22 L19 18Z", "peach") + [21, 25.6, 30.2, 34.8, 39.4, 44].map((x, i) => ST3(`M${x} 36 Q${x + (i % 2 ? 4 : -4)} 46 ${x + (i - 2.5) * 1.7} 56`, "#e48a70", 3.6)).join("") + O3(27, 30, 3.4, 3.4, "white", 1) + O3(37, 30, 3.4, 3.4, "white", 1) + DOT(27.5, 30.6, 1.7, "#1a1a1a") + DOT(37.5, 30.6, 1.7, "#1a1a1a") + [[28, 14], [34, 20], [30, 24], [36, 12]].map(([x, y]) => DOT(x, y, 1.2, "#e8846c")).join("") + HL(28, 16, 2.6, 6, 20),
+  s8: SH3(22) + [[-20, 8, 0], [-12, 14, 1], [-3, 16, 0], [6, 16, 1], [14, 14, 0], [21, 8, 1]].map(([dx, dy, k]) => { const d = `M${32 + dx * .45} 36 Q${32 + dx} ${36 + dy} ${32 + dx * 1.2} ${46 + dy * .4} Q${32 + dx * 1.3 + (k ? 4 : -4)} 52 ${32 + dx * 1.05 + (k ? 6 : -6)} 48`; return ST3(d, "#6a2a8a", 6.6) + ST3(d, "#b56ad8", 4.4); }).join("")
+    + P3("M13 30 Q11 7 32 7 Q53 7 51 30 Q49 41 32 41 Q15 41 13 30Z", "purple") + O3(25, 27, 4.6, 4.6, "white", 1) + O3(39, 27, 4.6, 4.6, "white", 1) + DOT(25.8, 28, 2.4, "#1a1a1a") + DOT(39.8, 28, 2.4, "#1a1a1a") + DOT(26.6, 27, .8, "#fff") + DOT(40.6, 27, .8, "#fff") + ST3("M29 34.4 Q32 36.6 35 34.4", "#56207f", 1.8) + DOT(19, 33, 2.4, "#ff8ab3", .7) + DOT(45, 33, 2.4, "#ff8ab3", .7) + HL(24, 15, 8, 4) + [[39, 14], [43, 18], [36, 19]].map(([x, y]) => DOT(x, y, 1.5, "#e6b4f8")).join(""),
+  /* ---------- ÇİÇEK ---------- */
+  f1: SH3(19) + P3("M13 53 Q13 41 32 41 Q51 41 51 53Z", "brown") + ST3("M32 44 Q31 34 32 28", "#2d7428", 3.2) + P3("M32 32 Q21 34 17 23 Q28 19 32 30Z", "leaf", 1.4) + P3("M32 28 Q40 17 49 21 Q45 32 32 30Z", "green", 1.4) + HL(23, 25, 4, 1.4) + HL(42, 22, 3, 1.2, 20) + [[21, 48], [37, 46], [43, 50]].map(([x, y]) => DOT(x, y, 1.1, "#d6a070")).join(""),
+  f2: SH3(16) + P3("M17 34 L47 34 L43 55 L21 55Z", "terra") + P3("M15 31 H49 V37 H15Z", "terra", 1.4) + ST3("M32 33 V19", "#2d7428", 3) + [[-1, 26, 13, 20], [1, 26, 51, 18], [-1, 20, 17, 9], [1, 20, 47, 7]].map(([sg, y, x, ty]) => P3(`M32 ${y} Q${(32 + x) / 2} ${ty - 2} ${x} ${ty + 2} Q${(32 + x) / 2} ${y + 4} 32 ${y}Z`, sg < 0 ? "leaf" : "green", 1.3)).join("") + HL(22, 43, 2.4, 6, 10, .7),
+  f3: SH3(15) + ST3("M32 34 Q34 46 28 56", "#2d7428", 3.4) + [0, 90, 180, 270].map(a => `<g transform="rotate(${a + 45} 32 30)">` + P3("M32 30 Q21 22 23 13 Q27 8 32 13 Q37 8 41 13 Q43 22 32 30Z", "green", 1.4) + ST3("M32 29 L32 16", "#9ae07a", 1.4) + `</g>`).join("") + O3(32, 30, 2.6, 2.6, "leaf", 1) + HL(23, 21, 4, 1.8),
+  f4: SH3(15) + ST3("M32 34 Q31 46 32 56", "#2d7428", 3.4) + P3("M32 52 Q17 46 15 29 Q28 33 32 46Z", "green", 1.4) + P3("M32 50 Q47 44 49 33 Q38 35 32 46Z", "leaf", 1.4) + P3("M19 17 Q19 35 32 37 Q45 35 45 17 L38 24 L32 10 L26 24Z", "red") + P3("M26 24 L32 10 L38 24 Q36 33 32 35 Q28 33 26 24Z", "pink", 1.2) + HL(24, 24, 2.4, 6, 10),
+  f5: SH3(15) + ST3("M32 36 Q31 46 32 56", "#2d7428", 3.4) + P3("M31 48 Q19 46 17 37 Q28 37 31 46Z", "green", 1.4) + P3("M33 44 Q45 40 47 31 Q36 33 33 42Z", "leaf", 1.4) + O3(32, 23, 15, 14.4, "red") + ST3("M32 23 m-9 0 a9 8 0 1 1 18 0", "#b01c30", 2) + ST3("M26 24 Q28 15 37 18 Q41 24 34 28 Q28 30 28 24 Q30 20 34 22", "#b01c30", 1.8) + ST3("M19 30 Q24 36 32 37 Q40 36 45 30", "#b01c30", 1.6) + HL(25, 15, 5, 2.6),
+  f6: SH3(15) + ST3("M32 36 Q31 46 32 56", "#2d7428", 3.6) + P3("M31 48 Q17 48 13 37 Q26 35 31 46Z", "green", 1.4) + [...Array(14)].map((_, i) => `<g transform="rotate(${i * 25.7} 32 23)">` + P3("M32 23 Q27.6 11 32 3 Q36.4 11 32 23Z", "yellow", 1) + `</g>`).join("") + O3(32, 23, 9.6, 9.6, "brown", 1.4) + [...Array(12)].map((_, i) => DOT((32 + Math.cos(i * 2.4) * (i % 3 + 2) * 1.8).toFixed(1), (23 + Math.sin(i * 2.4) * (i % 3 + 2) * 1.8).toFixed(1), .9, "#e0a868")).join("") + HL(28, 19, 3, 1.6),
+  f7: SH3(14) + P3("M17 29 L47 29 L37 57 L27 57Z", "cream", 1.4) + P3("M15 25 Q11 21 13 14 Q20 18 20 25Z M49 25 Q53 21 51 14 Q44 18 44 25Z", "green", 1.2) + [[22, 21, "red"], [42, 21, "yellow"], [32, 13, "purple"], [27, 28, "pink"], [37, 28, "white"]].map(([x, y, k]) => O3(x, y, 7, 7, k, 1.3) + DOT(x, y, 2.2, dk(k), .55) + HL(x - 2, y - 3, 2.4, 1.2, 0)).join("") + P3("M25 43 Q32 39 39 43 L37 48 Q32 45 27 48Z", "red", 1.2),
+  f8: SH3(15) + P3("M19 42 L45 42 L42 57 L22 57Z", "terra") + P3("M17 39 H47 V45 H17Z", "terra", 1.4) + ST3("M30 41 Q29 32 26 26 M34 41 Q35 32 38 26 M32 34 Q32 28 32 22", "#6a4422", 3.4) + O3(21, 22, 12, 7.6, "olive", 1.4) + O3(43, 20, 12, 8, "olive", 1.4) + O3(32, 12, 12, 7.6, "olive", 1.4) + [[17, 22], [25, 18], [40, 22], [47, 18], [30, 11], [36, 14], [21, 25]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="1.7" ry="2.3" fill="#3e2050"/>`).join("") + HL(27, 9, 5, 2) + HL(39, 16, 4, 1.6) + HL(24, 47, 2, 5, 0, .6),
+  /* ---------- PARA, ELMAS, ENERJİ, KUTU ---------- */
+  /* ---------- ETKİNLİK ---------- */
+  v1: SH3(15) + P3("M22 30 L42 38 L24 57 Q18 58 18 52Z", "purple") + ST3("M22 40 L33 46 M20 49 L26 53", "#ffd43c", 2.6) + O3(32, 34, 11, 4.6, "gold", 1.2, 22) + [[20, 14, "red"], [34, 9, "yellow"], [47, 16, "blue"], [50, 30, "green"], [28, 21, "pink"], [41, 23, "orange"]].map(([x, y, k], i) => i % 2 ? O3(x, y, 3, 3, k, 1) : `<g transform="rotate(${i * 25} ${x} ${y})"><rect x="${x - 3}" y="${y - 3}" width="6" height="6" rx="1.4" fill="${g3(k)}" stroke="${dk(k)}" stroke-width="1"/></g>`).join("") + SPK(12, 26, 3) + SPK(54, 44, 3),
+  v2: SH3(13) + ST3("M21 34 Q24 46 32 56 M43 34 Q40 46 32 56 M32 40 V56", "#8a97a4", 1.3) + O3(19, 23, 10, 12.4, "blue") + O3(45, 23, 10, 12.4, "yellow") + O3(32, 23, 12, 15, "red") + P3("M29 38 L35 38 L32 34Z", "red", 1) + HL(28, 16, 4, 6, 25) + HL(15, 18, 2.4, 4, 25) + HL(47, 17, 2.4, 4, 25),
+  v3: SH3(13) + ST3("M32 4 V11", "#5a3010", 2) + P3("M22 11 H42 V16 H22Z", "gold", 1.4) + `<circle cx="32" cy="31" r="25" fill="url(#glowY)" opacity=".55"/>` + P3("M22 16 Q8 31 22 46 H42 Q56 31 42 16Z", "red") + ST3("M27 16 Q19 31 27 46 M37 16 Q45 31 37 46 M32 16 V46", "#ffb52e", 1.5) + P3("M22 46 H42 V50 H22Z", "gold", 1.4) + ST3("M28 51 V58 M32 51 V60 M36 51 V58", "#ffc12e", 1.8) + HL(23, 24, 3, 7, 14),
+  v4: SH3(12) + P3("M34 4 L54 22 L32 44 L16 20Z", "aqua") + `<path d="M34 4 L54 22 L33 23Z" fill="${g3("yellow")}"/><path d="M33 23 L54 22 L32 44Z" fill="${g3("red")}"/><path d="M34 4 L33 23 L16 20Z" fill="${g3("green")}"/>` + ST3("M34 4 L32 44 M16 20 L54 22", "#5a3010", 1.6) + ST3("M32 44 Q22 49 30 53 Q38 56 28 61", "#7b5a3a", 1.5) + P3("M27 47 l-6 -3 v7Z M28 47 l6 -3 v7Z", "pink", 1) + P3("M33 55 l-5 -3 v6Z M34 55 l6 -3 v6Z", "orange", 1) + HL(28, 14, 6, 2, -35),
+  v5: SH3(21) + P3("M11 24 V46 Q11 56 32 56 Q53 56 53 46 V24Z", "red") + ST3("M13 28 L20 52 L28 31 L36 54 L44 31 L51 49", "#ffe28a", 2) + O3(32, 24, 21, 8, "cream", 2) + P3("M11 46 Q32 58 53 46 V50 Q50 57 32 57 Q14 57 11 50Z", "gold", 1.2) + ST3("M12 6 L30 21 M52 6 L36 21", "#5a3010", 4.4) + ST3("M12 6 L30 21 M52 6 L36 21", "#d9a05a", 2.4) + O3(30, 21, 3.4, 3.4, "cream", 1) + O3(36, 21, 3.4, 3.4, "cream", 1) + HL(17, 39, 2.4, 8, 0, .6),
+  v6: SH3(19) + ST3("M18 14 Q5 14 9 25 Q12 33 23 33 M46 14 Q59 14 55 25 Q52 33 41 33", "#a46400", 5) + ST3("M18 14 Q5 14 9 25 Q12 33 23 33 M46 14 Q59 14 55 25 Q52 33 41 33", "#ffc12e", 2.8) + P3("M16 8 H48 Q48 36 32 39 Q16 36 16 8Z", "gold") + P3("M28 38 H36 L38 48 H26Z", "gold", 1.4) + P3("M19 48 H45 V56 H19Z", "blue", 1.4) + O3(32, 8, 16, 3.6, "yellow", 1.2) + P3(star5(32, 22, 8), "red", 1.2) + HL(22, 18, 2.6, 8, 8) + SPK(52, 8, 4) + SPK(9, 40, 3),
+  E1: SH3(13) + P3("M36 5 L15 36 L30 36 L26 59 L49 25 L34 25Z", "yellow", 2) + HL(28, 22, 3, 10, 34) + SPK(50, 12, 4),
+  C1: SH3(17) + O3(32, 35, 19, 19, "gold", 1.8) + O3(32, 32.6, 19, 19, "gold", 1.8) + O3(32, 32.6, 13.4, 13.4, "yellow", 1.2) + P3(star5(32, 33, 8), "gold", 1.2) + HL(24, 23, 7, 3.4) + SPK(50, 14, 3.4),
+  C2: SH3(20) + [50, 44, 38, 32].map(y => O3(36, y + 2.4, 17, 6, "gold", 1.4) + `<rect x="19" y="${y}" width="34" height="2.4" fill="${g3("gold")}"/>` + O3(36, y, 17, 6, "gold", 1.4)).join("") + O3(36, 30, 11, 3.6, "yellow", 1) + O3(16, 44, 10, 10, "gold", 1.4) + O3(16, 44, 6.4, 6.4, "yellow", 1) + P3(star5(16, 44, 4), "gold", .8) + HL(30, 28, 8, 1.6, 0) + SPK(52, 14, 3.6),
+  D1: SH3(14) + P3("M17 22 L26 11 H38 L47 22 L32 55Z", "aqua", 1.8) + `<path d="M17 22 L29 22 L32 55Z" fill="#fff" opacity=".35"/><path d="M26 11 H38 L34 22 H30Z" fill="#fff" opacity=".55"/>` + ST3("M17 22 H47 M29 22 L32 55 M35 22 L32 55", "#1d78b0", 1) + SPK(46, 12, 4) + SPK(14, 36, 2.6),
+  X1: SH3(21) + P3("M11 28 H53 V54 Q53 57 50 57 H14 Q11 57 11 54Z", "red") + P3("M9 19 H55 V30 H9Z", "red", 1.6) + P3("M28 19 H36 V57 H28Z", "gold", 1.2) + P3("M32 19 Q21 4 15 11 Q13 20 32 19 Q51 20 49 11 Q43 4 32 19Z", "gold", 1.4) + HL(18, 36, 3, 8, 0, .6) + HL(22, 22, 9, 1.8, 0, .8),
+  X2: SH3(23) + ST3("M24 14 Q24 7 32 7 Q40 7 40 14", "#5a3010", 3.6) + P3("M10 17 H54 Q59 17 59 22 V52 Q59 57 54 57 H10 Q5 57 5 52 V22 Q5 17 10 17Z", "blue") + ST3("M18 17 V57 M46 17 V57", "#c08240", 4.4) + ST3("M5 34 H59", "#11589a", 1.4) + P3("M27 30 H37 V38 H27Z", "gold", 1.2) + O3(25, 47, 3.2, 3.2, "orange", 1) + O3(39, 25, 3.2, 3.2, "white", 1) + HL(12, 26, 2.4, 6, 0, .6) + HL(32, 20, 18, 1.6, 0, .7),
+};
+/* üreteçler (bronz → gümüş → altın → mavi taş) */
+const TRIM3 = ["wood", "steel", "gold", "aqua"];
+const GEN3 = {
+  B: lv => SH3(26) + P3("M5 55 Q5 18 32 14 Q59 18 59 55Z", "stone", 1.8) + [[13, 47], [24, 41], [40, 41], [51, 47], [17, 32], [47, 32], [31, 25], [22, 22], [42, 22]].map(([x, y]) => `<rect x="${x - 4.4}" y="${y - 2.2}" width="8.8" height="4.4" rx="2.2" fill="#a89b8a" opacity=".55"/>`).join("")
+    + `<path d="M19 55 V42 Q19 31 32 31 Q45 31 45 42 V55Z" fill="#2a1a12"/>` + ST3("M19 55 V42 Q19 31 32 31 Q45 31 45 42 V55", dk(TRIM3[lv - 1]), 5.4) + ST3("M19 55 V42 Q19 31 32 31 Q45 31 45 42 V55", g3(TRIM3[lv - 1]), 3.4)
+    + `<ellipse cx="32" cy="50" rx="11" ry="7" fill="url(#glowY)"/><path d="M23 55 Q25 44 32 41 Q39 44 41 55Z" fill="url(#fire)"/><path d="M27 55 Q29 48 32 46 Q35 48 37 55Z" fill="#fff6a0"/>` + (lv >= 2 ? P3("M40 6 H50 V20 H40Z", "terra", 1.4) : "") + (lv >= 3 ? SPK(10, 18, 3.4) : "") + (lv >= 4 ? SPK(55, 30, 3.8) : "") + HL(17, 26, 9, 3.6, -30, .8),
+  S: lv => SH3(20) + ST3("M9 57 L51 7", "#5a3010", 5.6) + ST3("M9 57 L51 7", g3(TRIM3[lv - 1]), 3.2) + O3(19, 45, 7, 7, "iron", 1.6) + O3(19, 45, 2.8, 2.8, TRIM3[lv - 1], 1) + ST3("M51 7 Q57 20 53 35", "#d6e2ec", 1.3)
+    + `<g transform="translate(48,43) rotate(-20)">` + P3("M-11 0 Q-2 -9 9 -4 Q13 -2 15 0 Q13 2 9 4 Q-2 9 -11 0Z", "blue", 1.4) + P3("M-11 0 L-17 -5 L-17 5Z", "aqua", 1.2) + DOT(9, -1, 1.4, "#1a1a1a") + HL(0, -3, 6, 1.4, 0) + `</g>` + (lv >= 3 ? SPK(28, 13, 3.4) : "") + (lv >= 4 ? SPK(11, 26, 3.4) : ""),
+  F: lv => SH3(18) + P3("M17 34 L47 34 L43 57 L21 57Z", "terra") + P3("M14 30 H50 V38 H14Z", "terra", 1.4) + `<rect x="14" y="32.6" width="36" height="2.8" fill="${g3(TRIM3[lv - 1])}"/>` + ST3("M32 31 V17", "#2d7428", 3) + P3("M32 26 Q19 26 15 15 Q28 13 32 24Z", "leaf", 1.3) + P3("M32 22 Q45 22 49 11 Q36 9 32 20Z", "green", 1.3) + O3(32, 13, 5.6, 5.6, lv >= 3 ? "red" : "yellow", 1.3) + HL(30, 11, 2, 1.2, 0) + (lv >= 4 ? SPK(51, 27, 3.6) : "") + HL(22, 44, 2.4, 6, 10, .7),
+};
+
+/* ---------- KARAKTERLER (sipariş kartlarındaki yüzler) ---------- */
+const face = o => {
+  const sk = o.skin || "skin1", bg = o.bg || "aqua";
+  let s = `<circle cx="32" cy="32" r="31" fill="${g3(bg)}"/><circle cx="32" cy="32" r="29.6" fill="none" stroke="#fff" stroke-width="1.6" opacity=".6"/>`;
+  s += `<clipPath id="cp-${o.id}"><circle cx="32" cy="32" r="31"/></clipPath><g clip-path="url(#cp-${o.id})">`;
+  s += o.back || "";
+  s += P3("M8 66 Q9 48 22 45 L42 45 Q55 48 56 66Z", o.shirt || "blue", 1.4) + (o.collar || "");
+  s += P3("M26 40 H38 V48 Q32 52 26 48Z", sk, 1.2);
+  s += O3(15.6, 31, 3.4, 4.4, sk, 1.2) + O3(48.4, 31, 3.4, 4.4, sk, 1.2);
+  s += P3("M16 29 Q16 12 32 12 Q48 12 48 29 Q48 46 32 46 Q16 46 16 29Z", sk, 1.4);
+  s += o.hair || "";
+  const ey = o.ey || 30;
+  s += o.eyes || (O3(25.4, ey, 2.6, 3.2, "hairK", .6) + O3(38.6, ey, 2.6, 3.2, "hairK", .6) + DOT(26.4, ey - 1.2, .9, "#fff") + DOT(39.6, ey - 1.2, .9, "#fff"));
+  s += o.brows || ST3(`M22 ${ey - 5.6} Q25.4 ${ey - 7.4} 29 ${ey - 5.6} M35 ${ey - 5.6} Q38.6 ${ey - 7.4} 42 ${ey - 5.6}`, o.browC || "#4a2a16", 1.6);
+  s += DOT(21.6, ey + 6, 3, "#ff8a9a", .45) + DOT(42.4, ey + 6, 3, "#ff8a9a", .45);
+  s += ST3(`M30.6 ${ey + 3.4} Q32 ${ey + 5.4} 33.4 ${ey + 3.4}`, dk(sk), 1.4);
+  s += o.mouth || P3(`M27 ${ey + 8.4} Q32 ${ey + 13.4} 37 ${ey + 8.4} Q32 ${ey + 10.4} 27 ${ey + 8.4}Z`, "red", .8);
+  s += o.front || "";
+  return s + `</g>`;
+};
+const WHO3 = {
+  nine: face({ id: "nine", bg: "pink", skin: "skin1", shirt: "purple", browC: "#9aa6b2",
+    back: O3(32, 13, 10, 8, "hairW", 1.2), hair: P3("M15 30 Q13 11 32 10 Q51 11 49 30 Q46 19 32 18 Q18 19 15 30Z", "hairW", 1.2),
+    front: `<g fill="none" stroke="#7a4a20" stroke-width="1.6"><circle cx="25.4" cy="30" r="5"/><circle cx="38.6" cy="30" r="5"/><path d="M30.4 30 H33.6"/></g>` + P3("M22 49 Q32 56 42 49 L42 52 Q32 59 22 52Z", "white", 1) }),
+  ali: face({ id: "ali", bg: "olive", skin: "skin2", shirt: "brown", browC: "#e4e8ee",
+    hair: P3("M14 24 Q14 8 32 8 Q50 8 50 24 Q44 19 32 19 Q20 19 14 24Z", "iron", 1.2) + P3("M12 24 Q32 17 52 24 L50 27 Q32 21 14 27Z", "iron", 1.2),
+    mouth: P3("M22 39.6 Q27 35 32 38 Q37 35 42 39.6 Q37 42.6 32 40.4 Q27 42.6 22 39.6Z", "hairW", 1) + ST3("M29 42.4 Q32 44.4 35 42.4", "#9a3a2a", 1.4) }),
+  kaptan: face({ id: "kaptan", bg: "blue", skin: "skin2", shirt: "navy",
+    collar: `<path d="M26 45 L32 54 L38 45" fill="#fff"/>` + DOT(32, 58, 1.4, "#ffc12e"),
+    hair: P3("M16 38 Q15 48 32 50 Q49 48 48 38 Q44 44 32 44 Q20 44 16 38Z", "hairB", 1) + P3("M11 21 Q11 7 32 7 Q53 7 53 21 Z", "white", 1.2) + P3("M10 21 H54 Q55 25 50 25 H14 Q9 25 10 21Z", "navy", 1.2) + P3("M28 12 H36 L35 17 H29Z", "gold", 1) + HL(24, 11, 8, 2, 0, .8),
+    mouth: P3("M27 38.6 Q32 42 37 38.6 Q32 40 27 38.6Z", "red", .8) }),
+  hasan: face({ id: "hasan", bg: "aqua", skin: "skin2", shirt: "orange",
+    hair: P3("M15 36 Q14 50 32 52 Q50 50 49 36 Q45 44 32 44 Q19 44 15 36Z", "hairB", 1.2) + P3("M14 22 Q14 6 32 6 Q50 6 50 22 L50 25 H14Z", "red", 1.2) + P3("M13 22 H51 V27 H13Z", "red", 1.2) + ST3("M18 24.4 H46", "#ff9a9a", 1.4),
+    mouth: P3("M27 38.6 Q32 42 37 38.6 Q32 40 27 38.6Z", "red", .8) }),
+  mehmet: face({ id: "mehmet", bg: "orange", skin: "skin1", shirt: "white",
+    hair: P3("M14 27 Q14 16 32 16 Q50 16 50 27 L48 21 Q32 18 16 21Z", "hairB", 1) + P3("M16 18 Q10 4 22 4 Q26 -2 32 2 Q38 -2 42 4 Q54 4 48 18Z", "white", 1.2) + P3("M16 15 H48 V21 H16Z", "white", 1.2),
+    mouth: P3("M24 38 Q28 35 32 37.4 Q36 35 40 38 Q36 40 32 39 Q28 40 24 38Z", "hairB", .8) + ST3("M29 41 Q32 43.4 35 41", "#9a3a2a", 1.4),
+    collar: DOT(32, 52, 1.6, "#c8a06a") + DOT(32, 58, 1.6, "#c8a06a") }),
+  zehra: face({ id: "zehra", bg: "green", skin: "skin1", shirt: "pink",
+    back: P3("M12 30 Q10 50 18 56 L24 44 Z M52 30 Q54 50 46 56 L40 44Z", "hairR", 1.2),
+    hair: P3("M15 30 Q13 9 32 9 Q51 9 49 30 Q44 17 30 18 Q22 20 15 30Z", "hairR", 1.2) + ST3("M16 20 Q32 12 48 20", "#55c23e", 3) + O3(45, 17, 4, 4, "yellow", 1) + DOT(45, 17, 1.6, "#ff8f1f") }),
+  elif: face({ id: "elif", bg: "purple", skin: "skin1", shirt: "red",
+    back: P3("M44 14 Q58 16 56 34 Q52 26 46 24Z", "hairB", 1.2),
+    hair: P3("M15 30 Q13 9 32 9 Q51 9 49 30 Q47 18 36 16 Q24 18 15 30Z", "hairB", 1.2),
+    front: `<g fill="rgba(255,255,255,.25)" stroke="#2a2a3a" stroke-width="1.6"><rect x="20" y="26" width="11" height="8" rx="3"/><rect x="33" y="26" width="11" height="8" rx="3"/><path d="M31 29 H33" fill="none"/></g>` }),
+  can: face({ id: "can", bg: "yellow", skin: "skin2", shirt: "green",
+    hair: P3("M15 28 Q14 14 24 12 Q32 18 44 13 Q50 16 49 28 Q46 21 32 21 Q20 21 15 28Z", "hairK", 1) + P3("M12 18 Q14 4 34 5 Q54 6 52 16 Q40 20 28 18 Q18 18 12 18Z", "red", 1.2) + DOT(34, 4, 2, "#9a1220"),
+    collar: DOT(25, 55, 2.2, "#ff8f1f") + DOT(38, 57, 2, "#2fa2ea") + DOT(31, 60, 1.8, "#ffd43c") }),
+  deniz: face({ id: "deniz", bg: "coral", skin: "skin1", shirt: "yellow",
+    back: O3(11, 34, 6, 8, "hairR", 1.2) + O3(53, 34, 6, 8, "hairR", 1.2),
+    hair: P3("M15 30 Q13 9 32 9 Q51 9 49 30 Q45 18 38 18 Q35 22 30 20 Q22 18 15 30Z", "hairR", 1.2) + O3(15, 26, 3, 3, "blue", 1) + O3(49, 26, 3, 3, "blue", 1),
+    front: [[22, 35], [24, 34], [40, 35], [42, 34]].map(([x, y]) => DOT(x, y, .7, "#c47a52")).join("") }),
+  selin: face({ id: "selin", bg: "aqua", skin: "skin3", shirt: "orange",
+    back: P3("M13 26 Q8 48 14 58 L24 44Z M51 26 Q56 48 50 58 L40 44Z", "hairY", 1.2),
+    hair: P3("M15 30 Q13 9 32 9 Q51 9 49 30 Q47 20 40 17 Q30 22 20 20 Q16 24 15 30Z", "hairY", 1.2) + `<g transform="translate(0,-2)"><rect x="18" y="13" width="12" height="7" rx="3.4" fill="#1a1a2a"/><rect x="34" y="13" width="12" height="7" rx="3.4" fill="#1a1a2a"/><path d="M30 16 H34" stroke="#1a1a2a" stroke-width="1.6"/></g>` + HL(22, 13, 3, 1, 0, .7) }),
+};
+
+/* Henüz elle yeniden çizilmeyen eşyalar: düz renkler en yakın parlak renk geçişine çevrilir */
+const hexRGB = h => { h = h.replace("#", ""); if (h.length === 3) h = h.split("").map(c => c + c).join(""); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16)); };
+const PAL_RGB = Object.entries(PAL).filter(([k]) => !/^(skin|hair|navy)/.test(k)).map(([k, v]) => [k, hexRGB(v[1]), hexRGB(v[0])]);
+const nearestPal = hex => { const c = hexRGB(hex); let best = null, bd = 1e9; for (const [k, m, l] of PAL_RGB) { const d = Math.min((c[0] - m[0]) ** 2 + (c[1] - m[1]) ** 2 + (c[2] - m[2]) ** 2, (c[0] - l[0]) ** 2 + (c[1] - l[1]) ** 2 + (c[2] - l[2]) ** 2 + 900); if (d < bd) { bd = d; best = k; } } return bd < 5200 ? best : null; };
+const glossify = svg => svg
+  .replace(/<ellipse cx="32" cy="57" rx="17" ry="3.6" fill="rgba\(60,40,20,.18\)"\/>/g, SH3(18))
+  .replace(/fill="#fff" opacity="(\.\d+)"/g, (m, o) => `fill="url(#gloss)" opacity="${Math.min(1, +o + .3)}"`)
+  .replace(/fill="(#[0-9a-fA-F]{6})"/g, (m, h) => { const k = nearestPal(h); return k ? `fill="${g3(k)}"` : m; })
+  .replace(/stroke-width="2.2"/g, 'stroke-width="1.6" stroke-opacity=".85"');
+for (const k in ITEM_ART) if (!ART3D[k]) ITEM_ART[k] = glossify(ITEM_ART[k]);
+for (const g in genArt) if (!GEN3[g]) { const f = genArt[g]; genArt[g] = lv => glossify(f(lv)); }
+/* elle yeniden çizilenler */
+for (const k in ART3D) ITEM_ART[k] = ART3D[k];
+for (const g in GEN3) genArt[g] = GEN3[g];
+const whoSVG = id => WHO3[id] ? `<svg viewBox="0 0 64 64" class="who">${WHO3[id]}</svg>` : "";
+IC.co = ciSVG(ART3D.C1.replace(SH3(17), "")); IC.ge = ciSVG(ART3D.D1.replace(SH3(14), "")); IC.en = ciSVG(ART3D.E1.replace(SH3(13), ""));
 
 /* =====================================================================
    KOY HARİTASI — elle çizilmiş SVG harita
@@ -1315,7 +1759,7 @@ MAPS.push({ base: () => map2Base() });
    MAVİ KOY — oyun ekranı (Telegram Mini App)
    Bütün hesaplar sunucuda tekrar yapılır; burası gösterir ve hamleleri gönderir.
    ===================================================================== */
-const CLIENT_VERSION = "4";
+const CLIENT_VERSION = "6";
 const CONFIG = {
   API_URL: "https://mavi-koy.mustafaaunver.workers.dev",   // Cloudflare Worker adresin
   BOT_USERNAME: "", CHANNEL_URL: "",                       // sunucudan otomatik gelir
@@ -1333,12 +1777,13 @@ const EMO = {
   t: ["🔩", "🪛", "🔧", "🔨", "🪚", "🪜", "🛠️"],
   B: ["🔥", "🔥", "🔥", "🔥"], S: ["🎣", "🎣", "🎣", "🎣"], F: ["🪴", "🪴", "🪴", "🪴"],
   M: ["🧺", "🧺", "🧺", "🧺"], K: ["🫖", "🫖", "🫖", "🫖"], T: ["🧰", "🧰", "🧰", "🧰"],
-  E: ["⚡", "🔋", "🌩️", "☀️"], C: ["🪙", "💵", "💰", "🏺"], D: ["💎", "💎", "💎"], X: ["🎁", "🧳"],
+  E: ["⚡", "🔋", "🌩️", "☀️"], C: ["🪙", "💵", "💰", "🏺"], D: ["💎", "💎", "💎"], X: ["🎁", "🧳"], v: ["🎊", "🎈", "🏮", "🪁", "🥁", "🏆"],
 };
 const WHO_E = { nine: "👵", kaptan: "👨‍✈️", hasan: "🧔", elif: "👩‍🏫", can: "🧑‍🎨", deniz: "👧", mehmet: "👨‍🍳", zehra: "👩‍🌾", selin: "🏄‍♀️", ali: "👴" };
 const AREA_E = { cafe: "☕", pier: "⚓", bakery: "🥖", garden: "🌷", harbor: "⛵", light: "🗼", beach: "🏝", turtle: "🐢", olive: "🫒", square: "🌳", mills: "🌬", castle: "🏰" };
 const AREA_POS = { cafe: [22, 52], pier: [50, 80], bakery: [40, 30], garden: [66, 40], harbor: [80, 72], light: [88, 20] };
 const emo = code => { const p = parse(code); return p && EMO[p.ch] ? EMO[p.ch][p.lv - 1] || "❓" : ""; };
+const icon = code => itemSVG(code) || emo(code);   // çizimi varsa resim, yoksa emoji
 
 /* ---------------- dil ---------------- */
 const I18N = {
@@ -1413,6 +1858,13 @@ tr: {
   s_mills: "Can: \"Üç değirmen birden dönüyor! Tablom hazır 🎨\"", s_castle: "Nine: \"Kale yeniden ayakta! Martı Adası eskisinden de güzel 🏰\"",
   ch_0: "Mavi Koy", ch_1: "Martı Adası", chDone: "{n} tamamlandı ✓", chGo_1: "Martı Adası'na git ⛵",
   newMapT: "Yeni harita açıldı! 🏝", newMapP: "Fenerin ışığı denizin ortasında unutulmuş bir adayı gösterdi: Martı Adası! Fırtına orayı da yıkmış. Teknene atla, adayı yeniden canlandır.", newMapBtn: "Adaya git ⛵",
+  n_v: ["Konfeti", "Balon", "Fener", "Uçurtma", "Davul", "Festival kupası"],
+  ev0: "Balık Festivali", ev1: "Zeytin Şenliği", ev2: "Uçurtma Şenliği", evShort: "Şenlik", evLeft: "Bitmesine {t}",
+  evHow: "Üreteçlere dokunurken bazen bedava şenlik eşyası çıkar. Birleştir, sonra iki kez dokunup puana çevir. Her sipariş +{o}, acil sipariş +{u} puan.",
+  evTip: "{n} puan verir. Birleştirirsen daha çok eder!", evPts: "{n} puan", evIntroT: "{n} başladı! 🎉", evIntroP: "Pazar gecesine kadar puan topla, 9 ödülün hepsini kap!", evOk: "Hadi başlayalım", evAuto: "Almadığın ödüller şenlik bitince otomatik verilir.",
+  evEnd: "Şenlik bitti! {n} puan topladın, ödüllerin hesabında 🎁", collectPts: "Puana çevir",
+  urgNew: "Acil sipariş!", urgSee: "Bak", urgT: "Kaptanın acil siparişi", urgP: "Kaptan Rıza'nın gemisi kalkmak üzere! Kabul edince 2 saatin var. Büyük ödül seni bekliyor.", urgAcc: "Kabul et ⏱ 2 saat", urgLater: "Sonra", urgExt: "+1 saat · {n} 💎", urgDone: "Kaptan yetişti! 🚢", urgGive: "Teslim et", urgOver: "Acil siparişin süresi doldu. Yenisi yakında gelecek.",
+  alT: "Koleksiyon albümü", alP: "Her yeni eşya elmas kazandırır. Zinciri tamamlarsan +{g} 💎 ve bir bavul daha!", alIdle: "{a}/{b} eşya bulundu", alNew: "Albüme eklendi: {n} 📖", alGot: "+{n} 💎", alFull: "Tamamlandı",
   mapNext: "Sıradaki: {x}", mapLock: "🔒 Önce {n} bitmeli", mapArea: "{k}. bölge", mapNow: "Şimdi", mapGoal: "Bitince", mapReward: "Bölge ödülü:", mapDone: "Yenilendi ✓",
   in_cafe: "Nine: \"Fırtına kafemizi yıktı… Siparişleri hazırla, tuğla topla, birlikte kuralım!\"",
   in_pier: "Kaptan Rıza: \"Fırtına iskelemi paramparça etti. Tekneler yanaşamıyor, yardım et!\"",
@@ -1506,6 +1958,13 @@ en: {
   s_mills: "Can: \"All three mills are turning! My painting is ready 🎨\"", s_castle: "Granny: \"The castle stands again! Gull Island is lovelier than ever 🏰\"",
   ch_0: "Blue Cove", ch_1: "Gull Island", chDone: "{n} complete ✓", chGo_1: "Sail to Gull Island ⛵",
   newMapT: "New map unlocked! 🏝", newMapP: "The lighthouse beam revealed a forgotten island out at sea: Gull Island! The storm hit it too. Hop on your boat and bring the island back to life.", newMapBtn: "Sail to the island ⛵",
+  n_v: ["Confetti", "Balloons", "Lantern", "Kite", "Drum", "Festival cup"],
+  ev0: "Fish Festival", ev1: "Olive Festival", ev2: "Kite Festival", evShort: "Festival", evLeft: "Ends in {t}",
+  evHow: "Tapping producers sometimes drops a free festival item. Merge them, then tap twice to turn them into points. Each order gives +{o}, an urgent order +{u}.",
+  evTip: "Worth {n} points. Merge it for more!", evPts: "{n} points", evIntroT: "{n} is on! 🎉", evIntroP: "Collect points until Sunday night and grab all 9 rewards!", evOk: "Let's go", evAuto: "Unclaimed rewards are given automatically when the festival ends.",
+  evEnd: "The festival is over! You got {n} points, rewards are in your account 🎁", collectPts: "Get points",
+  urgNew: "Urgent order!", urgSee: "View", urgT: "Captain's urgent order", urgP: "Captain Riza's ship is about to sail! Once you accept you have 2 hours. A big reward awaits.", urgAcc: "Accept ⏱ 2 hours", urgLater: "Later", urgExt: "+1 hour · {n} 💎", urgDone: "The captain made it! 🚢", urgGive: "Deliver", urgOver: "The urgent order expired. A new one will come soon.",
+  alT: "Collection album", alP: "Every new item earns gems. Complete a chain for +{g} 💎 and a suitcase!", alIdle: "{a}/{b} items found", alNew: "Added to album: {n} 📖", alGot: "+{n} 💎", alFull: "Complete",
   mapNext: "Next: {x}", mapLock: "🔒 Finish {n} first", mapArea: "Area {k}", mapNow: "Now", mapGoal: "When done", mapReward: "Area reward:", mapDone: "Rebuilt ✓",
   in_cafe: "Granny: \"The storm wrecked our café… Fill orders, collect bricks and let's rebuild it together!\"",
   in_pier: "Captain Riza: \"The storm smashed my pier. Boats can't dock — help me out!\"",
@@ -1566,7 +2025,7 @@ function t(k, vars) {
   if (vars && typeof s === "string") for (const v in vars) s = s.split("{" + v + "}").join(vars[v]);
   return s;
 }
-const itemName = code => { const p = parse(code); if (!p) return ""; const c = CHAINS[p.ch]; if (c.kind === "gen") return t("g_" + p.ch); if (c.kind === "item") return t("n_" + p.ch)[p.lv - 1];
+const itemName = code => { const p = parse(code); if (!p) return ""; const c = CHAINS[p.ch]; if (c.kind === "gen") return t("g_" + p.ch); if (c.kind === "item" || c.kind === "event") return t("n_" + p.ch)[p.lv - 1];
   if (c.kind === "energy") return t("enItem", { n: c.val[p.lv] }); if (c.kind === "coin") return t("coItem", { n: c.val[p.lv] }); if (c.kind === "gem") return t("geItem", { n: c.val[p.lv] }); return t("chest" + p.lv); };
 function applyI18n() {
   document.documentElement.lang = LANG; document.title = t("logo");
@@ -1652,7 +2111,7 @@ async function api(path, body) {
   const r = await fetch(CONFIG.API_URL.replace(/\/$/, "") + path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(Object.assign({ initData: tg.initData, cv: +CLIENT_VERSION }, body || {})) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) { const e = new Error(j.error || "HTTP " + r.status); e.status = r.status; if (r.status === 426) needUpdate("client"); throw e; }
-  if ((path === "/api/state" || path === "/api/sync") && (j.sv | 0) < 3) { needUpdate("server"); const e = new Error("oldServer"); e.status = 503; throw e; }
+  if ((path === "/api/state" || path === "/api/sync") && (j.sv | 0) < 6) { needUpdate("server"); const e = new Error("oldServer"); e.status = 503; throw e; }
   return j;
 }
 /* Sürüm kontrolü: GitHub'daki oyun ekranı daha yeniyse bir kez yenilenir (Telegram bilgisi adreste kalır) */
@@ -1807,11 +2266,12 @@ function layout() {
   root.setProperty("--cell", CELL + "px");
 }
 window.addEventListener("resize", () => { layout(); renderTut(); });
+if (window.ResizeObserver) { const ro = new ResizeObserver(() => { if (current === "board") layout(); }); setTimeout(() => { ro.observe($("sc-board")); ro.observe($("orders")); }, 0); }   // ekran boyu değişince tahta sığsın
 if (inTelegram && tg.onEvent) ["safeAreaChanged", "contentSafeAreaChanged", "fullscreenChanged", "viewportChanged"].forEach(ev => { try { tg.onEvent(ev, () => setTimeout(() => { layout(); renderTut(); }, 60)); } catch (e) {} });
 /* sipariş için gereken ve tahtada olan hücreler */
 function neededCells() {
   const set = new Set(), used = new Set();
-  for (const o of S.ord) for (const r of o.req) { for (let i = 0; i < CELLS; i++) if (!used.has(i) && S.b[i] === r) { used.add(i); set.add(i); break; } }
+  for (const o of (S.urg ? [S.urg] : []).concat(S.ord)) for (const r of o.req) { for (let i = 0; i < CELLS; i++) if (!used.has(i) && S.b[i] === r) { used.add(i); set.add(i); break; } }
   return set;
 }
 function renderBoard(fx) {
@@ -1824,8 +2284,8 @@ function renderBoard(fx) {
       const p = parse(code), C = CHAINS[p.ch];
       if (C.kind === "gen") cls += " gen"; else if (C.kind !== "item") cls += " util";
       if (p.fl === "*") cls += " wrap"; if (p.fl === "~") cls += " bub";
-      const lvShow = C.kind === "item" || C.kind === "gen";
-      html = `<div class="it${fx.pop === i ? " pop" : ""}"${fx.hide === i ? ' style="opacity:0"' : ""}>${EMO[p.ch][p.lv - 1]}${lvShow ? `<span class="lv">${p.lv}</span>` : ""}</div>`;
+      const lvShow = C.kind === "item" || C.kind === "gen" || C.kind === "event"; if (C.kind === "event") cls += " evt";
+      html = `<div class="it${fx.pop === i ? " pop" : ""}"${fx.hide === i ? ' style="opacity:0"' : ""}>${icon(code)}${lvShow ? `<span class="lv">${p.lv}</span>` : ""}</div>`;
       if (p.fl === "~") { const left = Math.max(0, ((S.bub[i] || 0) - now()) / 1000); html += `<span class="bt">💎${bubbleCost(code)} · ${Math.ceil(left)}s</span>`; }
       if (need.has(i)) cls += " need";
       if (selBase && i !== sel && (code === selBase || code === selBase + "*") && parse(selBase).lv < CHAINS[parse(selBase).ch].max) cls += " match";
@@ -1838,7 +2298,8 @@ function renderBoard(fx) {
 function renderInfo() {
   const box = $("infoBox"); let h = "";
   const code = sel >= 0 ? S.b[sel] : hintItem;
-  if (!code) h = `<div class="ie">🏖️</div><div class="it2"><div class="nm">${t("logo")}</div><div class="ds">${t("tipIdle")}</div></div>`;
+  if (!code && S.tutorial >= 9) { const c = albumCount(); h = `<div class="ie">📖</div><div class="it2"><div class="nm">${t("alT")}</div><div class="ds">${t("alIdle", { a: c[0], b: c[1] })}</div></div><button class="btn ${albumReady() ? "btn-green" : "btn-blue"} btn-sm" id="iAlb">${albumReady() ? t("claim") : t("urgSee")}</button>`; }
+  else if (!code) h = `<div class="ie">🏖️</div><div class="it2"><div class="nm">${t("logo")}</div><div class="ds">${t("tipIdle")}</div></div>`;
   else {
     const p = parse(code), C = CHAINS[p.ch], e = EMO[p.ch][p.lv - 1], onBoard = sel >= 0;
     let nm = itemName(code), ds = "", btns = "";
@@ -1849,15 +2310,17 @@ function renderInfo() {
       nm += " · " + t("lv", { n: p.lv });
       ds = p.lv < C.max ? t("itemNext", { e: EMO[p.ch][p.lv], n: t("n_" + p.ch)[p.lv] }) : t("itemMax");
       if (!onBoard) ds = t("hintFrom", { e, n: itemName(code), g: t("g_" + C.gen), ge: EMO[C.gen][0] });
-      if (onBoard) btns = `<button class="btn btn-orange btn-sm" id="iSell">${t("sell")} +${sellPrice(code)}🪙</button>`;
+      if (onBoard) btns = `<button class="btn btn-orange btn-sm" id="iSell">${t("sell")} +${sellPrice(code)}${IC.co}</button>`;
     }
     else if (C.kind === "chest") { ds = t("chestDesc", { n: CHAINS.X.n[p.lv] }); if (onBoard) btns = `<button class="btn btn-green btn-sm" id="iOpen">${t("open")}</button>`; }
+    else if (C.kind === "event") { nm += " · " + t("lv", { n: p.lv }); ds = t("evTip", { n: C.val[p.lv] }); if (onBoard) btns = `<button class="btn btn-green btn-sm" id="iCol">${t("collectPts")}</button>`; }
     else { ds = t("collectDesc"); if (onBoard) btns = `<button class="btn btn-green btn-sm" id="iCol">${t("collect")}</button>`; }
     if (onBoard && isPlain(code)) btns += `<button class="btn btn-gray btn-sm" id="iSto" style="padding:0 9px">${t("store")}</button>`;
-    h = `<div class="ie">${e}</div><div class="it2" id="iChain"><div class="nm">${esc(nm)}</div><div class="ds">${esc(ds)}</div></div>${btns}`;
+    h = `<div class="ie">${icon(code)}</div><div class="it2" id="iChain"><div class="nm">${esc(nm)}</div><div class="ds">${esc(ds)}</div></div>${btns}`;
   }
   box.innerHTML = h;
   const b = id => box.querySelector("#" + id);
+  if (b("iAlb")) b("iAlb").onclick = () => { sfx("click"); showAlbum(); };
   if (b("iSell")) b("iSell").onclick = () => doSell(sel);
   if (b("iPop")) b("iPop").onclick = () => doPop(sel);
   if (b("iOpen")) b("iOpen").onclick = () => doOpen(sel);
@@ -1869,18 +2332,22 @@ function renderInfo() {
 }
 function renderOrders(enter) {
   const box = $("orders");
-  box.innerHTML = S.ord.map(o => {
+  box.innerHTML = evCard() + urgCard() + S.ord.map(o => {
     const ready = !!orderReady(S, o), have = new Set(), used = new Set();
     o.req.forEach((r, k) => { for (let i = 0; i < CELLS; i++) if (!used.has(i) && S.b[i] === r) { used.add(i); have.add(k); break; } });
     const co = Math.round(o.co * (passActive(S, now()) ? ECON.PASS_COIN_MULT : 1));
     return `<div class="ord${ready ? " ready" : ""}${enter === o.id ? " enter" : ""}" data-o="${o.id}">
-      <div class="who"><b>${WHO_E[o.who] || "🙂"}</b><small>${esc(String(t("who")[o.who] || "").split(" ").pop())}</small></div>
-      <div class="need">${o.req.map((r, k) => `<span class="${have.has(k) ? "ok" : ""}" data-r="${r}">${emo(r)}</span>`).join("")}</div>
-      ${ready ? `<button class="btn btn-green go" data-go="${o.id}"><b>✓</b>${t("deliver")}</button>` : `<div class="rw"><span>🪙${co}</span><span>🧱${o.br}</span><span>✨${o.xp}</span></div>`}
+      <div class="who"><b>${whoSVG(o.who) || WHO_E[o.who] || "🙂"}</b><small>${esc(String(t("who")[o.who] || "").split(" ").pop())}</small></div>
+      <div class="need">${o.req.map((r, k) => `<span class="${have.has(k) ? "ok" : ""}" data-r="${r}">${icon(r)}</span>`).join("")}</div>
+      ${ready ? `<button class="btn btn-green go" data-go="${o.id}"><b>✓</b>${t("deliver")}</button>` : `<div class="rw"><span>${IC.co}${co}</span><span>${IC.br}${o.br}</span><span>✨${o.xp}</span></div>`}
     </div>`;
   }).join("");
+  const ec = $("evCard"), uc = $("urgCard"), ug = $("urgGo");
+  if (ec) ec.onclick = () => { sfx("click"); showEvent(); };
+  if (uc) uc.onclick = () => { sfx("click"); showUrgent(); };
+  if (ug) ug.onclick = e => { e.stopPropagation(); doUrgent(); };
   box.querySelectorAll("[data-go]").forEach(b => (b.onclick = e => { e.stopPropagation(); doDeliver(+b.dataset.go); }));
-  box.querySelectorAll("[data-r]").forEach(s => (s.onclick = () => { sel = -1; hintItem = s.dataset.r; renderBoard(); renderInfo(); highlightCode(s.dataset.r); sfx("click"); }));
+  box.querySelectorAll("[data-r]").forEach(s => (s.onclick = e => { e.stopPropagation(); sel = -1; hintItem = s.dataset.r; renderBoard(); renderInfo(); highlightCode(s.dataset.r); sfx("click"); }));
 }
 function highlightCode(code) {
   const p = parse(code), g = CHAINS[p.ch].gen;
@@ -1894,14 +2361,14 @@ function renderTop() {
   $("coV").textContent = fmt(S.coins); $("geV").textContent = fmt(S.gems); $("lvlN").textContent = S.level;
   $("lvl").style.setProperty("--p", Math.min(100, S.xpIn / xpNeed(S.level) * 100) + "%");
   const d = dqOf(clone(S), now()), qs = dailyQuests(d.day);
-  $("dailyDot").classList.toggle("on", canDaily(S, now()) || qs.some((q, i) => !d.c[i] && (d.p[q.id] || 0) >= q.goal) || (d.c.every(Boolean) && !d.b));
+  $("dailyDot").classList.toggle("on", canDaily(S, now()) || qs.some((q, i) => !d.c[i] && (d.p[q.id] || 0) >= q.goal) || (d.c.every(Boolean) && !d.b) || (S.tutorial >= 9 && albumReady()));
   $("coveDot").classList.toggle("on", !!AREAS[S.ar] && S.br >= AREAS[S.ar].tasks[S.tk] && S.coins >= taskCoins(S.ar, AREAS[S.ar].tasks[S.tk]));
 }
 
 /* ---------- efektler ---------- */
 const rectOf = i => cellEls[i].getBoundingClientRect();
 function fly(text, from, to, cb, size) {
-  const f = document.createElement("div"); f.className = "fly"; f.textContent = text;
+  const f = document.createElement("div"); f.className = "fly"; f.innerHTML = text;
   if (size) f.style.fontSize = size + "px";
   document.body.appendChild(f);
   const fw = f.offsetWidth || 30, fh = f.offsetHeight || 30;
@@ -1925,6 +2392,85 @@ function floatText(text, r) {
   f.style.left = r.left + r.width / 2 + "px"; f.style.top = r.top + "px"; document.body.appendChild(f); setTimeout(() => f.remove(), 950);
 }
 
+/* ---------- hafta sonu etkinliği ---------- */
+const evName = id => t("ev" + id % 3);
+const evReady = () => S.ev.id && EV_STEPS.some((r, k) => S.ev.p >= r.p && !(S.ev.c & (1 << k)));
+const longT = s => { s = Math.max(0, s); const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600); return d ? d + (LANG === "tr" ? "g " : "d ") + h + (LANG === "tr" ? "sa" : "h") : hms(s); };
+const rwText = r => `${r.en ? `<b>${IC.en}${r.en}</b>` : ""}${r.gem ? `<b>${IC.ge}${r.gem}</b>` : ""}${r.item ? icon(r.item) : ""}`;
+function evCard() {
+  if (!S.ev.id) return "";
+  const nx = EV_STEPS.find(r => S.ev.p < r.p) || EV_STEPS[EV_STEPS.length - 1], pct = Math.min(100, S.ev.p / nx.p * 100);
+  return `<button class="ord evc${evReady() ? " ready" : ""}" id="evCard">${icon("v2")}<span class="pb"><i style="width:${pct}%"></i></span><small>${evReady() ? t("claim") : fmt(S.ev.p) + "/" + fmt(nx.p)}</small></button>`;
+}
+function showEvent() {
+  if (!S.ev.id) return;
+  const I = eventInfo(now());
+  let h = `<div class="evh">${icon("v3")}<div><h2>${evName(S.ev.id)}</h2><small id="evCd">${t("evLeft", { t: longT((I.end - now()) / 1000) })}</small></div>${icon("v5")}</div><div class="evp">${t("evPts", { n: fmt(S.ev.p) })}</div><p>${t("evHow", { o: EV_ORDER, u: EV_URG })}</p>
+    <div class="chain">${[1, 2, 3, 4, 5, 6].map(l => `<span>${icon("v" + l)}<i>${CHAINS.v.val[l]}</i></span>`).join("")}</div><div class="evs">`;
+  EV_STEPS.forEach((r, k) => {
+    const ok = S.ev.p >= r.p, got = S.ev.c & (1 << k), prev = k ? EV_STEPS[k - 1].p : 0;
+    h += `<div class="evr${ok ? " ok" : ""}"><span class="n">${fmt(r.p)}</span><span class="rw2">${rwText(r)}</span>${got ? `<span class="tag ok">✓</span>` : ok ? `<button class="btn btn-green btn-sm" data-ev="${k}">${t("claim")}</button>` : `<span class="pb"><i style="width:${Math.max(0, Math.min(100, (S.ev.p - prev) / (r.p - prev) * 100))}%"></i></span>`}</div>`;
+  });
+  modal(h + `</div><p class="note">${t("evAuto")}</p><button class="btn btn-blue" data-close>${t("ok")}</button>`);
+  $("mbox").querySelectorAll("[data-ev]").forEach(b => (b.onclick = () => { const r = act({ type: "ev", k: +b.dataset.ev }); if (r.ok) { sfx("collect"); haptic("success"); sparks(b.getBoundingClientRect(), null, 16); const y = $("mbox").scrollTop; renderAll(); showEvent(); $("mbox").scrollTop = y; } }));
+}
+/* etkinlik başladı / bitti haberi (telefonda bir kez) */
+function newsCheck() {
+  if (!S || S.tutorial < 9 || modalOpen() || current !== "board") return;
+  if (S.evLast && S.evLast.p > 0 && PREFS.evEnd !== S.evLast.id) { PREFS.evEnd = S.evLast.id; savePrefs(); toast(t("evEnd", { n: S.evLast.p })); return; }
+  if (S.ev.id && PREFS.evSeen !== S.ev.id) {
+    PREFS.evSeen = S.ev.id; savePrefs();
+    modal(`<div class="sh-ev">${icon("v2")}${icon("v6")}${icon("v4")}</div><h2>${t("evIntroT", { n: evName(S.ev.id) })}</h2><p>${t("evIntroP")}<br>${t("evHow", { o: EV_ORDER, u: EV_URG })}</p><button class="btn btn-green" data-close>${t("evOk")}</button>`); sfx("level");
+  }
+}
+
+/* ---------- acil sipariş ---------- */
+const urgLeft = () => S.urg ? Math.max(0, (S.urg.until - now()) / 1000) : 0;
+const reqHTML = o => { const used = new Set(); return o.req.map(r => { let f = -1; for (let i = 0; i < CELLS; i++) if (!used.has(i) && S.b[i] === r) { f = i; break; } if (f >= 0) used.add(f); return `<span class="${f >= 0 ? "ok" : ""}" data-r="${r}">${icon(r)}</span>`; }).join(""); };
+function urgCard() {
+  if (S.urg) {
+    const ready = !!orderReady(S, S.urg);
+    return `<div class="ord urg${ready ? " ready" : ""}" id="urgCard"><div class="who"><b>${whoSVG(S.urg.who)}</b><small class="urgT">⏱${hms(urgLeft())}</small></div><div class="need">${reqHTML(S.urg)}</div>${ready ? `<button class="btn btn-green go" id="urgGo"><b>✓</b>${t("urgGive")}</button>` : `<div class="rw"><span>${IC.co}${S.urg.co}</span><span>${IC.br}${S.urg.br}</span><span>${IC.ge}${S.urg.gem}</span></div>`}</div>`;
+  }
+  return urgAvail(S, now()) ? `<div class="ord urg new" id="urgCard"><div class="who"><b>${whoSVG("kaptan")}</b></div><div class="un">${t("urgNew")}<small>⏱ ${t("urgSee")}</small></div></div>` : "";
+}
+function showUrgent() {
+  if (S.urg) {
+    const o = S.urg;
+    modal(`<div class="bigwho">${whoSVG(o.who)}</div><h2>${t("urgT")}</h2><p class="urgT" style="font-size:20px;font-weight:900">⏱${hms(urgLeft())}</p><div class="ord-need need">${reqHTML(o)}</div>
+      <div class="chips"><span class="chip">${IC.co} ${o.co}</span><span class="chip">${IC.br} ${o.br}</span><span class="chip">${IC.ge} ${o.gem}</span><span class="chip">${IC.en} ${o.en}</span></div>
+      ${orderReady(S, o) ? `<button class="btn btn-green" id="mUg">${t("urgGive")}</button>` : o.ext ? "" : `<button class="btn btn-purple" id="mUx">${t("urgExt", { n: URG.EXT_GEM })}</button>`}<button class="link" data-close>✕</button>`);
+    if ($("mUg")) $("mUg").onclick = () => { closeModal(); doUrgent(); };
+    if ($("mUx")) $("mUx").onclick = () => { const r = act({ type: "urgExt" }); if (r.ok) { sfx("collect"); renderAll(); showUrgent(); } else if (r.err === "noGems") { closeModal(); go("shop"); } };
+  } else if (urgAvail(S, now())) {
+    modal(`<div class="bigwho">${whoSVG("kaptan")}</div><h2>${t("urgT")}</h2><p>${t("urgP")}</p><button class="btn btn-green" id="mUa">${t("urgAcc")}</button><button class="link" data-close>${t("urgLater")}</button>`);
+    $("mUa").onclick = () => { const r = act({ type: "urgStart" }); if (r.ok) { sfx("deliver"); haptic("success"); renderAll(); showUrgent(); } };
+  } else renderOrders();
+}
+function doUrgent() {
+  const card = $("urgCard"), cr = card ? card.getBoundingClientRect() : null, cells = S.urg ? orderReady(S, S.urg) : null, codes = cells ? cells.map(i => [rectOf(i), S.b[i]]) : [];
+  const res = act({ type: "urgGo" }); if (!res.ok) return;
+  if (cr) codes.forEach(([r, c], k) => setTimeout(() => fly(icon(c), r, cr), k * 70));
+  sfx("deliver"); haptic("success"); toast(t("urgDone") + ` +${res.gem}💎 +${res.en}⚡`);
+  setTimeout(() => { if (cr) { floatText(`+${res.co}🪙 +${res.br}🧱`, cr); sparks(cr, null, 22); } sel = -1; after(res); }, 380);
+}
+
+/* ---------- koleksiyon albümü ---------- */
+const albumReady = () => ITEM_CHAINS.some(ch => albumReward(S, ch).gem > 0);
+function albumCount() { let a = 0, b = 0; ITEM_CHAINS.forEach(ch => { for (let l = 1; l <= CHAINS[ch].max; l++) { b++; if ((S.alb[ch] || 0) & (1 << l)) a++; } }); return [a, b]; }
+function showAlbum() {
+  const c = albumCount();
+  let h = `<h2>📖 ${t("alT")} <small style="font-size:14px;color:var(--ink2)">${c[0]}/${c[1]}</small></h2><p>${t("alP", { g: ALB.FULL_GEM })}</p>`;
+  ITEM_CHAINS.forEach(ch => {
+    const r = albumReward(S, ch), full = albumFull(S, ch);
+    h += `<div class="alb${full ? " full" : ""}"><div class="alh"><b>${esc(t("g_" + CHAINS[ch].gen))}</b>${r.gem ? `<button class="btn btn-green btn-sm" data-al="${ch}">${t("claim")} +${r.gem}${IC.ge}${r.full ? icon(ALB.FULL_ITEM) : ""}</button>` : full ? `<span class="tag ok">✓ ${t("alFull")}</span>` : ""}</div><div class="alr">`;
+    for (let l = 1; l <= CHAINS[ch].max; l++) { const on = (S.alb[ch] || 0) & (1 << l); h += `<span class="${on ? "" : "unk"}">${icon(ch + l)}</span>`; }
+    h += `</div></div>`;
+  });
+  modal(h + `<button class="btn btn-blue" data-close>${t("ok")}</button>`);
+  $("mbox").querySelectorAll("[data-al]").forEach(b => (b.onclick = () => { const r = act({ type: "album", ch: b.dataset.al }); if (r.ok) { sfx("collect"); haptic("success"); toast(t("alGot", { n: r.gem })); const y = $("mbox").scrollTop; renderAll(); showAlbum(); $("mbox").scrollTop = y; } }));
+}
+
 /* ---------- hamleler ---------- */
 function after(res) { renderAll(); if (res && res.levelUps) setTimeout(() => showLevelUps(res.levelUps), 450); tutCheck(); }
 function doTap(i) {
@@ -1932,15 +2478,17 @@ function doTap(i) {
   if (!res.ok) { if (res.err === "noEnergy") setTimeout(showEnergy, 300); if (res.err === "full") cellEls[i].classList.add("shake"); setTimeout(() => cellEls[i].classList.remove("shake"), 320); return; }
   const fr = rectOf(i), to = rectOf(res.to);
   renderBoard({ hide: res.to }); renderTop(); renderOrders(); sfx("spawn"); haptic("light");
-  fly(emo(res.item), fr, to, () => { renderBoard({ pop: res.to }); tutCheck(); });
+  if (res.bonus != null) { fly(icon("v1"), fr, rectOf(res.bonus), () => { renderBoard({ pop: res.bonus }); sparks(rectOf(res.bonus), null, 10); sfx("bubble"); }); }
+  fly(icon(res.item), fr, to, () => { renderBoard({ pop: res.to }); tutCheck(); });
 }
 function doMove(from, to) {
-  const before = S.b[to];
+  const pm = parse(S.b[from]), seen = pm ? S.alb[pm.ch] || 0 : 0;
   const res = act({ type: "move", from, to }, true);
   if (!res.ok) { errToast(res.err); renderBoard(); return; }
   if (res.kind === "merge") {
     sel = to; hintItem = null;
     renderBoard({ pop: to }); sparks(rectOf(to)); sfx("merge", parse(res.item).lv); haptic(res.unwrap ? "success" : "medium");
+    const nw = parse(res.item); if (S.tutorial >= 9 && CHAINS[nw.ch].kind === "item" && !(seen & (1 << nw.lv))) toast(t("alNew", { n: itemName(res.item) }));
     if (res.bubble != null) setTimeout(() => { renderBoard({ pop: res.bubble }); sfx("bubble"); }, 250);
   } else { sel = to; sfx("move"); haptic("select"); }
   after(res);
@@ -1948,24 +2496,25 @@ function doMove(from, to) {
 function doSell(i) { const code = S.b[i]; const res = act({ type: "sell", i }); if (!res.ok) return; floatText("+" + res.n + " 🪙", rectOf(i)); sfx("collect"); sel = -1; after(res); }
 function doCollect(i) {
   const code = S.b[i], r = rectOf(i), res = act({ type: "collect", i }); if (!res.ok) return;
-  const target = res.kind === "energy" ? $("enPill") : res.kind === "gem" ? $("gePill") : $("coV").parentElement;
-  fly(emo(code), r, target.getBoundingClientRect(), () => { renderTop(); }); sfx("collect"); haptic("light"); sel = -1; after(res);
+  const target = res.kind === "energy" ? $("enPill") : res.kind === "gem" ? $("gePill") : res.kind === "event" ? $("evCard") || $("orders") : $("coV").parentElement;
+  if (res.kind === "event") floatText("+" + t("evPts", { n: res.n }), r);
+  fly(icon(code), r, target.getBoundingClientRect(), () => { renderTop(); }); sfx("collect"); haptic("light"); sel = -1; after(res);
 }
 function doOpen(i) {
   const r = rectOf(i), res = act({ type: "open", i }); if (!res.ok) return;
   sel = -1; sfx("open"); haptic("success"); sparks(r, null, 16);
-  renderAll(); res.got.forEach(([c, it], k) => setTimeout(() => { fly(it.length ? emo(it) : "", r, rectOf(c)); }, k * 60));
+  renderAll(); res.got.forEach(([c, it], k) => setTimeout(() => { fly(it.length ? icon(it) : "", r, rectOf(c)); }, k * 60));
   setTimeout(() => res.got.forEach(([c]) => renderBoard({ pop: c })), 380);
   tutCheck();
 }
 function doPop(i) { const res = act({ type: "pop", i }); if (!res.ok) return; sparks(rectOf(i), "#a78bfa", 14); sfx("bubble"); haptic("success"); after(res); }
-function doStore(i) { const res = act({ type: "store", i }); if (!res.ok) return; fly(emo(S.sto[S.sto.length - 1]), rectOf(i), $("stoBtn").getBoundingClientRect()); sel = -1; toast(t("tStored")); after(res); }
+function doStore(i) { const res = act({ type: "store", i }); if (!res.ok) return; fly(icon(S.sto[S.sto.length - 1]), rectOf(i), $("stoBtn").getBoundingClientRect()); sel = -1; toast(t("tStored")); after(res); }
 function doDeliver(id) {
   const card = document.querySelector(`.ord[data-o="${id}"]`), cr = card ? card.getBoundingClientRect() : null;
   const o = S.ord.find(x => x.id === id), cells = o ? orderReady(S, o) : null;
   const codes = cells ? cells.map(i => [rectOf(i), S.b[i]]) : [];
   const res = act({ type: "deliver", id }); if (!res.ok) return;
-  if (cr) codes.forEach(([r, c], k) => setTimeout(() => fly(emo(c), r, cr), k * 70));
+  if (cr) codes.forEach(([r, c], k) => setTimeout(() => fly(icon(c), r, cr), k * 70));
   if (card) card.classList.add("leave");
   sfx("deliver"); haptic("success");
   setTimeout(() => { if (cr) { floatText(`+${res.co}🪙 +${res.br}🧱`, cr); } sel = -1; renderAll(S.ord.length ? S.ord[S.ord.length - 1].id : 0); if (res.levelUps) setTimeout(() => showLevelUps(res.levelUps), 300); tutCheck(); }, 380);
@@ -2018,7 +2567,7 @@ boardEl.addEventListener("pointermove", e => {
     if (dist < (DR.touch ? 10 : 6)) return;
     const code = S.b[DR.from]; if (!code || !isPlain(code)) return;
     DR.moving = true; sel = DR.from; hintItem = null; cellEls[DR.from].classList.remove("press"); renderBoard(); renderInfo();
-    $("drag").textContent = emo(code); $("drag").classList.add("on"); cellEls[DR.from].classList.add("lift"); haptic("select");
+    $("drag").innerHTML = icon(code); $("drag").classList.add("on"); cellEls[DR.from].classList.add("lift"); haptic("select");
   }
   const g = CELL * 1.2;
   $("drag").style.transform = `translate(${e.clientX - g / 2}px,${e.clientY - liftOf() - g * 0.62}px)`;
@@ -2059,12 +2608,14 @@ function onTap(i) {
   if (!p.fl && C.kind === "gen") { sel = i; doTap(i); renderInfo(); return; }
   if (!p.fl && (C.kind === "energy" || C.kind === "coin" || C.kind === "gem")) { doCollect(i); return; }
   if (!p.fl && C.kind === "chest" && sel === i) { doOpen(i); return; }
+  if (!p.fl && C.kind === "event" && sel === i) { doCollect(i); return; }
   sel = i; sfx("click"); haptic("select"); renderBoard(); renderInfo();
 }
 function showChain(code) {
   const p = parse(code), C = CHAINS[p.ch]; if (!C || C.kind !== "item") return;
-  let h = ""; for (let l = 1; l <= C.max; l++) h += `<span class="${l === p.lv ? "me" : ""}">${EMO[p.ch][l - 1]}<i>${l}</i></span>`;
-  modal(`<h2>${EMO[C.gen][0]} ${t("g_" + C.gen)}</h2><p>${esc(t("genDesc", { w: t("go_" + p.ch) }))}</p><div class="chain">${h}</div><button class="btn btn-blue" data-close>${t("ok")}</button>`);
+  let h = ""; for (let l = 1; l <= C.max; l++) h += `<span class="${l === p.lv ? "me" : ""}">${icon(p.ch + l)}<i>${l}</i></span>`;
+  modal(`<h2>${icon(C.gen + "1")} ${t("g_" + C.gen)}</h2><p>${esc(t("genDesc", { w: t("go_" + p.ch) }))}</p><div class="chain">${h}</div><div class="row"><button class="btn btn-gray" id="mAl">📖 ${t("alT")}</button><button class="btn btn-blue" data-close>${t("ok")}</button></div>`);
+  $("mAl").onclick = () => { sfx("click"); showAlbum(); };
 }
 
 /* ---------- depo ve hediye kutusu ---------- */
@@ -2072,7 +2623,7 @@ $("stoBtn").onclick = () => { sfx("click"); showStorage(); };
 function showStorage() {
   let h = "";
   for (let k = 0; k < ECON.ST_MAX; k++) {
-    if (k < S.sto.length) h += `<button data-k="${k}">${emo(S.sto[k])}</button>`;
+    if (k < S.sto.length) h += `<button data-k="${k}">${icon(S.sto[k])}</button>`;
     else if (k < S.stMax) h += `<button class="empty">${t("stoEmpty")}</button>`;
     else if (k === S.stMax) { const c = slotCost(S); h += `<button class="lock" id="mSlot">🔒<br><small style="font-size:9px;font-weight:900">${c.coins ? fmt(c.coins) + "🪙" : c.gems + "💎"}</small></button>`; }
     else h += `<button class="lock">🔒</button>`;
@@ -2085,7 +2636,7 @@ $("inboxBtn").onclick = () => {
   if (!S.inbox.length) { toast(t("inboxEmpty")); return; }
   const res = act({ type: "claim" }); if (!res.ok) return;
   const to = rectOf(res.to); renderBoard({ hide: res.to }); renderInfo(); sfx("open"); haptic("light");
-  fly(emo(res.item), $("inboxBtn").getBoundingClientRect(), to, () => { sel = res.to; renderBoard({ pop: res.to }); renderInfo(); });
+  fly(icon(res.item), $("inboxBtn").getBoundingClientRect(), to, () => { sel = res.to; renderBoard({ pop: res.to }); renderInfo(); });
 };
 
 /* ---------- enerji ---------- */
@@ -2110,7 +2661,7 @@ $("dailyBtn").onclick = () => { sfx("click"); showDaily(); };
 const nextDayIn = () => ((trDay(now()) + 1) * 864e5 - 3 * 3600e3 - now()) / 1000;
 function showDaily() {
   const can = canDaily(S, now()), next = streakNext(S, now()), cur = can ? next : S.streak, m = passActive(S, now()) ? 2 : 1;
-  let h = `<h2>${t("dailyT")}</h2><div class="card" style="box-shadow:none;background:#f8fbfe;text-align:left"><h3>${t("streakT")}</h3><div class="streak">`;
+  let h = `<h2>${t("dailyT")}</h2><button class="btn ${albumReady() ? "btn-green" : "btn-gray"}" id="mAl" style="margin:0 0 10px">📖 ${t("alT")} · ${albumCount().join("/")}</button><div class="card" style="box-shadow:none;background:#f8fbfe;text-align:left"><h3>${t("streakT")}</h3><div class="streak">`;
   for (let d = 1; d <= 7; d++) {
     const r = ECON.STREAK[d - 1], cls = d < cur || (!can && d === cur) ? "done" : can && d === next ? "next" : "";
     h += `<div class="${cls}">${t("dayN", { d })}<b>${r.en ? "⚡" + r.en * m : ""}${r.gem ? "💎" + r.gem * m : ""}${r.item ? "🎁" : ""}</b></div>`;
@@ -2127,6 +2678,7 @@ function showDaily() {
   h += `<div class="li"><div class="ic">🎁</div><div class="m"><div class="t">${t("dqBonus")}</div><div class="s">${t("dqBonusR")}</div></div>${d.b ? `<span class="tag ok">✓</span>` : all ? `<button class="btn btn-orange btn-sm" data-dq="3" style="flex:0 0 auto">${t("claim")}</button>` : `<span class="tag">${d.c.filter(Boolean).length}/3</span>`}</div></div>`;
   if (CONFIG.CHANNEL_URL && !S.flags.channel) h += `<div class="li" style="text-align:left"><div class="ic">📢</div><div class="m"><div class="t">${t("chT")}</div><div class="s">${t("chD")}</div></div><button class="btn btn-blue btn-sm" id="mChJ" style="flex:0 0 auto">${t("chJoin")}</button><button class="btn btn-gray btn-sm" id="mChC" style="flex:0 0 auto">✓</button></div>`;
   modal(h + `<button class="link" data-close>✕</button>`);
+  $("mAl").onclick = () => { sfx("click"); showAlbum(); };
   const md = $("mDaily"); if (md) md.onclick = () => { const r = act({ type: "daily" }); if (r.ok) { toast(t("tDaily", { d: r.day })); sfx("collect"); haptic("success"); renderAll(); showDaily(); } };
   $("mbox").querySelectorAll("[data-dq]").forEach(b => (b.onclick = () => { const r = act({ type: "dq", i: +b.dataset.dq }); if (r.ok) { sfx("collect"); haptic("success"); if (+b.dataset.dq < 3) toast(t("tDq")); renderAll(); showDaily(); } }));
   const cj = $("mChJ"); if (cj) cj.onclick = () => openLink(CONFIG.CHANNEL_URL);
@@ -2137,7 +2689,7 @@ function showDaily() {
 function showLevelUps(list) {
   const u = list[list.length - 1], gems = list.reduce((a, x) => a + x.gem, 0), en = list.reduce((a, x) => a + x.en, 0), items = list.flatMap(x => x.items);
   modal(`<div class="big">🎉</div><h2>${t("lvlT", { l: u.level })}</h2><div class="chips"><span class="chip">⚡ +${en}</span><span class="chip">💎 +${gems}</span></div>
-    ${items.length ? `<p>${t("lvlNew", { x: items.map(x => emo(x) + " " + itemName(x)).join(", ") })}</p>` : ""}<button class="btn btn-green" data-close>${t("continue")}</button>`);
+    ${items.length ? `<p>${t("lvlNew", { x: items.map(x => icon(x) + " " + esc(itemName(x))).join(", ") })}</p>` : ""}<button class="btn btn-green" data-close>${t("continue")}</button>`);
   sfx("level"); haptic("success");
 }
 
@@ -2181,7 +2733,7 @@ function renderCove() {
   const c = A.tasks[S.tk], cc = taskCoins(S.ar, c), can = S.br >= c && S.coins >= cc;
   card.innerHTML = `<div class="th">${buildingSVG(A.id, A.tasks.length)}</div>
     <div class="mid"><div class="nm">${esc(t("a_" + A.id))}<span>${S.tk}/${A.tasks.length}</span></div><div class="pb"><i style="width:${Math.round(S.tk / A.tasks.length * 100)}%"></i></div><div class="nx">${esc(t("mapNext", { x: t("t_" + A.id)[S.tk] }))}</div></div>
-    <button class="btn ${can ? "btn-green" : "btn-gray"} go" id="doTask">${t("doIt")}<small>🧱${c}${cc ? " · 🪙" + fmt(cc) : ""}</small></button>`;
+    <button class="btn ${can ? "btn-green" : "btn-gray"} go" id="doTask">${t("doIt")}<small>${IC.br}${c}${cc ? " · " + IC.co + fmt(cc) : ""}</small></button>`;
   $("doTask").onclick = e => { e.stopPropagation(); doTask(); };
   card.onclick = () => openArea(S.ar);
 }
@@ -2223,7 +2775,7 @@ function openArea(k) {
     h += `<div class="task ${done ? "done" : cur ? "cur" : ""}"><div class="ck">${done ? "✓" : i + 1}</div><div class="m">${esc(names[i])}</div>
       ${cur ? `<button class="btn ${S.br >= c && S.coins >= cc ? "btn-green" : "btn-gray"} btn-sm" id="shTask" style="flex:0 0 auto">${t("doIt")} · 🧱${c}${cc ? " 🪙" + fmt(cc) : ""}</button>` : done ? "" : `<span class="tag">🧱${c}${cc ? " 🪙" + fmt(cc) : ""}</span>`}</div>`;
   });
-  if (k === S.ar) h += `<div class="sh-rw">${t("mapReward")} <span class="chip">💎 +${A.gem}</span>${A.items.map(x => `<span class="chip">${emo(x)}</span>`).join("")}</div>`;
+  if (k === S.ar) h += `<div class="sh-rw">${t("mapReward")} <span class="chip">💎 +${A.gem}</span>${A.items.map(x => `<span class="chip">${icon(x)}</span>`).join("")}</div>`;
   h += `</div>`;
   modal(h, null, "sheet");
   const b = $("shTask"); if (b) b.onclick = () => { if (doTask()) { if (AREAS[S.ar] && S.ar === k) openArea(k); else closeModal(); } };
@@ -2249,7 +2801,7 @@ function doTask() {
     }
     setTimeout(() => {
       modal(`<div class="sh-done">${buildingSVG(res.areaDone, A.tasks.length)}</div><h2>${t("areaDoneT", { n: t("a_" + res.areaDone) })}</h2><p>${esc(t("s_" + res.areaDone))}</p>
-        <div class="chips"><span class="chip">💎 +${A.gem}</span>${A.items.map(x => `<span class="chip">${emo(x)}</span>`).join("")}</div><button class="btn btn-green" data-close>${t("continue")}</button>`, () => { if (newCh > 0) setTimeout(() => newMapIntro(newCh), 250); else if (current === "cove") focusArea(S.ar, true); });
+        <div class="chips"><span class="chip">💎 +${A.gem}</span>${A.items.map(x => `<span class="chip">${icon(x)}</span>`).join("")}</div><button class="btn btn-green" data-close>${t("continue")}</button>`, () => { if (newCh > 0) setTimeout(() => newMapIntro(newCh), 250); else if (current === "cove") focusArea(S.ar, true); });
       sfx("level");
     }, 900);
   }
@@ -2278,7 +2830,7 @@ function renderShop() {
   $("bRef").onclick = () => { const r = act({ type: "refill" }); if (r.ok) { toast(t("tRefill")); sfx("collect"); renderAll(); renderShop(); } };
   $("energyShop").querySelectorAll("[data-s]").forEach(b => (b.onclick = () => buyStars(b.dataset.s)));
   const day = trDay(now()), bought = S.shopDay === day ? S.shopBought : [];
-  $("bazaar").innerHTML = shopOffers(S, now()).map(o => `<div class="pk${bought.includes(o.k) ? " sold" : ""}"><div class="e">${emo(o.item)}</div><div class="n" style="font-size:11px">${esc(itemName(o.item))}</div>
+  $("bazaar").innerHTML = shopOffers(S, now()).map(o => `<div class="pk${bought.includes(o.k) ? " sold" : ""}"><div class="e">${icon(o.item)}</div><div class="n" style="font-size:11px">${esc(itemName(o.item))}</div>
     <button class="btn btn-green" data-k="${o.k}" ${bought.includes(o.k) ? "disabled" : ""}>${bought.includes(o.k) ? t("sold") : "🪙" + fmt(o.price)}</button></div>`).join("");
   $("bazaar").querySelectorAll("[data-k]").forEach(b => (b.onclick = () => { const r = act({ type: "shop", k: +b.dataset.k }); if (r.ok) { sfx("collect"); toast(emo(r.item) + " → 🎁"); renderShop(); renderAll(); } }));
   $("bazaarCd").textContent = t("bazaarReset", { t: hms(nextDayIn()) });
@@ -2463,12 +3015,18 @@ function updateBackButton() {
   const need = current !== "board" || $("settings").classList.contains("on") || modalOpen();
   try { need ? tg.BackButton.show() : tg.BackButton.hide(); } catch (e) {}
 }
+let newsKey = "";
 /* saniyelik: enerji sayacı, baloncuklar */
 setInterval(() => {
   if (!S || document.hidden) return;
   const hadBub = Object.keys(S.bub).length;
   regen(S, now()); if (hadBub) { expireBubbles(S, now()); renderBoard(); if (sel >= 0 && /~$/.test(S.b[sel] || "")) renderInfo(); }
   renderTop();
+  const cd = S.urg ? "⏱" + hms(urgLeft()) : ""; document.querySelectorAll(".urgT").forEach(e => { e.textContent = cd; });
+  if (S.urg && now() > S.urg.until + URG.GRACE) { S.urg = null; if (document.querySelector("#mbox .urgT") && modalOpen()) closeModal(); toast(t("urgOver")); if (current === "board") { renderOrders(); renderBoard(); } }
+  const nk = (urgAvail(S, now()) ? 1 : 0) + ":" + eventInfo(now()).on; if (nk !== newsKey) { newsKey = nk; eventRoll(S, now()); if (current === "board") { renderOrders(); renderBoard(); } }
+  if ($("evCd") && modalOpen()) $("evCd").textContent = t("evLeft", { t: longT((eventInfo(now()).end - now()) / 1000) });
+  if (!DR.on) newsCheck();
   if (current === "shop") { const c = $("bazaarCd"); if (c) c.textContent = t("bazaarReset", { t: hms(nextDayIn()) }); }
 }, 1000);
 document.addEventListener("visibilitychange", () => { if (AU.ctx) { if (document.hidden) AU.ctx.suspend(); else AU.ctx.resume(); } if (document.hidden) { saveLocal(); sync(true); } else { if (SERVER) fetchState().then(render); maybeCheckUpdate(); } });
@@ -2480,6 +3038,8 @@ async function boot() {
   const local = LS.get(KEY, null);
   S = normalize(SERVER ? newState(Date.now()) : (local || newState(Date.now())), Date.now());
   if (SERVER) { const ok = await fetchState(); if (!ok && !updBlocked) toast(t("err_net")); }
+  document.body.insertAdjacentHTML("afterbegin", ART_DEFS);   // çizimlerin ortak renk geçişleri
+  document.querySelectorAll("[data-ic]").forEach(el => { el.innerHTML = IC[el.dataset.ic]; });
   applyI18n(); go("board"); layout(); renderAll();
   $("loading").classList.add("off");
   setTimeout(maybeCheckUpdate, 2500);
