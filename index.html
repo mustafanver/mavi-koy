@@ -415,6 +415,24 @@ body.short .ord .who b svg.who{width:30px;height:30px}
 .alr span{aspect-ratio:1;border-radius:9px;background:#fff;display:grid;place-items:center}.alr span svg.ia{width:92%;height:92%}
 .alr span.unk{background:#e3eaf1}.alr span.unk svg{filter:brightness(0) opacity(.16)}
 
+/* üst çubuk: + düğmesi köşede rozet; sayı büyüse de taşmaz */
+.pill{padding-right:8px}
+.pill .plus{position:absolute;right:-3px;top:-5px;width:17px;height:17px;border-radius:50%;font-size:13px;margin:0;box-shadow:0 0 0 2px #fff}
+.pill.en{flex:1.3 1 auto}.pill.co,.pill.ge{flex:1 1 auto}
+.top{gap:6px}
+#toast{width:max-content;background:#143a5c;top:calc(var(--safe-t) + 4px);border-radius:16px;box-shadow:0 6px 18px rgba(0,30,60,.35)}
+/* çizim menü simgeleri */
+svg.ui3{display:block;width:24px;height:24px;overflow:visible}
+.tbtn svg.ui3{width:23px;height:23px}
+.nav button b{height:27px;display:grid;place-items:center;filter:saturate(.55);opacity:.8}
+.nav button b svg.ui3{width:27px;height:27px}
+.info .sidebtn svg.ui3{width:25px;height:25px}
+.info .ie svg.ui3{width:36px;height:36px}
+.mbox h2 svg.ui3{display:inline-block;width:1.4em;height:1.4em;vertical-align:-.35em}
+body.short .nav button b{height:23px}body.short .nav button b svg.ui3{width:23px;height:23px}
+body.short .info .sidebtn svg.ui3{width:22px;height:22px}
+@media(max-width:374px){.top{gap:4px;padding-left:6px;padding-right:6px}.pill{font-size:12px;padding:5px 5px 5px 5px}.pill .ic svg.ci{width:20px;height:20px}}
+
 </style>
 </head>
 <body>
@@ -426,8 +444,8 @@ body.short .ord .who b svg.who{width:30px;height:30px}
     <button class="pill en" id="enPill"><span class="ic" data-ic="en">⚡</span><span id="enV">100</span><span class="plus">+</span><span class="sub" id="enT"></span></button>
     <div class="pill co"><span class="ic" data-ic="co">🪙</span><span id="coV">0</span></div>
     <button class="pill ge" id="gePill"><span class="ic" data-ic="ge">💎</span><span id="geV">0</span><span class="plus">+</span></button>
-    <button class="tbtn" id="dailyBtn">📅<i class="dot" id="dailyDot"></i></button>
-    <button class="tbtn" id="setBtn">⚙️<i class="dot" id="offDot"></i></button>
+    <button class="tbtn" id="dailyBtn"><span data-ui="daily">📅</span><i class="dot" id="dailyDot"></i></button>
+    <button class="tbtn" id="setBtn"><span data-ui="set">⚙️</span><i class="dot" id="offDot"></i></button>
   </div>
 
   <div class="screens">
@@ -436,9 +454,9 @@ body.short .ord .who b svg.who{width:30px;height:30px}
       <div class="orders" id="orders"></div>
       <div class="board-wrap" id="boardWrap"><div class="board" id="board"></div></div>
       <div class="info">
-        <button class="sidebtn" id="stoBtn">📦<small id="stoN">0/2</small></button>
+        <button class="sidebtn" id="stoBtn"><span data-ui="box">📦</span><small id="stoN">0/2</small></button>
         <div class="box" id="infoBox"></div>
-        <button class="sidebtn" id="inboxBtn">🎁<small data-i18n="inboxS"></small><span class="badge hidden" id="inboxN">0</span></button>
+        <button class="sidebtn" id="inboxBtn"><span data-ui="gift">🎁</span><small data-i18n="inboxS"></small><span class="badge hidden" id="inboxN">0</span></button>
       </div>
     </section>
 
@@ -484,11 +502,11 @@ body.short .ord .who b svg.who{width:30px;height:30px}
   </div>
 
   <nav class="nav" id="nav">
-    <button data-go="board" class="on"><b>🧺</b><span data-i18n="navBoard"></span></button>
-    <button data-go="cove"><b>🏠</b><span data-i18n="navCove"></span><i class="dot" id="coveDot"></i></button>
-    <button data-go="shop"><b>🛒</b><span data-i18n="navShop"></span></button>
-    <button data-go="rank"><b>🏆</b><span data-i18n="navRank"></span></button>
-    <button data-go="friends"><b>👥</b><span data-i18n="navFriends"></span></button>
+    <button data-go="board" class="on"><b data-ui="board">🧺</b><span data-i18n="navBoard"></span></button>
+    <button data-go="cove"><b data-ui="cove">🏠</b><span data-i18n="navCove"></span><i class="dot" id="coveDot"></i></button>
+    <button data-go="shop"><b data-ui="shop">🛒</b><span data-i18n="navShop"></span></button>
+    <button data-go="rank"><b data-ui="rank">🏆</b><span data-i18n="navRank"></span></button>
+    <button data-go="friends"><b data-ui="friends">👥</b><span data-i18n="navFriends"></span></button>
   </nav>
 </div>
 <div id="drag"></div>
@@ -1335,6 +1353,21 @@ for (const g in GEN3) genArt[g] = GEN3[g];
 const whoSVG = id => WHO3[id] ? `<svg viewBox="0 0 64 64" class="who">${WHO3[id]}</svg>` : "";
 IC.co = ciSVG(ART3D.C1.replace(SH3(17), "")); IC.ge = ciSVG(ART3D.D1.replace(SH3(14), "")); IC.en = ciSVG(ART3D.E1.replace(SH3(13), ""));
 
+/* menü ve düğme simgeleri (aynı parlak tarz) */
+const UI3 = {
+  board: P3("M15 28 Q32 -4 49 28", "wood", 0).replace(/fill="[^"]*"/, 'fill="none"').replace('stroke-width="0"', 'stroke-width="4.6"') + P3("M7 27 H57 L51 56 H13Z", "wood") + ST3("M10 37 H54 M12 46 H52 M22 29 L24 55 M32 29 V55 M42 29 L40 55", "#8a5524", 1.6) + O3(21, 24, 7.6, 7.6, "red", 1.2) + O3(43, 24, 7.6, 7.6, "orange", 1.2) + O3(32, 21, 7.6, 7.6, "green", 1.2) + P3("M5 25 H59 V32 H5Z", "wood", 1.4) + HL(20, 28, 11, 1.6, 0),
+  cove: P3("M12 30 H52 V57 H12Z", "white") + P3("M4 33 L32 8 L60 33 L54 38 L32 18 L10 38Z", "blue") + P3("M26 57 V44 Q26 38 32 38 Q38 38 38 44 V57Z", "wood", 1.3) + P3("M16 38 H23 V46 H16Z", "aqua", 1.2) + P3("M41 38 H48 V46 H41Z", "aqua", 1.2) + O3(17, 55, 6, 4.4, "green", 1.1) + O3(48, 55, 7, 4.8, "green", 1.1) + HL(20, 24, 10, 2, -42),
+  shop: P3("M10 28 H54 V57 H10Z", "cream") + P3("M8 9 H56 L61 26 Q61 34 54.4 34 Q48 34 47 28 Q46 34 39.6 34 Q33 34 32 28 Q31 34 24.4 34 Q18 34 17 28 Q16 34 9.6 34 Q3 34 3 26Z", "red") + `<path d="M19 9.6 H27 L24.6 33.4 Q18.6 33.4 17 28Z M37 9.6 H45 L47 28 Q45.4 33.4 39.4 33.4Z" fill="#fff" opacity=".92"/>` + P3("M15 39 H31 V50 H15Z", "aqua", 1.3) + P3("M37 39 H49 V57 H37Z", "wood", 1.3) + DOT(46, 48, 1.4, "#ffd43c") + HL(24, 13, 14, 2, 0),
+  rank: ART3D.v6.replace(SH3(19), ""),
+  friends: O3(46, 22, 9.6, 10, "skin3", 1.4) + P3("M36 20 Q36 10 46 10 Q56 10 56.4 21 Q51 15 45 16 Q40 16 36 20Z", "hairK", 1.2) + P3("M30 56 Q30 35 46 35 Q61 35 61 56Z", "green") + O3(23, 25, 11.4, 12, "skin1", 1.4) + P3("M11 25 Q10 10 23 10 Q36 10 35 25 Q31 18 24 18 Q16 18 11 25Z", "hairB", 1.2) + P3("M3 58 Q3 39 23 39 Q42 39 42 58Z", "blue") + DOT(19.4, 26, 1.5, "#1a1a1a") + DOT(27, 26, 1.5, "#1a1a1a") + ST3("M20 31 Q23 33.6 26.4 31", "#9a5e34", 1.5) + DOT(43.6, 23, 1.3, "#1a1a1a") + DOT(50, 23, 1.3, "#1a1a1a") + HL(15, 46, 5, 3, -30, .7),
+  daily: P3("M7 13 H57 V56 Q57 59 54 59 H10 Q7 59 7 56Z", "white") + P3("M7 24 V14 Q7 10 11 10 H53 Q57 10 57 14 V24Z", "red") + ST3("M19 5 V15 M45 5 V15", "#55636f", 4) + [[17, 32], [32, 32], [47, 32], [17, 45], [47, 45]].map(([x, y]) => `<rect x="${x - 4.5}" y="${y - 3.6}" width="9" height="8" rx="2" fill="#cfdae4"/>`).join("") + P3(star5(32, 46, 9), "gold", 1.2) + HL(28, 13, 16, 1.6, 0),
+  set: [...Array(8)].map((_, i) => `<g transform="rotate(${i * 45} 32 32)">` + P3("M26 4 H38 L40 16 H24Z", "steel", 1.4) + `</g>`).join("") + O3(32, 32, 19.6, 19.6, "steel") + O3(32, 32, 9, 9, "blue", 1.8) + HL(25, 21, 8, 3.4),
+  box: P3("M6 22 L32 32 V60 L6 49Z", "wood") + P3("M58 22 L32 32 V60 L58 49Z", "brown") + P3("M32 11 L58 22 L32 32 L6 22Z", "bread") + `<path d="M17 17.4 L43 27.8 V36 L37 38.2 V30 L11 20Z" fill="#fff" opacity=".6"/>` + HL(15, 33, 3, 6, 0, .5),
+  gift: ART3D.X1.replace(SH3(21), ""),
+  album: P3("M8 10 H50 Q56 10 56 16 V54 Q56 58 52 58 H12 Q8 58 8 54Z", "white", 1.4) + P3("M8 8 H48 Q53 8 53 13 V52 H12 Q8 52 8 56Z", "purple") + P3("M8 8 H16 V52 H12 Q8 52 8 56Z", "navy", 1.2) + P3(star5(34, 29, 12), "gold", 1.3) + HL(32, 12, 15, 1.8, 0),
+};
+const uiSVG = k => `<svg viewBox="0 0 64 64" class="ui3">${UI3[k]}</svg>`;
+
 /* =====================================================================
    KOY HARİTASI — elle çizilmiş SVG harita
    Her bölgenin binası görev görev değişir: n = o bölgede biten görev sayısı.
@@ -1759,7 +1792,7 @@ MAPS.push({ base: () => map2Base() });
    MAVİ KOY — oyun ekranı (Telegram Mini App)
    Bütün hesaplar sunucuda tekrar yapılır; burası gösterir ve hamleleri gönderir.
    ===================================================================== */
-const CLIENT_VERSION = "6";
+const CLIENT_VERSION = "7";
 const CONFIG = {
   API_URL: "https://mavi-koy.mustafaaunver.workers.dev",   // Cloudflare Worker adresin
   BOT_USERNAME: "", CHANNEL_URL: "",                       // sunucudan otomatik gelir
@@ -2033,6 +2066,8 @@ function applyI18n() {
 }
 const $ = id => document.getElementById(id);
 const NF = () => (LANG === "tr" ? "tr-TR" : "en-US");
+/* üst çubuk: büyük sayılar kısalır (12,3B / 12.3K) */
+const fmtS = n => { n = Math.floor(n || 0); if (n < 10000) return fmt(n); const [d, u] = n < 1e6 ? [1e3, LANG === "tr" ? "B" : "K"] : [1e6, "M"], v = n / d; return (v < 100 ? Math.floor(v * 10) / 10 : Math.floor(v)).toLocaleString(NF()) + u; };
 const fmt = n => Math.floor(n || 0).toLocaleString(NF());
 const pad = n => String(n).padStart(2, "0");
 const hms = s => { s = Math.max(0, Math.ceil(s)); const h = Math.floor(s / 3600); return (h ? pad(h) + ":" : "") + pad(Math.floor(s % 3600 / 60)) + ":" + pad(s % 60); };
@@ -2225,6 +2260,7 @@ function copyText(s) { try { navigator.clipboard.writeText(s).then(() => toast(t
 /* ---------------- modal ---------------- */
 let modalOnClose = null;
 function modal(html, onClose, cls) {
+  if (!modalOpen()) $("toast").classList.remove("on");          // yeni açılan pencerenin üstünü eski mesaj kapatmasın
   $("mbox").innerHTML = html; $("modal").className = "modal on" + (cls ? " " + cls : ""); modalOnClose = onClose || null;
   $("mbox").querySelectorAll("[data-close]").forEach(b => (b.onclick = () => closeModal()));
   updateBackButton();
@@ -2298,7 +2334,7 @@ function renderBoard(fx) {
 function renderInfo() {
   const box = $("infoBox"); let h = "";
   const code = sel >= 0 ? S.b[sel] : hintItem;
-  if (!code && S.tutorial >= 9) { const c = albumCount(); h = `<div class="ie">📖</div><div class="it2"><div class="nm">${t("alT")}</div><div class="ds">${t("alIdle", { a: c[0], b: c[1] })}</div></div><button class="btn ${albumReady() ? "btn-green" : "btn-blue"} btn-sm" id="iAlb">${albumReady() ? t("claim") : t("urgSee")}</button>`; }
+  if (!code && S.tutorial >= 9) { const c = albumCount(); h = `<div class="ie">${uiSVG("album")}</div><div class="it2"><div class="nm">${t("alT")}</div><div class="ds">${t("alIdle", { a: c[0], b: c[1] })}</div></div><button class="btn ${albumReady() ? "btn-green" : "btn-blue"} btn-sm" id="iAlb">${albumReady() ? t("claim") : t("urgSee")}</button>`; }
   else if (!code) h = `<div class="ie">🏖️</div><div class="it2"><div class="nm">${t("logo")}</div><div class="ds">${t("tipIdle")}</div></div>`;
   else {
     const p = parse(code), C = CHAINS[p.ch], e = EMO[p.ch][p.lv - 1], onBoard = sel >= 0;
@@ -2356,9 +2392,9 @@ function highlightCode(code) {
 function renderTop() {
   if (!S) return;
   const mx = enMax(S, now());
-  $("enV").innerHTML = fmt(S.en) + "<small>/" + mx + "</small>";
+  $("enV").innerHTML = fmtS(S.en) + "<small>/" + mx + "</small>";
   $("enT").textContent = S.en < mx ? "+1 · " + hms((S.enAt + regenMs(S, now()) - now()) / 1000) : "";
-  $("coV").textContent = fmt(S.coins); $("geV").textContent = fmt(S.gems); $("lvlN").textContent = S.level;
+  $("coV").textContent = fmtS(S.coins); $("geV").textContent = fmtS(S.gems); $("lvlN").textContent = S.level;
   $("lvl").style.setProperty("--p", Math.min(100, S.xpIn / xpNeed(S.level) * 100) + "%");
   const d = dqOf(clone(S), now()), qs = dailyQuests(d.day);
   $("dailyDot").classList.toggle("on", canDaily(S, now()) || qs.some((q, i) => !d.c[i] && (d.p[q.id] || 0) >= q.goal) || (d.c.every(Boolean) && !d.b) || (S.tutorial >= 9 && albumReady()));
@@ -2460,7 +2496,7 @@ const albumReady = () => ITEM_CHAINS.some(ch => albumReward(S, ch).gem > 0);
 function albumCount() { let a = 0, b = 0; ITEM_CHAINS.forEach(ch => { for (let l = 1; l <= CHAINS[ch].max; l++) { b++; if ((S.alb[ch] || 0) & (1 << l)) a++; } }); return [a, b]; }
 function showAlbum() {
   const c = albumCount();
-  let h = `<h2>📖 ${t("alT")} <small style="font-size:14px;color:var(--ink2)">${c[0]}/${c[1]}</small></h2><p>${t("alP", { g: ALB.FULL_GEM })}</p>`;
+  let h = `<h2>${uiSVG("album")} ${t("alT")} <small style="font-size:14px;color:var(--ink2)">${c[0]}/${c[1]}</small></h2><p>${t("alP", { g: ALB.FULL_GEM })}</p>`;
   ITEM_CHAINS.forEach(ch => {
     const r = albumReward(S, ch), full = albumFull(S, ch);
     h += `<div class="alb${full ? " full" : ""}"><div class="alh"><b>${esc(t("g_" + CHAINS[ch].gen))}</b>${r.gem ? `<button class="btn btn-green btn-sm" data-al="${ch}">${t("claim")} +${r.gem}${IC.ge}${r.full ? icon(ALB.FULL_ITEM) : ""}</button>` : full ? `<span class="tag ok">✓ ${t("alFull")}</span>` : ""}</div><div class="alr">`;
@@ -3040,6 +3076,7 @@ async function boot() {
   if (SERVER) { const ok = await fetchState(); if (!ok && !updBlocked) toast(t("err_net")); }
   document.body.insertAdjacentHTML("afterbegin", ART_DEFS);   // çizimlerin ortak renk geçişleri
   document.querySelectorAll("[data-ic]").forEach(el => { el.innerHTML = IC[el.dataset.ic]; });
+  document.querySelectorAll("[data-ui]").forEach(el => { el.innerHTML = uiSVG(el.dataset.ui); });
   applyI18n(); go("board"); layout(); renderAll();
   $("loading").classList.add("off");
   setTimeout(maybeCheckUpdate, 2500);
